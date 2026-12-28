@@ -179,7 +179,7 @@ PASSWORD_HASH_ITERATIONS = 600_000
 LOGIN_MAX_ATTEMPTS = 5
 LOGIN_ATTEMPT_WINDOW_SEC = 15 * 60
 
-APP_VERSION = "v12.0.0"
+APP_VERSION = "v12.1.1"
 TARGET_ACTIVITIES_PER_DAY = 4
 BACKGROUND_IMAGE = "project_department.jpg"
 APP_LOGO_BASE64 = "iVBORw0KGgoAAAANSUhEUgAAAUAAAABMCAMAAAAr+55XAAAAkFBMVEXsXljxl5NSZJ1dq9Oi0ugrZqEnoNM5InIIgruYrMvlGA9njrmJlbrU1+PrQzs2PIFGM3tzxeXvg33ButGGeaf2wb5RO4L+/v4mVpUCmtIZU5UWTI8CeLTw6exUeaoCicTP2ecEaaYwR4npNy+puNL51tVBKnXmIxvV5vGQpsf1t7T3yMa5x9znKyNriLQ7NHu67e2TAAAAMHRSTlP///////////////////////////////////////////////////////////////9Ppz/1AAAPl0lEQVR42u2cC3uiOBeAuaqIaC8zA8WGYoVyUen//3ffOScXEsWK03Z3n89mn53BkATy5lxDdq34YvFcV/vlPomiV05cL77RYl1qULuTp6f7/vf9RADU6rynp4lb/wAcwucBr4kubfdPpwAnT9jqvv4BeKq9HNak11BvMqbqByCWSElbL4K1onVfR8dm8ekG9fgjgJKVEi7Pu3cnsnICnsPD6lpr9gPwHMF7oNdLmgI2uQeoExPzNxeW5xda5Dn7gufkef1pgOheJZtTegri04BfGfmSERMvaxAy/9bKvlmEmeOEYVMMz44VTdg5TgYN2An40VhZEdAoXdjs2acA1mexDaK8VoHrzs/CLMtC39n3b9/5WIclP5pWl6xlSbPmdGp1k6WyQXLcoEmcTCthFxb5ML0w658Dw0SfCWM0Jf56fnGeAQkoyTopegoO1UGlvzcaA740kSVdJ93x84oO8KkGadIZ/UP+LFWgzdAi7LuE3+QF+mRN/YlA2iT4Ao7WE8U9Znu9Acwz+Zp+D5CpSmdvwk6Mkq4zc2KFr02cGhgDLMy7BCfpjgiyxteXSaxEln8iE1FK/PICoYtXq5eu6xrcCtRKtn8DMB0CmA4APOGHDTpDdJKTFuvsQ4DI2CRYd6eD0Erkfw3wHhBReRrMdzEslA2uz4fHA2RhMjAxX5sXCwemnjQfAzRsx/AqiffLrwGokXAFnRc9QqlBgZUgRj3Cvo03DuZ4gHs/HZqXq/uIoQaa8g0CTBJXl780OVPSswQHALo9CclPbRXUZPyguBAAepGUwiOCUOF+LcBFMggwY32vYeEJLgBch0x7yPmyPmcHrQG3AShcg5+Qp/rIcWAuEnGB0wnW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"
@@ -2399,7 +2399,7 @@ def require_login():
 
 def logout():
     for name in list(st.session_state):
-        if str(name).startswith(("ops_", "oee_pending", "oee_existing", "oee_included_shift")):
+        if str(name).startswith(("ops_", "oee_pending", "oee_existing", "oee_included_shift", "oee_clear_after_save", "_oee_save_notification_warning")):
             st.session_state.pop(name, None)
     st.session_state.pop("_oee_cache_report_download", None)
     _delete_remember_cookie()
@@ -3916,7 +3916,10 @@ def find_oee_existing_record(ws, selected_date, project, process, machine, shift
             values = ws.get_all_values()
         columns = [[row[i:i+1] for row in values] for i in (0, 3, 4, 5, 16)]
 
-    dates = [r[0] if r else "" for r in columns[0]] if len(columns) > 0 else []
+    # An incomplete API reply is not proof that a machine has no entry.
+    if len(columns) != 5 or any(not col or not col[0] or not str(col[0][0]).strip() for col in columns[:4]):
+        raise _OpsError("Nisu učitane ključne kolone OEE tabele. Ponovi proveru pre upisa.")
+    dates = [r[0] if r else "" for r in columns[0]]
     projects = [r[0] if r else "" for r in columns[1]] if len(columns) > 1 else []
     processes = [r[0] if r else "" for r in columns[2]] if len(columns) > 2 else []
     machines = [r[0] if r else "" for r in columns[3]] if len(columns) > 3 else []
@@ -3961,16 +3964,14 @@ def _ops_write_production(row_values, existing_row=None, ws=None):
     if ws is None:
         ws = get_oee_input_ws()
     if existing_row:
-        old_ct = None
-        try:
-            old_row = ws.row_values(int(existing_row))
-            old_ct = normalize_float_value(old_row[6] if len(old_row) >= 7 else "", None)
-        except Exception:
-            old_ct = None
-
-        cell_range = f"A{existing_row}:R{existing_row}"
-        ws.update(cell_range, [_safe_row(row_values)], value_input_option="USER_ENTERED")
-        _ops_verify_production(ws, row_values, existing_row)
+        old_row = _ops_read_one(ws, existing_row)
+        if not old_row or _ops_value_key(old_row) != _ops_value_key(row_values):
+            raise _OpsError("Red je promenjen ili premešten. Proveri ponovo pre izmene.")
+        snapshot = st.session_state.get("oee_existing_snapshot")
+        if snapshot is not None and tuple(old_row) != snapshot:
+            raise _OpsError("Neko je u međuvremenu promenio zapis. Izmena je zaustavljena. Proveri podatke u Google Sheets.")
+        old_ct = normalize_float_value(old_row[6], None)
+        _ops_write_checked(ws, row_values, existing_row)
 
         try:
             new_ct = normalize_float_value(row_values[6], None)
@@ -3995,8 +3996,7 @@ def _ops_write_production(row_values, existing_row=None, ws=None):
         # but Weekly/Monthly/Yearly pages can still show the old cached Tuesday/Wednesday-only view.
         load_oee_input.clear()
         return "updated"
-    reply = ws.append_row(_safe_row(row_values), value_input_option="USER_ENTERED", table_range="A1")
-    _ops_verify_production(ws, row_values, reply=reply)
+    _ops_write_checked(ws, row_values)
     # Immediately invalidate cached OEE/dashboard data after append.
     # OEE aggregation is calculated from all real production dates, not from row order.
     load_oee_input.clear()
@@ -4759,10 +4759,16 @@ def _save_pending_oee_allocation():
     try:
         replace_oee_allocation(pending["date"], pending["project"], pending["process"], pending["machine"],
                                pending["shift"], pending["allocation"])
-    except Exception as exc:
-        st.session_state["_oee_save_notification_warning"] = (
-            f"OEE zapis JE sačuvan, ali uzroci zastoja nisu upisani (Google Sheets: {exc}). Otvori unos ponovo i sačuvaj."
-        )
+    except Exception:
+        warning = ("OEE red je potvrđen. Upis pojedinačnih uzroka zastoja nije potvrđen. "
+                   "Proveri uzroke pre ponovnog čuvanja.")
+        key = _ops_proof_key(pending["date"], pending["project"], pending["process"],
+                             pending["machine"], pending["shift"])
+        receipt = _ops_proofs().get(key)
+        if receipt:
+            receipt["note"] = warning
+        else:
+            st.session_state["_oee_save_notification_warning"] = warning
 
 
 def add_oee_chart_label_column(df):
@@ -7494,18 +7500,23 @@ def render_administration_module():
     can_admin_edit = can_edit_module("Administration")
     if not can_admin_edit:
         st.info("Read-only access: možeš da vidiš korisnike i prava, ali ne možeš da ih menjaš.")
-    tab_names = ["Users & Passwords", "Role Permissions", "OEE podešavanja", "Mašine"] + (["🔒 IWON"] if can_see_iwon() else [])
+    tab_names = ["Users & Passwords", "Role Permissions", "OEE podešavanja", "Projekti", "Mašine"] + (["🔒 IWON"] if can_see_iwon() else [])
     admin_tabs = st.tabs(tab_names)
     user_tab, permission_tab, settings_tab = admin_tabs[0], admin_tabs[1], admin_tabs[2]
     with settings_tab:
         render_oee_settings_admin(can_admin_edit)
     with admin_tabs[3]:
         try:
+            _ops_projects_admin(can_admin_edit)
+        except Exception as exc:
+            _ops_message(exc)
+    with admin_tabs[4]:
+        try:
             _ops_admin(can_admin_edit)
         except Exception as exc:
             _ops_message(exc)
-    if len(admin_tabs) > 4:
-        with admin_tabs[4]:
+    if len(admin_tabs) > 5:
+        with admin_tabs[5]:
             render_iwon_admin()
     # IWON targets moved to the private IWON page (OEE module, IWON_USERS only).
     with user_tab:
@@ -11944,9 +11955,11 @@ def render_oee_settings_admin(can_edit):
     st.markdown("### OEE podešavanja")
     st.caption("Cena komada (za prikaz gubitka u €), opisi procesa za ljude van linije, e-mail uprave i lista uzroka zastoja.")
     try:
-        master, _missing = load_oee_master()
+        # A process can receive pricing/description settings before the first asset arrives.
+        master = pd.DataFrame(list(_ops_scopes(_ops_state(), _ops_process_snapshot())),
+                              columns=["Project", "Process"])
     except Exception as exc:
-        st.error(f"MASTER_DATA nije dostupan: {exc}")
+        st.error(f"Podaci o projektima nisu dostupni. {exc}")
         return
     settings = load_oee_settings()
     projects = sorted(master["Project"].astype(str).unique().tolist()) if not master.empty else []
@@ -13559,7 +13572,7 @@ def _ops_append(sheet_id, values):
 
 
 def _ops_validate(tab, values):
-    cols = _OP_TABLES[tab]
+    cols = _OP_PROC_HEADER if tab == _OP_PROC else _OP_TABLES[tab]
     if not values or list(values[0][:len(cols)]) != cols:
         raise _OpsError(f"{tab} ima neočekivano zaglavlje. Proveri nazive kolona. Podaci nisu promenjeni.")
     result = []
@@ -13754,20 +13767,22 @@ def _ops_state(live=False):
     return _OP_RUN["state"]
 
 
-def _ops_invalidate():
-    _OP_RUN.clear()
-    _ops_snapshot.clear()
+def _ops_invalidate(only_production=False):
+    if not only_production:
+        _OP_RUN.clear()
+        _ops_snapshot.clear()
+        _ops_process_snapshot.clear()
+        load_oee_master.clear()
     _ops_day_records.clear()
-    load_oee_master.clear()
     load_oee_input.clear()
     cached_management_summary.clear()
     clear_google_sheets_read_cache()
     st.session_state.pop(_REPORT_KEY, None)
 
 
-def _ops_commit(changes):
+def _ops_commit(changes, prefix=()):
     ids = _ops_tabs()
-    requests = [_ops_append(ids[t], rows) for t, rows in changes.items() if rows]
+    requests = list(prefix) + [_ops_append(ids[t], rows) for t, rows in changes.items() if rows]
     if not requests:
         return
     try:
@@ -13863,67 +13878,69 @@ def _ops_existing_rows(raw, key, start, end):
     return df.loc[(dates.dt.date >= start) & (dates.dt.date <= end)].copy()
 
 
+def _ops_stage_machine(tables, raw, mid, expected, day, key, ct, target, minutes, active,
+                       confirmed=False, revision=None):
+    """Prepare a history change in private staging tables. Only the caller commits it."""
+    key = tuple(_ops_string(s) for s in key)
+    ct, target, minutes = _ops_validate_terms(day, key, ct, target, minutes)
+    state = _OpsState(tables)
+    if mid and (mid not in state.register or _ops_versions_token(state, mid) != expected):
+        raise _OpsError("Istorija je u međuvremenu izmenjena. Osveži stranicu i proveri datume.")
+    new = mid is None
+    mid = mid or ("M-" + uuid.uuid4().hex[:14].upper())
+    old = state.version(mid, day)
+    if not new and old is None:
+        raise _OpsError("Datum prethodi prvom datumu važenja ove mašine.")
+    if old and not confirmed:
+        raise _OpsError("Potvrdi datum i novu verziju parametara.")
+    now, who, rev = _ops_clock(), _ops_who(), revision or uuid.uuid4().hex
+    changes = {}
+    if new:
+        changes[_OP_REG] = [[mid, key[2], key[0], key[1], now, who]]
+    changes[_OP_HIST] = [[mid, day.isoformat(), *key, ct, target, minutes, "YES" if active else "NO",
+                          "ADMIN", now, who, rev]]
+    # Test prospective intervals, including scheduled versions beyond today.
+    for tab, values in changes.items():
+        tables[tab].extend(dict(zip(_OP_TABLES[tab], row)) for row in values)
+    proposed = _OpsState(tables)
+    after = proposed.version(mid, day)
+    if old and all(old[k] == after[k] for k in _OP_MASTER) and old["Source"] == "ADMIN":
+        raise _OpsError("Isti parametri već važe za taj datum.")
+    end = after["To"]
+    if old and (_ops_key(old) != key or not active):
+        existing = _ops_existing_rows(raw, _ops_key(old), day, end)
+        if not existing.empty:
+            first = parse_oee_date_series(existing["Datum"]).min().date()
+            raise _OpsError(f"Za stari raspored postoji {len(existing)} zapisa od {first:%d.%m.%Y}. "
+                            "Proveri datum prelaska. Već upisanu proizvodnju ne premeštamo niti brišemo automatski.")
+    if new or (old and _ops_key(old) != key):
+        # Avoid associating unrelated historical production with a newly registered asset.
+        if not _ops_existing_rows(raw, key, day, end).empty:
+            raise _OpsError("Za novi naziv i period već postoji proizvodnja. Proveri identitet mašine i datum prelaska.")
+    elif active:
+        current = _ops_existing_rows(raw, key, day, end)
+        if not current.empty:
+            planned = pd.to_numeric(current["Number of shifts"], errors="coerce") * minutes
+            lost = sum(pd.to_numeric(current[k], errors="coerce") for k in ("Down time", "Organisational loss"))
+            if (lost > planned + 1e-7).any():
+                raise _OpsError("Novo trajanje smene je kraće od upisanih gubitaka. Proveri trajanje i datum.")
+    action = "ADD" if new else ("TRANSFER" if _ops_key(old)[:2] != key[:2] else
+             "RENAME" if _ops_key(old)[2] != key[2] else "DEACTIVATE" if not active else "PARAMETERS")
+    changes[_OP_LOG] = [[now, who, action, day.isoformat(), mid, *key,
+                         _ops_json_value(old or {}), _ops_json_value(after), rev]]
+    return mid, changes
+
+
 def _ops_change(mid, expected, day, key, ct, target, minutes, active, confirmed=False):
     if not can_edit_module("Administration"):
         raise _OpsError("Potrebna je dozvola za izmenu administracije.")
-    key = tuple(str(s).strip() for s in key)
-    if any(not x or len(x) > 120 or x[0] in "=+-@" or any(ord(c) < 32 for c in x) for x in key):
-        raise _OpsError("Proveri nazive projekta, procesa i mašine. Popuni sva tri polja običnim tekstom.")
-    if key[2].casefold() in ("global", "all", "sve"):
-        raise _OpsError("Naziv mašine je rezervisan za zbirni pregled.")
-    ct, target, minutes = map(_ops_num, (ct, target, minutes))
-    if min(ct, target, minutes) <= 0 or minutes > 1440 or day <= _OP_SEED:
-        raise _OpsError("Unesi datum, pozitivan CT, pozitivan target i trajanje smene od najviše 1.440 min.")
     with _ops_lock():
         tables = _ops_read_tables()
-        state = _OpsState(tables)
-        if mid and (mid not in state.register or _ops_versions_token(state, mid) != expected):
-            raise _OpsError("Istorija je u međuvremenu izmenjena. Osveži stranicu i proveri datume.")
-        new = mid is None
-        mid = mid or ("M-" + uuid.uuid4().hex[:14].upper())
-        old = state.version(mid, day)
-        if not new and old is None:
-            raise _OpsError("Datum prethodi prvom datumu važenja ove mašine.")
-        if old and not confirmed:
-            raise _OpsError("Potvrdi datum i novu verziju parametara.")
-        now, who, rev = _ops_clock(), _ops_who(), uuid.uuid4().hex
-        changes = {}
-        if new:
-            changes[_OP_REG] = [[mid, key[2], key[0], key[1], now, who]]
-        changes[_OP_HIST] = [[mid, day.isoformat(), *key, ct, target, minutes, "YES" if active else "NO",
-                              "ADMIN", now, who, rev]]
-        # Test prospective intervals, including scheduled versions beyond today.
-        for tab, values in changes.items():
-            tables[tab].extend(dict(zip(_OP_TABLES[tab], row)) for row in values)
-        proposed = _OpsState(tables)
-        after = proposed.version(mid, day)
-        if old and all(old[k] == after[k] for k in _OP_MASTER) and old["Source"] == "ADMIN":
-            raise _OpsError("Isti parametri već važe za taj datum.")
-        end = after["To"]
         raw, _ = _ops_raw()
-        if old and (_ops_key(old) != key or not active):
-            existing = _ops_existing_rows(raw, _ops_key(old), day, end)
-            if not existing.empty:
-                first = parse_oee_date_series(existing["Datum"]).min().date()
-                raise _OpsError(f"Za stari raspored postoji {len(existing)} zapisa od {first:%d.%m.%Y}. "
-                                "Proveri datum prelaska. Već upisanu proizvodnju ne premeštamo niti brišemo automatski.")
-        if new or (old and _ops_key(old) != key):
-            # Avoid associating unrelated historical production with a newly registered asset.
-            if not _ops_existing_rows(raw, key, day, end).empty:
-                raise _OpsError("Za novi naziv i period već postoji proizvodnja. Proveri identitet mašine i datum prelaska.")
-        elif active:
-            current = _ops_existing_rows(raw, key, day, end)
-            if not current.empty:
-                planned = pd.to_numeric(current["Number of shifts"], errors="coerce") * minutes
-                lost = sum(pd.to_numeric(current[k], errors="coerce") for k in ("Down time", "Organisational loss"))
-                if (lost > planned + 1e-7).any():
-                    raise _OpsError("Novo trajanje smene je kraće od upisanih gubitaka. Proveri trajanje i datum.")
-        action = "ADD" if new else ("TRANSFER" if _ops_key(old)[:2] != key[:2] else
-                 "RENAME" if _ops_key(old)[2] != key[2] else "DEACTIVATE" if not active else "PARAMETERS")
-        changes[_OP_LOG] = [[now, who, action, day.isoformat(), mid, *key,
-                             _ops_json_value(old or {}), _ops_json_value(after), rev]]
+        saved, changes = _ops_stage_machine(tables, raw, mid, expected, day, key, ct, target, minutes,
+                                            active, confirmed=confirmed)
         _ops_commit(changes)
-        return mid
+        return saved
 
 
 def _ops_in_scope(state, day, project, process):
@@ -13978,6 +13995,9 @@ def _ops_daily_save(day, project, process, expected, selection, confirmed=False)
             logs.append([now, who, "DAILY", day.isoformat(), mid, project, process, m,
                          previous[m] or "UNCONFIRMED", status, rev])
         _ops_commit({_OP_DAY: entries, _OP_LOG: logs})
+        # The normal post-save reload provides the independent check of the daily selection.
+        st.session_state["ops_saved_day_expected"] = (
+            day, project, process, rev, tuple((r[1], r[5]) for r in entries))
         return len(entries)
 
 
@@ -13998,53 +14018,250 @@ def _ops_guard_input(row):
         raise _OpsError("Parametri za taj datum su izmenjeni. Učitaj ponovo formu pre upisa.")
 
 
+# v12.1.1 — the receipt is based on what the worksheet returns, not the request payload.
+# Keep only a small per-user, per-session list. Never re-submit a write after a timeout.
+class _OpsExisting(_OpsError):
+    def __init__(self, row_id):
+        self.row_id = row_id
+        super().__init__(f"Za ovu smenu postoji zapis u redu {row_id}. Proveri ga pre izmene.")
+
+
+def _ops_proof_key(day, project, process, machine, shift):
+    return (_ops_who(), str(OEE_SHEET_ID), _ops_day(day), *(_ops_string(v) for v in
+            (project, process, machine, shift)))
+
+
+def _ops_value_key(row):
+    return _ops_proof_key(row[0], *row[3:6], row[16] or "All shifts")
+
+
+def _ops_proofs():
+    return st.session_state.setdefault("ops_sheet_checks", {})
+
+
+def _ops_receipt(key, ws, result, message, row_id=None, saved=None, expected=None, note=""):
+    receipts = _ops_proofs()
+    receipts.pop(key, None)
+    receipts[key] = {
+        "result": result, "message": message, "checked": _now_local().strftime("%d.%m.%Y. %H:%M:%S"),
+        "tab": str(ws.title) if ws is not None else "", "gid": getattr(ws, "id", None),
+        "row": row_id, "saved": tuple(saved) if saved is not None else None,
+        "expected": tuple(expected) if expected is not None else None, "note": note,
+    }
+    while len(receipts) > 24:
+        receipts.pop(next(iter(receipts)))
+    return receipts[key]
+
+
+def _ops_read_one(ws, row_id):
+    """Read exactly A:R of the reported row, without using a dashboard snapshot."""
+    if not isinstance(row_id, int) or row_id < 2:
+        raise _OpsError("Nedostaje važeći broj reda.")
+    if "google_sheets_engine.py" in OUTDATED_SUPPORT_FILES:
+        clear_google_sheets_read_cache()
+    rg = f"A{row_id}:R{row_id}"
+    with fresh_reads():
+        try:
+            block = ws.get(rg, value_render_option="UNFORMATTED_VALUE")
+        except TypeError:
+            block = ws.get(rg)
+    if not block or not block[0]:
+        return None
+    data = list(block[0][:18])
+    return data + [""] * (18 - len(data))
+
+
+def _ops_differences(saved, values):
+    if not saved or len(values) != 18 or len(saved) != 18:
+        return ["nedostaje red ili deo zapisa"]
+    different = []
+    for i, (stored, requested) in enumerate(zip(saved, values)):
+        try:
+            if i == 0:
+                same = _ops_day(stored) == _ops_day(requested)
+            elif i == 1 or 6 <= i <= 14:
+                actual = float(str(stored).strip().replace(",", "."))
+                # _safe_row serializes floats with six decimal places.
+                wanted = round(float(requested), 6)
+                same = math.isfinite(actual) and math.isclose(actual, wanted, abs_tol=1e-7, rel_tol=1e-12)
+            else:
+                same = _ops_string(stored) == _ops_string(requested)
+        except (ValueError, TypeError, OverflowError):
+            same = False
+        if not same:
+            different.append(OEE_INPUT_COLUMNS[i])
+    return different
+
+
+def _ops_response_row(reply, ws, existing):
+    """Google append nests UpdateValuesResponse under 'updates'. Update returns it directly."""
+    if not isinstance(reply, dict):
+        return existing
+    details = reply.get("updates", reply)
+    if not isinstance(details, dict):
+        raise _OpsError("Google Sheets je vratio nepoznat odgovor.")
+    for block in (reply, details):
+        if block.get("spreadsheetId") and str(block["spreadsheetId"]) != str(OEE_SHEET_ID):
+            raise _OpsError("Odgovor se odnosi na drugi Google dokument.")
+    if "updatedRows" in details and int(details["updatedRows"]) != 1:
+        raise _OpsError("Google Sheets nije potvrdio upis jednog reda.")
+    address = details.get("updatedRange")
+    if not address:
+        return existing
+    sheet, sep, rg = str(address).rpartition("!")
+    if sep and sheet.strip("'").replace("''", "'") != ws.title:
+        raise _OpsError("Google Sheets je prijavio drugi tab za upis.")
+    match = re.fullmatch(r"\$?A\$?(\d+)(?::\$?R\$?(\d+))?", rg, re.I)
+    if not match or (match[2] and match[1] != match[2]):
+        raise _OpsError("Google Sheets je prijavio neočekivan opseg ćelija.")
+    number = int(match[1])
+    if number < 2 or (existing is not None and number != existing):
+        raise _OpsError("Broj reda u potvrdi se razlikuje od očekivanog.")
+    return number
+
+
+def _ops_locate(ws, key):
+    found = find_oee_existing_record(ws, *key[2:])
+    if found["conflicts"]:
+        shifts = ", ".join(sorted({item["shift"] for item in found["conflicts"]}))
+        raise _OpsError(f"Postoji unos za {shifts}. Zbirni unos i pojedinačne smene se ne mogu kombinovati.")
+    matches = [m["row"] for m in found["matches"] if m["shift"] == key[-1]]
+    if len(matches) > 1:
+        raise _OpsError("Pronađeno je više redova za istu smenu. Proveri redove " +
+                        ", ".join(map(str, matches[:12])) + ".")
+    return found["exact_row"]
+
+
 def _ops_verify_production(ws, values, existing=None, reply=None):
-    """Verify the persisted production key and numbers before reporting success.
-    Never retry a write on an ambiguous reply, to avoid duplicate production.
-    """
+    key = _ops_value_key(values)
+    row_id = _ops_response_row(reply, ws, existing)
+    if row_id is None:
+        # Compatibility only. Current clients return the destination in updatedRange.
+        row_id = _ops_locate(ws, key)
+    if row_id is None:
+        raise _OpsError("Red nije pronađen posle upisa.")
+    saved = _ops_read_one(ws, row_id)
+    differences = _ops_differences(saved, values)
+    if differences:
+        raise _OpsError(f"Red {row_id} · odstupanje u poljima " + ", ".join(differences) + ".")
+    return _ops_receipt(key, ws, "verified", "Izmena potvrđena" if existing else "Novi unos potvrđen",
+                        row_id, saved, values)
+
+
+def _ops_write_checked(ws, values, existing=None):
+    """One attempt, one independent read. Do not report failure as a guaranteed absence."""
     try:
-        row_id = existing
-        if not row_id and isinstance(reply, dict):
-            written = reply.get("updates", {}).get("updatedRange", "")
-            match = re.search(r"!\$?A\$?(\d+)(?:\:|$)", written, re.I)
-            if match:
-                row_id = int(match.group(1))
-        if not row_id:
-            found = find_oee_existing_record(ws, _ops_day(values[0]), *values[3:6], values[16])
-            row_id = found["exact_row"]
-        if not row_id:
-            raise ValueError("no row")
-        with fresh_reads():
-            try:
-                saved = ws.get(f"A{row_id}:R{row_id}", value_render_option="UNFORMATTED_VALUE")[0]
-            except TypeError:
-                saved = ws.get(f"A{row_id}:R{row_id}")[0]
-        if len(saved) < 17 or _ops_day(saved[0]) != _ops_day(values[0]):
-            raise ValueError("date")
-        if any(str(saved[i]).strip() != str(values[i]).strip() for i in (3, 4, 5, 16)):
-            raise ValueError("key")
-        if any(not math.isclose(float(str(saved[i]).replace(",", ".")), float(values[i]), abs_tol=1e-7)
-               for i in range(6, 15)):
-            raise ValueError("numbers")
+        if existing is None:
+            response = ws.append_row(_safe_row(values), value_input_option="USER_ENTERED", table_range="A1")
+        else:
+            response = ws.update(f"A{existing}:R{existing}", [_safe_row(values)], value_input_option="USER_ENTERED")
+        return _ops_verify_production(ws, values, existing, response)
     except Exception as exc:
-        raise _OpsError(f"Ne mogu da potvrdim upis za {values[5]} · {values[0]}. "
-                        "Zapis možda postoji. Osveži Kompletnost i proveri OEE_input pre novog pokušaja.") from exc
+        detail = str(exc) if isinstance(exc, _OpsError) else "Nije dobijena pouzdana potvrda od Google Sheets."
+        note = ""
+        if existing is not None or values[12] or values[13]:
+            note = "Uzroci zastoja se vode zasebno. U ovom pokušaju nisu ažurirani."
+        _ops_receipt(_ops_value_key(values), ws, "uncertain", "Upis nije potvrđen. " + detail,
+                     expected=values, note=note)
+        raise _OpsError("Podaci su ostali u formi. Klikni „Proveri u Google Sheets“ pre ponovnog čuvanja.") from exc
+
+
+def _ops_check_existing(key, ws=None, row_id=None):
+    """Read-only. Resolve the current position again if the sheet has been sorted."""
+    if not can_view_module("OEE") or key[:2] != (_ops_who(), str(OEE_SHEET_ID)):
+        raise _OpsError("Nemaš pristup ovoj proveri.")
+    previous = _ops_proofs().get(key, {})
+    expected = previous.get("expected")
+    note = previous.get("note", "")
+    try:
+        if "google_sheets_engine.py" in OUTDATED_SUPPORT_FILES:
+            clear_google_sheets_read_cache()
+        with fresh_reads():
+            # Unlike get_oee_input_ws(), this does NOT create/repair headers.
+            if ws is None:
+                ws, _ = open_first_existing_worksheet(get_client(), OEE_SHEET_ID, OEE_INPUT_SHEET_NAMES)
+            if previous.get("gid") is not None and previous["gid"] != ws.id:
+                raise _OpsError("Promenjen je izvorni tab. Proveri podešavanja OEE baze.")
+            if row_id is None:
+                row_id = _ops_locate(ws, key)
+            if row_id is None:
+                return _ops_receipt(key, ws, "missing", "Za ovaj datum, mašinu i smenu nije pronađen zapis.",
+                                    expected=expected, note=note)
+            saved = _ops_read_one(ws, row_id)
+            if not saved or _ops_value_key(saved) != key:
+                raise _OpsError("Red se promenio tokom čitanja. Ponovi proveru.")
+            if expected is not None:
+                different = _ops_differences(saved, expected)
+                if different:
+                    return _ops_receipt(key, ws, "changed", "Red postoji. Od poslednjeg pokušaja razlikuju se polja "
+                                        + ", ".join(different) + ".", row_id, saved, expected, note)
+                return _ops_receipt(key, ws, "verified", "Podaci se poklapaju sa poslednjim pokušajem",
+                                    row_id, saved, expected, note)
+            return _ops_receipt(key, ws, "found", "Pronađen postojeći unos", row_id, saved)
+    except Exception as exc:
+        detail = str(exc) if isinstance(exc, _OpsError) else "Google Sheets nije dostupan. Pokušaj ponovo."
+        return _ops_receipt(key, ws, "uncertain", "Provera nije uspela. " + detail,
+                            expected=expected, note=note)
+
+
+def _ops_show_receipt(key):
+    receipt = _ops_proofs().get(key)
+    if not receipt or key[:2] != (_ops_who(), str(OEE_SHEET_ID)):
+        return
+    _, _, day, project, process, machine, shift = key
+    message, row_id = receipt["message"], receipt["row"]
+    where = f"{receipt['tab']} · red {row_id}" if row_id else receipt["tab"]
+    title = "  ·  ".join(x for x in (message, "Google Sheets", where, receipt["checked"]) if x)
+    # A previously verified row must not appear to confirm a newly typed draft.
+    if receipt.get("shown") and receipt["result"] in ("verified", "found"):
+        st.caption("Poslednja provera u Google Sheets  ·  " + where + "  ·  " + receipt["checked"])
+    elif receipt["result"] == "verified":
+        st.success("✓ " + title)
+    elif receipt["result"] == "found":
+        st.info(title)
+    else:
+        st.warning(title)
+    receipt["shown"] = True
+    st.caption(f"{day:%d.%m.%Y} · {project} / {process} · {machine} · {shift}")
+    saved = receipt["saved"]
+    if saved:
+        st.caption(f"U bazi   ·   OK {saved[9]}   ·   NOK {saved[10]}   ·   Zastoj {saved[12]} min   ·   "
+                   f"Org. gubici {saved[13]} min   ·   Uneo {saved[15] or '—'}")
+        gid = receipt["gid"]
+        if (row_id and gid is not None and can_view_module("Administration")
+                and re.fullmatch(r"[A-Za-z0-9_-]+", str(OEE_SHEET_ID)) and str(gid).isdigit()):
+            url = f"https://docs.google.com/spreadsheets/d/{OEE_SHEET_ID}/edit#gid={int(gid)}&range=A{row_id}:R{row_id}"
+            st.markdown(f"[Otvori red {row_id} u Google Sheets ↗]({url})")
+    if receipt["note"]:
+        st.warning(receipt["note"])
 
 
 def save_oee_record(row_values, existing_row=None, ws=None):
-    """Check the live daily selection and the exact duplicate again on INSERT and UPDATE."""
+    """One live duplicate lookup per click, inside the same lock as the write."""
     with _ops_lock(), fresh_reads():
         _ops_guard_input(row_values)
         ws = ws or get_oee_input_ws()
-        actual = find_oee_existing_record(ws, _ops_day(row_values[0]), *row_values[3:6], row_values[16])
-        if actual["conflicts"] or actual["exact_row"] != existing_row:
-            raise _OpsError("U međuvremenu je izmenjen unos ili smena. Ponovo proveri zapis.")
-        if len([m for m in actual["matches"] if m["shift"] == row_values[16]]) > 1:
-            raise _OpsError("Postoji više istih smena u OEE_input. Proveri ih pre zamene.")
+        key = _ops_value_key(row_values)
+        if "google_sheets_engine.py" in OUTDATED_SUPPORT_FILES:
+            clear_google_sheets_read_cache()
+        target = _ops_locate(ws, key)
+        if target is not None and existing_row is None:
+            receipt = _ops_check_existing(key, ws, target)
+            if not receipt["saved"]:
+                raise _OpsError("Red već postoji, ali nije moguće potvrditi njegov sadržaj. Proveri ponovo.")
+            raise _OpsExisting(target)
+        if target != existing_row:
+            raise _OpsError("Red je u međuvremenu pomeren ili obrisan. Ponovo proveri podatke pre izmene.")
         try:
             return _ops_write_production(row_values, existing_row, ws)
         finally:
-            _ops_invalidate()
+            _ops_invalidate(only_production=True)
+
+
+def _ops_equal_causes(left, right):
+    if isinstance(left, pd.DataFrame) or isinstance(right, pd.DataFrame):
+        return isinstance(left, pd.DataFrame) and left.equals(right)
+    return left == right
 
 
 def _ops_coverage(rows, first, last, project=None, process=None, machine=None, state=None):
@@ -14188,26 +14405,25 @@ def _ops_refresh_button(where):
     st.button("↻ Osveži iz baze", key="ops_reload_" + where, on_click=_ops_reload)
 
 
-def _ops_jump(page, day, project, process, machine=None):
-    st.session_state["oee_page_selector"] = page
-    if page == _OP_PLAN:
-        st.session_state["ops_day_context"] = (day, project, process)
-    elif page == "OEE Input":
-        st.session_state["ops_input_context"] = (day, project, process, machine)
-    for key in ("oee_pending_row", "oee_pending_alloc", "oee_existing_row", "ops_pending"):
+def _ops_clear_pending():
+    for key in ("oee_pending_row", "oee_pending_alloc", "oee_existing_row", "oee_existing_snapshot", "ops_pending",
+                "ops_pending_inline", "ops_input_key", "ops_input_terms"):
         st.session_state.pop(key, None)
 
 
-def _ops_focus_input():
-    target = st.session_state.pop("ops_input_context", None)
-    if target:
-        d, p, q, m = target
-        st.session_state["oee_selected_date"] = d
-        st.session_state["oee_project_selector"] = p
-        st.session_state[f"oee_process_selector_{p}"] = q
-        if m:
-            st.session_state[f"oee_machine_selector_{p}_{q}"] = m
-        clear_oee_operational_input_fields()
+def _ops_entry_switch(view):
+    """Keep both tabs on the same production date, project and process."""
+    _ops_clear_pending()
+    st.session_state["ops_entry_view"] = view
+    if view == "OEE Input":
+        st.session_state["ops_entry_live"] = True
+
+
+def _ops_jump(page, day, project, process, machine=None):
+    # Both completeness links open the one top-level Unos page.
+    st.session_state["oee_page_selector"] = "OEE Input"
+    st.session_state["ops_entry_link"] = (page, day, project, process, machine)
+    _ops_entry_switch(page)
 
 
 def _ops_options(field, options, key, parent=None, **kwargs):
@@ -14216,42 +14432,106 @@ def _ops_options(field, options, key, parent=None, **kwargs):
     return (parent if parent is not None else st).selectbox(field, options, key=key, **kwargs)
 
 
-def _ops_plan_input(master, day):
-    if day > _now_local().date():
+def _ops_entry_tabs(host, active, enabled):
+    # Button tabs let us disable just the second tab and render only its active content.
+    with host:
+        st.markdown("""
+        <style>
+        .st-key-ops_tab_plan button, .st-key-ops_tab_production button {
+            border-radius: 8px 8px 0 0 !important;
+            min-height: 39px !important;
+            padding: 6px 12px !important;
+            transition: background-color 140ms ease;
+        }
+        .st-key-ops_tab_plan button:disabled, .st-key-ops_tab_production button:disabled {
+            color:#8B9AAF !important; -webkit-text-fill-color:#8B9AAF !important;
+            background:#0E1827 !important; border:1px solid #26384E !important;
+            opacity:.8 !important; cursor:not-allowed !important;
+        }
+        </style>""", unsafe_allow_html=True)
+        first, second, _space = st.columns([1.5, 1.0, 4.0], gap="small")
+        for col, view, label, key in (
+                (first, _OP_PLAN, "Aktivne mašine", "ops_tab_plan"),
+                (second, "OEE Input", "Unos", "ops_tab_production")):
+            locked = view == "OEE Input" and not enabled
+            if active == view:
+                st.markdown(f"""<style>
+                .st-key-{key} button:not(:disabled) {{
+                    background:#133237 !important; border:1px solid #267865 !important;
+                    border-bottom:3px solid #59DEA6 !important; box-shadow:none !important;
+                    color:#D7FFEC !important; -webkit-text-fill-color:#D7FFEC !important;
+                }}</style>""", unsafe_allow_html=True)
+            col.button(label, key=key, use_container_width=True, disabled=locked,
+                       type="primary" if active == view else "secondary",
+                       help="Sačuvaj najmanje jednu aktivnu mašinu za izabrani datum i proces." if locked else None,
+                       on_click=_ops_entry_switch if view != active else None, args=(view,))
+
+
+def _ops_entry():
+    """A single set of scope controls for both steps. No form exists without a saved YES."""
+    if not can_edit_module("OEE"):
+        raise _OpsError("Nemaš dozvolu za OEE unos.")
+    session = st.session_state
+    link = session.pop("ops_entry_link", None)
+    if link:
+        target_view, day, p, q, m = link
+        session["oee_selected_date"], session["oee_project_selector"] = day, p
+        session["ops_entry_process"] = q
+        session["ops_entry_view"] = target_view
+        if m:
+            session[f"oee_machine_selector_{p}_{q}"] = m
+    state = _ops_state(live=bool(session.pop("ops_entry_live", False) or link))
+    tabs = st.container()
+    a, b, c = st.columns([1, 1.25, 1.5])
+    today = _now_local().date()
+    day = a.date_input("Datum proizvodnje", max_value=today, format="DD.MM.YYYY",
+                       key="oee_selected_date", **({} if "oee_selected_date" in session else {"value": today}))
+    if not day or day > today:
+        _ops_entry_tabs(tabs, _OP_PLAN, False)
         st.info("Izaberi današnji ili raniji datum proizvodnje.")
-        st.stop()
-    state = _ops_state()
-    effective = state.master(day, day)
-    if effective.empty:
-        st.info("Za izabrani datum nema aktivnih mašina u registru.")
-        st.stop()
-    p = _ops_options("Project", sorted(effective.Project.unique()), "oee_project_selector")
-    scope = effective[effective.Project == p]
-    q = _ops_options("Process", sorted(scope.Process.unique()), f"oee_process_selector_{p}")
-    names = _ops_in_scope(state, day, p, q)
-    active = sorted(m for m, v in names.items() if state.machine_status(day, (p, q, m), v) == "YES")
-    unknown = [m for m, v in names.items() if state.machine_status(day, (p, q, m), v) is None]
-    c1, c2 = st.columns([3, 2])
-    c1.caption(f"{day:%d.%m.%Y}   ·   Uključeno {len(active)} od {len(names)} mašina   ·   Nepotvrđeno {len(unknown)}")
-    c2.button("📋 Izbor mašina za ovaj dan", key="ops_edit_day", on_click=_ops_jump,
-              args=(_OP_PLAN, day, p, q), use_container_width=True)
-    disabled = [m for m in names if m not in active and m not in unknown]
-    if disabled:
-        st.caption("Isključene mašine · " + ", ".join(sorted(disabled, key=str.casefold)))
-    if not active:
-        if unknown:
-            st.info("Prvo označi mašine koje su radile i sačuvaj dnevni izbor.")
-        else:
-            st.info("Za ovaj datum je potvrđeno da nijedna mašina nije radila.")
-        st.stop()
-    machine = _ops_options("Machine", active, f"oee_machine_selector_{p}_{q}")
-    item = names[machine]
+        return
+    master = state.master(day, day)
+    pairs = set(master[["Project", "Process"]].itertuples(index=False, name=None))
+    # A newly configured process is visible before its first asset is assigned.
+    # Entry rights always come exclusively from the dated machine register.
+    try:
+        pairs.update((r["Project"], r["Process"]) for r in _ops_process_snapshot() if r["Valid_From"] <= day)
+    except Exception:
+        st.warning("Dodatni spisak procesa je nedostupan. Prikazani su procesi sa registrovanim mašinama.")
+    if not pairs:
+        _ops_entry_tabs(tabs, _OP_PLAN, False)
+        st.info("Za izabrani datum nema procesa. Proveri Administration → Projekti.")
+        return
+    p = _ops_options("Projekat", sorted({p for p, _ in pairs}, key=str.casefold), "oee_project_selector", b)
+    choices = sorted((q for project, q in pairs if project == p), key=str.casefold)
+    q = _ops_options("Proces", choices, "ops_entry_process", c)
+    scope = (day, p, q)
+    if session.get("ops_entry_scope") != scope and not link:
+        _ops_entry_switch(_OP_PLAN)
+    session["ops_entry_scope"] = scope
+    machines = _ops_in_scope(state, day, p, q)
+    names = sorted((name for name, v in machines.items()
+                    if state.machine_status(day, (p, q, name), v) == "YES"), key=str.casefold)
+    if not names or (link and link[4] and (link[1:4] != scope or link[4] not in names)):
+        if link and link[4]:
+            st.warning("Izabrana mašina više nije aktivna za taj datum i proces. Proveri dnevni izbor.")
+        if session.get("ops_entry_view") == "OEE Input":
+            _ops_entry_switch(_OP_PLAN)
+    view = session.get("ops_entry_view", _OP_PLAN)
+    _ops_entry_tabs(tabs, view, bool(names))
+    if view != "OEE Input" or not names:
+        _ops_daily_page(state, day, p, q)
+        return
+    a, b = st.columns([1.25, 1])
+    machine = _ops_options("Mašina", names, f"oee_machine_selector_{p}_{q}", a)
+    shift = b.selectbox("Smena", OEE_SHIFT_OPTIONS, key="oee_shift_selector")
+    item = machines[machine]
     if min(item["CT"], item["1 shift"]) <= 0:
-        st.error("Proveri CT i trajanje smene u Administration → Mašine.")
-        st.stop()
+        st.error("Proveri CT i otvoreno vreme u Administration → Mašine.")
+        return
     if item["Target"] <= 0:
         st.warning("Nedostaje target po smeni. Dopuni ga u Administration → Mašine.")
-    return p, q, machine, item["CT"], item["Target"], item["1 shift"]
+    return day, p, q, machine, shift, item["CT"], item["Target"], item["1 shift"]
 
 
 def _ops_id(value):
@@ -14301,30 +14581,25 @@ def _ops_confirm_day(day, project, process, token, proposed, names, affected):
             body()
 
 
-def _ops_daily_page():
+def _ops_daily_page(state, day, p, q):
     if not can_edit_module("OEE"):
         raise _OpsError("Nemaš dozvolu za izmenu dnevnog izbora.")
-    st.subheader("📋 Mašine po danu")
-    st.caption("Jedan izbor za ceo dan. Uključi i planirane mašine bez proizvodnje ako je potreban unos nula.")
-    if st.session_state.get("ops_saved_day"):
-        st.success(st.session_state.pop("ops_saved_day"))
-    _ops_refresh_button("day")
-    jump = st.session_state.pop("ops_day_context", None)
-    if jump:
-        st.session_state["ops_date"], st.session_state["ops_project"], st.session_state["ops_process"] = jump
-    state = _ops_state()
-    a, b, c = st.columns(3)
-    day = a.date_input("Datum proizvodnje", max_value=_now_local().date(), format="DD.MM.YYYY", key="ops_date",
-                       **({} if "ops_date" in st.session_state else {"value": _now_local().date()}))
-    if not day:
-        return
-    master = state.master(day, day)
-    if master.empty:
-        st.info("Nema aktivnih mašina za izabrani dan.")
-        return
-    p = _ops_options("Projekat", sorted(master.Project.unique()), "ops_project", b)
-    q = _ops_options("Proces", sorted(master.loc[master.Project.eq(p), "Process"].unique()), "ops_process", c)
+    if st.session_state.pop("ops_saved_day", None):
+        expected = st.session_state.pop("ops_saved_day_expected", None)
+        if expected:
+            saved_day, project, process, revision, pairs = expected
+            confirmed = bool(pairs) and all(
+                (state.daily.get((saved_day, mid)) or {}).get("Revision") == revision
+                and state.daily[(saved_day, mid)]["Running"] == status for mid, status in pairs)
+            label = f"{saved_day:%d.%m.%Y} · {project} / {process}"
+            if confirmed:
+                st.success(f"✓ Google Sheets · Dnevni izbor je potvrđen · {label}")
+            else:
+                st.warning(f"Dnevni izbor nije potvrđen · {label}. Osveži iz baze i proveri spisak.")
     machines = _ops_in_scope(state, day, p, q)
+    if not machines:
+        st.info("Za izabrani datum i proces nema aktivnih mašina u registru. Dodaj ih u Administration → Mašine.")
+        return
     names = sorted(machines, key=str.casefold)
     token = state.token(day, p, q)
     scope = _ops_id((_ops_who(), day, p, q, token))
@@ -14334,8 +14609,9 @@ def _ops_daily_page():
     keys = {m: "ops_pick_" + scope + machines[m]["Machine_ID"] for m in names}
     unknown = [m for m in names if past[m] is None]
     if unknown:
-        st.info("Označi mašine i sačuvaj izbor. Neoznačene mašine dobijaju status „Nije radila“. "
-                "Mašine sa starim unosima su unapred označene.")
+        st.info("Označi mašine za ceo dan, uključujući planirane mašine bez proizvodnje. "
+                "Sačuvaj izbor da otključaš „Unos“. Neoznačene mašine dobijaju status „Nije radila“. "
+                "Stari unosi su unapred označeni.")
         left, middle, right = st.columns(3)
         if left.button("Označi sve", key="ops_all", use_container_width=True):
             for m in unknown:
@@ -14352,7 +14628,10 @@ def _ops_daily_page():
                 if status:
                     st.session_state[keys[m]] = status == "YES"
     else:
-        st.caption("Izbor je sačuvan. Klikni na mašinu za uključivanje ili isključivanje uz potvrdu.")
+        if any(current.values()):
+            st.caption("Izbor je sačuvan. Za unos proizvodnje otvori „Unos“. Za izmenu klikni na mašinu i potvrdi izbor.")
+        else:
+            st.info("Nijedna mašina nije radila. Unos je zaključan. Za uključivanje klikni na mašinu i potvrdi izbor.")
     chosen = {}
     with st.container(border=True):
         columns = st.columns(min(3, len(names)))
@@ -14397,10 +14676,11 @@ def _ops_daily_page():
                 _ops_daily_save(day, p, q, token, chosen)
                 st.session_state["ops_saved_day"] = f"Izbor za {day:%d.%m.%Y} je sačuvan."
                 st.rerun()
-    if any(past[m] == "YES" for m in names):
-        st.button("Pređi na OEE unos →", key="ops_to_input", on_click=_ops_jump, args=("OEE Input", day, p, q))
-    st.button("Pregledaj kompletnost nedelje", key="ops_day_week", on_click=_ops_open_check,
-              args=(day - timedelta(days=day.weekday()), day + timedelta(days=6-day.weekday()), p, q, None))
+    left, right = st.columns(2)
+    with left:
+        _ops_refresh_button("day")
+    right.button("Pregledaj kompletnost nedelje", key="ops_day_week", on_click=_ops_open_check,
+                 args=(day - timedelta(days=day.weekday()), day + timedelta(days=6-day.weekday()), p, q, None))
 
 
 
@@ -14411,6 +14691,390 @@ def _ops_span(v):
             "Mašina": v["Machine"], "CT (s)": v["CT"], "Target / smena": v["Target"],
             "Min / smena": v["1 shift"], "Aktivna": "Da" if _ops_yes(v["Active"]) else "Ne",
             "Izmenio": v["User"], "Sačuvano": str(v["Saved"])[:19].replace("T", " ")}
+
+
+# Project/process defaults have their own dated history. A process may exist before
+# the first machine is assigned. Never insert a fictitious machine into production.
+_OP_PROC = "OEE_PROJECT_PROCESSES"
+_OP_PROC_HEADER = ["Project", "Process", "Valid_From", "CT_s", "Target_Per_Shift", "Shift_Min",
+                   "Changed_At", "Changed_By", "Revision"]
+_PROC_CREATE = "Novi projekat"
+_PROC_EXTEND = "Dodaj procese"
+_PROC_EDIT = "Pregled i izmena"
+
+
+def _ops_read_processes():
+    """Optional for v12.0 databases. It is created atomically on the first project save."""
+    with fresh_reads():
+        book = get_spreadsheet(OEE_SHEET_ID)
+        tabs = {w.title: w for w in book.worksheets()}
+        sheet = tabs.get(_OP_PROC)
+        ids = {int(w.id) for w in tabs.values()}
+        if sheet is None:
+            return None, ids, []
+        values = sheet.get("A:I", value_render_option="UNFORMATTED_VALUE")
+    records = _ops_validate(_OP_PROC, values)
+    for i, rec in enumerate(records, 2):
+        rec["Project"] = _ops_string(rec["Project"])
+        rec["Process"] = _ops_string(rec["Process"])
+        rec["Valid_From"] = _ops_day(rec["Valid_From"])
+        terms = tuple(_ops_num(rec[k]) for k in ("CT_s", "Target_Per_Shift", "Shift_Min"))
+        if not rec["Process"] or min(terms) <= 0 or terms[2] > 1440:
+            raise _OpsError(f"Proveri proces i parametre u {_OP_PROC}, red {i}.")
+        rec["terms"] = terms
+    return int(sheet.id), ids, records
+
+
+@st.cache_data(ttl=25, show_spinner=False)
+def _ops_process_snapshot():
+    return _ops_read_processes()[2]
+
+
+def _ops_scopes(state, records, asof=None):
+    """Include existing and historical v12 scopes, even without a default row."""
+    entries = [(v["Project"], v["Process"], v["From"]) for vs in state.versions.values() for v in vs]
+    entries += [(r["Project"], r["Process"], r["Valid_From"]) for r in records]
+    result = {}
+    for p, q, start in entries:
+        if asof is None or start <= asof:
+            result[(p, q)] = min(result.get((p, q), start), start)
+    return result
+
+
+def _ops_process_terms(state, records, pair, day):
+    last = None
+    for rec in records:
+        if (rec["Project"], rec["Process"]) != pair or rec["Valid_From"] > day:
+            continue
+        if last is None or last["Valid_From"] <= rec["Valid_From"]:
+            last = rec
+    if last:
+        return last["terms"], last
+    # A mixed-CT process has no implicit common CT. Infer each field only if unanimous.
+    machines = list(_ops_in_scope(state, day, *pair).values())
+    def common(k):
+        values = {v[k] for v in machines}
+        return next(iter(values)) if len(values) == 1 and min(values) > 0 else None
+    return tuple(common(k) for k in ("CT", "Target", "1 shift")), None
+
+
+def _ops_scope_revision(state, records, pair):
+    proc = [(x["Valid_From"], x["Revision"]) for x in records if (x["Project"], x["Process"]) == pair]
+    machine = [(v["Machine_ID"], v["From"], v["To"], v["Revision"]) for versions in state.versions.values()
+               for v in versions if _ops_key(v)[:2] == pair]
+    return _ops_id((pair, proc, sorted(machine)))
+
+
+def _ops_validate_terms(day, key, ct, target, minutes):
+    if not isinstance(day, date) or day <= _OP_SEED:
+        raise _OpsError("Izaberi datum od kada važe parametri.")
+    if any(not x or len(x) > 120 or x[0] in "=+-@" or "|" in x or any(ord(c) < 32 for c in x) for x in key):
+        raise _OpsError("Proveri nazive projekta, procesa i mašina. Popuni nazive običnim tekstom bez znaka |.")
+    if len(key) == 3 and key[2].casefold() in ("global", "all", "sve"):
+        raise _OpsError("Naziv mašine je rezervisan za zbirni pregled.")
+    ct, target, minutes = map(_ops_num, (ct, target, minutes))
+    if min(ct, target, minutes) <= 0 or minutes > 1440:
+        raise _OpsError("CT, target i Open time moraju biti veći od nule. Najduže vreme smene je 1.440 min.")
+    return ct, target, minutes
+
+
+def _ops_project_commit(sheet_id, ids, rows, changes):
+    """One Sheets batch for defaults + all machines + audit. Never retry an uncertain write."""
+    requests = []
+    if sheet_id is None:
+        sheet_id = uuid.uuid4().int % 2000000000 + 1
+        while sheet_id in ids:
+            sheet_id = uuid.uuid4().int % 2000000000 + 1
+        requests.append({"addSheet": {"properties": {"title": _OP_PROC, "sheetId": sheet_id,
+                         "gridProperties": {"rowCount": max(1000, len(rows)+2),
+                                            "columnCount": len(_OP_PROC_HEADER), "frozenRowCount": 1}}}})
+        payload = [_OP_PROC_HEADER, *rows]
+    else:
+        payload = rows
+    requests.append(_ops_append(sheet_id, payload))
+    rev = rows[0][-1]
+    try:
+        _ops_commit(changes, prefix=requests)
+        # Confirm the new revision, including the records needed by daily selection.
+        saved = [r for r in _ops_read_processes()[2] if r["Revision"] == rev]
+        expected = {(r[0], r[1], _ops_day(r[2]), tuple(r[3:6])) for r in rows}
+        seen = {(r["Project"], r["Process"], r["Valid_From"], r["terms"]) for r in saved}
+        if expected != seen or len(saved) != len(rows):
+            raise _OpsError("Nepotpun upis parametara.")
+        if changes.get(_OP_HIST):
+            with fresh_reads():
+                blocks = _ops_batch_get(get_spreadsheet(OEE_SHEET_ID), [_OP_REG, _OP_HIST])
+            registered = {v["Machine_ID"] for v in _ops_validate(_OP_REG, blocks[_OP_REG])}
+            seen_machines = {(v["Machine_ID"], _ops_day(v["Valid_From"]), *_ops_key(v),
+                              *(_ops_num(v[x]) for x in ("CT_s", "Target_Per_Shift", "Shift_Min")), v["Active"])
+                             for v in _ops_validate(_OP_HIST, blocks[_OP_HIST]) if v["Revision"] == rev}
+            expected_machines = {(v[0], _ops_day(v[1]), *v[2:9]) for v in changes[_OP_HIST]}
+            if seen_machines != expected_machines or not all(v[0] in registered for v in expected_machines):
+                raise _OpsError("Nepotpun upis mašina.")
+    except Exception as exc:
+        raise _OpsError("Google Sheets nije potvrdio čuvanje projekta. Osveži podatke i proveri „Pregled i izmena“ "
+                        "pre ponovnog pokušaja.") from exc
+
+
+def _ops_save_project(mode, project, day, specs, expected=None, confirmed=False):
+    """Validate the whole project before making any production change."""
+    if not can_edit_module("Administration"):
+        raise _OpsError("Potrebna je dozvola za izmenu administracije.")
+    if mode not in (_PROC_CREATE, _PROC_EXTEND, _PROC_EDIT) or not specs:
+        raise _OpsError("Dodaj najmanje jedan proces.")
+    project = _ops_string(project)
+    if mode == _PROC_EDIT and (len(specs) != 1 or not confirmed):
+        raise _OpsError("Potvrdi datum i izmene procesa.")
+    with _ops_lock():
+        tables = _ops_read_tables()
+        state = _OpsState(tables)
+        sheet_id, ids, records = _ops_read_processes()
+        scopes = _ops_scopes(state, records)
+        known = {_ops_norm(pair) for pair in scopes}
+        if mode == _PROC_CREATE:
+            if any(p == project.casefold() for p, _ in known):
+                raise _OpsError("Projekat već postoji. Izaberi „Dodaj procese“ ili „Pregled i izmena“.")
+        elif not any(p == project for p, q in scopes):
+            raise _OpsError("Izabrani projekat nije pronađen. Osveži spisak projekata.")
+        if mode == _PROC_EXTEND and (not day or day < min(v for k, v in scopes.items() if k[0] == project)):
+            raise _OpsError("Proces ne može početi pre prvog datuma projekta.")
+        normalized, entered = [], set()
+        for idx, spec in enumerate(specs, 1):
+            process = _ops_string(spec["process"])
+            pair = (project, process)
+            try:
+                terms = _ops_validate_terms(day, pair, *spec["terms"])
+            except _OpsError as exc:
+                raise _OpsError(f"Proces {idx} · {exc}") from exc
+            if _ops_norm(pair) in entered:
+                raise _OpsError(f"Proces „{process}“ je naveden više puta.")
+            entered.add(_ops_norm(pair))
+            if mode == _PROC_EDIT:
+                if pair not in scopes or day < scopes[pair]:
+                    raise _OpsError("Proveri datum početka procesa.")
+                if expected != _ops_scope_revision(state, records, pair):
+                    raise _OpsError("Parametri ili mašine su se promenili. Osveži pregled pre ponovnog čuvanja.")
+            elif _ops_norm(pair) in known:
+                raise _OpsError(f"Proces „{process}“ već postoji na ovom projektu.")
+            names = [_ops_string(n) for n in spec.get("machines", [])]
+            if len({m.casefold() for m in names}) != len(names):
+                raise _OpsError(f"Proces „{process}“ ima ponovljenu mašinu.")
+            for m in names:
+                _ops_validate_terms(day, (*pair, m), *terms)
+            normalized.append((pair, terms, names, bool(spec.get("active", True))))
+
+        raw = _ops_raw()[0] if any(r[2] for r in normalized) else None
+        # Daily selections are unrelated to catalog edits and stay untouched.
+        staging = {_OP_REG: list(tables[_OP_REG]), _OP_HIST: list(tables[_OP_HIST]), _OP_DAY: []}
+        who, now, rev = _ops_who(), _ops_clock(), uuid.uuid4().hex
+        rows, changes = [], _ops_groups(list)
+        for pair, terms, names, active in normalized:
+            p, q = pair
+            previous = _ops_process_terms(state, records, pair, day)[1]
+            rows.append([p, q, day.isoformat(), *terms, now, who, rev])
+            action = "PROCESS_DEFAULTS" if mode == _PROC_EDIT else "NEW_PROJECT" if mode == _PROC_CREATE else "ADD_PROCESS"
+            changes[_OP_LOG].append([now, who, action, day.isoformat(), "", p, q, "",
+                                    _ops_json_value(previous or {}),
+                                    _ops_json_value(dict(zip(_OP_PROC_HEADER, rows[-1]))), rev])
+            for name in names:
+                mid, token = None, ()
+                if mode == _PROC_EDIT:
+                    current = _ops_in_scope(state, day, p, q).get(name)
+                    if current is None:
+                        raise _OpsError(f"Mašina {name} nije aktivna u procesu {q} za izabrani datum.")
+                    if all(current[k] == val for k, val in zip(("CT", "Target", "1 shift"), terms)):
+                        continue
+                    mid = current["Machine_ID"]
+                    token = _ops_versions_token(state, mid)
+                    active = True
+                _, batch = _ops_stage_machine(staging, raw, mid, token, day, (p, q, name),
+                                              *terms, active, confirmed=True, revision=rev)
+                for tab, batch_rows in batch.items():
+                    changes[tab].extend(batch_rows)
+        _ops_project_commit(sheet_id, ids, rows, changes)
+        return len(rows), len(changes.get(_OP_HIST, []))
+
+
+def _ops_terms_editor(prefix, values=(None, None, None)):
+    """Use the same units in project setup, process edits and machine administration."""
+    cols = st.columns(3)
+    result = []
+    for col, (name, field, fmt, step), value in zip(cols, [
+        ("Idealan CT (s/kom)", "ct", "%.4f", 0.1),
+        ("Target (kom/smena)", "target", "%.2f", 1.0),
+        ("Open time (min/smena)", "open", "%.2f", 1.0),
+    ], values):
+        val = max(0.0, float(value)) if value is not None else None
+        result.append(col.number_input(name, min_value=0.0, value=val, step=step, format=fmt,
+                                       key=prefix + "_" + field))
+    return tuple(result)
+
+
+def _ops_projects_admin(can_edit):
+    st.subheader("Projekti i procesi")
+    _ops_refresh_button("projects")
+    s = st.session_state
+    if s.get("ops_project_done"):
+        st.success(s.pop("ops_project_done"))
+    state, records = _ops_state(), _ops_process_snapshot()
+    scopes = _ops_scopes(state, records)
+    projects = sorted({p for p, q in scopes}, key=str.casefold)
+    focus = s.pop("ops_project_focus", None)
+    if focus and focus[:2] in scopes:
+        s["ops_project_mode"] = _PROC_EDIT
+        s["ops_project_existing"] = focus[0]
+    else:
+        focus = None
+    today = _now_local().date()
+    if can_edit:
+        modes = [_PROC_CREATE] + ([_PROC_EXTEND, _PROC_EDIT] if projects else [])
+        mode = st.radio("Rad sa projektima", modes, key="ops_project_mode", horizontal=True)
+    else:
+        mode = _PROC_EDIT
+        if not projects:
+            st.info("Još nema projekata.")
+            return
+    project = ""
+    if mode != _PROC_CREATE:
+        project = _ops_options("Projekat", projects, "ops_project_existing")
+    prefix = "ops_pr_" + _ops_id((project, mode, s.get("ops_project_draft", 0)))
+    if mode == _PROC_EDIT:
+        if focus:
+            s[prefix+"_process"] = focus[1]
+            s[prefix+"_date"] = focus[2]
+        day = st.date_input("Stanje i izmene od datuma", min_value=date(1900, 1, 2),
+                            max_value=date(2200, 12, 31), key=prefix+"_date", format="DD.MM.YYYY",
+                            **({} if prefix+"_date" in s else {"value": today}))
+        if not day:
+            return
+        choices = sorted((q for p, q in scopes if p == project), key=str.casefold)
+        overview = []
+        for q in choices:
+            pair = (project, q)
+            values, rec = _ops_process_terms(state, records, pair, day)
+            start = scopes[pair]
+            label = ("Od " + start.strftime("%d.%m.%Y") if day < start else
+                     "Parametri procesa" if rec else "Po mašinama")
+            overview.append({"Proces": q, "CT (s/kom)": values[0], "Target / smena": values[1],
+                             "Open time (min/smena)": values[2], "Aktivne u registru": len(_ops_in_scope(state, day, *pair)),
+                             "Izvor": label})
+        st.dataframe(pd.DataFrame(overview), use_container_width=True, hide_index=True)
+        st.caption("Ako mašine imaju različite vrednosti, zajedničko polje ostaje prazno dok ne postaviš parametre procesa.")
+        q = _ops_options("Proces", choices, prefix+"_process")
+        pair = (project, q)
+        history = sorted((r for r in records if (r["Project"], r["Process"]) == pair),
+                         key=lambda r: (r["Valid_From"], str(r["Changed_At"])), reverse=True)
+        if history:
+            with st.expander("Istorija parametara procesa"):
+                st.dataframe(pd.DataFrame([{"Važi od": r["Valid_From"], "CT": r["terms"][0],
+                    "Target": r["terms"][1], "Open time": r["terms"][2],
+                    "Izmenio": r["Changed_By"], "Sačuvano": str(r["Changed_At"])[:19]} for r in history]),
+                    use_container_width=True, hide_index=True)
+        if day < scopes[pair]:
+            st.info(f"Proces {q} počinje {scopes[pair]:%d.%m.%Y}. Izaberi taj ili kasniji datum.")
+            return
+        machines = _ops_in_scope(state, day, *pair)
+        if machines:
+            st.dataframe(pd.DataFrame([_ops_span(machines[n]) for n in sorted(machines, key=str.casefold)]),
+                         hide_index=True, use_container_width=True)
+        if not can_edit:
+            return
+        values, rec = _ops_process_terms(state, records, pair, day)
+        token = _ops_scope_revision(state, records, pair)
+        key = prefix + _ops_id((day, token))
+        with st.form(key + "_edit"):
+            st.markdown("#### Parametri procesa")
+            terms = _ops_terms_editor(key, values)
+            apply_to = st.multiselect("Primeni nove parametre i na izabrane mašine", sorted(machines, key=str.casefold),
+                                      key=key+"_apply") if machines else []
+            st.caption("Bez izbora mašina, ove vrednosti se nude pri dodavanju nove mašine. "
+                       "Za izabrane mašine promena važi od prikazanog datuma do sledeće njihove izmene. "
+                       "Ovo može promeniti obračun za ranije unose.")
+            confirmed = st.checkbox(f"Potvrđujem izmenu od {day:%d.%m.%Y}.", key=key+"_confirm")
+            submit = st.form_submit_button("Sačuvaj parametre procesa", type="primary")
+        if submit:
+            _, changed = _ops_save_project(mode, project, day, [
+                dict(process=q, terms=terms, machines=apply_to)], expected=token, confirmed=confirmed)
+            s["ops_project_done"] = (f"{project} · {q} · parametri su sačuvani od {day:%d.%m.%Y}. "
+                                     f"Broj izmenjenih mašina je {changed}.")
+            st.rerun()
+        return
+
+    st.caption("Za svaki proces unesi CT, target i otvoreno vreme jedne smene. "
+               "Mašine možeš uneti odmah ili ih naknadno dodati u tabu „Mašine“. "
+               "Za već registrovanu mašinu koristi „Mašine → Izmena / transfer“.")
+    count = s.get(prefix+"_count", 1)
+    with st.form(prefix+"_builder"):
+        if mode == _PROC_CREATE:
+            project = st.text_input("Naziv projekta", key=prefix+"_project", max_chars=120, placeholder="APP550")
+        day = st.date_input("Važi od", today, min_value=date(1900, 1, 2), max_value=date(2200, 12, 31),
+                            key=prefix+"_from", format="DD.MM.YYYY")
+        specs = []
+        for i in range(count):
+            key = prefix + "_p" + str(i)
+            with st.container(border=True):
+                st.markdown(f"#### Proces {i+1}")
+                name = st.text_input("Naziv procesa", max_chars=120, key=key+"_name", placeholder="Inspection Rotor")
+                terms = _ops_terms_editor(key)
+                names = st.text_input("Nove mašine ovog procesa (odvoji zarezom)", key=key+"_machines",
+                                      placeholder="RL1, RL2, RL3")
+                active = st.checkbox("Nove mašine su aktivne u registru", value=True, key=key+"_active")
+                specs.append(dict(process=name, terms=terms, active=active,
+                                  machines=[m.strip() for m in re.split(r"[,;\n]", names) if m.strip()]))
+        left, middle, right = st.columns(3)
+        with left:
+            more = st.form_submit_button("＋ Dodaj proces", use_container_width=True)
+        with middle:
+            less = st.form_submit_button("Ukloni poslednji proces", disabled=count == 1, use_container_width=True)
+        with right:
+            submit = st.form_submit_button("Sačuvaj projekat" if mode == _PROC_CREATE else "Sačuvaj nove procese",
+                                           type="primary", use_container_width=True)
+    if more or less:
+        s[prefix+"_count"] = max(1, count + (1 if more else -1))
+        st.rerun()
+    if submit:
+        with st.spinner("Proveravam procese i čuvam projekat u Google Sheets…"):
+            total, machines = _ops_save_project(mode, project, day, specs)
+        s["ops_project_focus"] = (project.strip(), specs[0]["process"].strip(), day)
+        s["ops_project_draft"] = s.get("ops_project_draft", 0) + 1
+        hint = ("Dnevni izbor se potvrđuje u OEE → Unos → Aktivne mašine." if machines else
+                "Dodaj mašine u Administration → Mašine da bi unos bio dostupan.")
+        s["ops_project_done"] = (f"{project.strip()}   ·   Sačuvano u Google Sheets   ·   Procesa {total}   ·   "
+                                 f"Novih mašina {machines}   ·   Važi od {day:%d.%m.%Y}. " + hint)
+        st.rerun()
+
+
+def _ops_machine_assignment(state, day, old, prefix):
+    """Use saved process settings when adding or transferring an asset, never on an unrelated edit."""
+    records = _ops_process_snapshot()
+    scopes = _ops_scopes(state, records, day)
+    p0, q0 = old.get("Project"), old.get("Process")
+    projects = sorted({p for p, q in scopes}, key=str.casefold)
+    if p0 in projects:
+        projects = [p0] + [p for p in projects if p != p0]
+    a, b = st.columns(2)
+    p = _ops_options("Projekat", projects + [""], prefix+"_project", a,
+                     format_func=lambda p: p or "Ručni unos projekta")
+    choices = sorted((q for project, q in scopes if p == project), key=str.casefold)
+    if p0 == p and q0 in choices:
+        choices = [q0] + [q for q in choices if q != q0]
+    q = _ops_options("Proces", choices + [""], prefix+"_process_"+_ops_id(p), b,
+                     format_func=lambda q: q or "Ručni unos procesa")
+    current = (p, q) == (p0, q0)
+    inherited, record = _ops_process_terms(state, records, (p, q), day)
+    if current or (old and not all(inherited)):
+        initial = tuple(old[k] for k in ("CT", "Target", "1 shift"))
+        if not current:
+            st.info("Za odredište nema zajedničkih parametara. Proveri vrednosti prenete sa mašine.")
+    else:
+        initial = inherited
+        if record:
+            st.caption(f"Vrednosti su preuzete iz procesa {q} od {record['Valid_From']:%d.%m.%Y}. "
+                       "Možeš ih prilagoditi ovoj mašini.")
+        elif any(initial):
+            st.caption("Ponuđene su zajedničke vrednosti aktivnih mašina. Proveri parametre pre upisa.")
+    return p, q, initial
+
 
 
 def _ops_admin(can_edit):
@@ -14474,21 +15138,17 @@ def _ops_admin(can_edit):
                    "Sačuvani dnevni izbor prati ID mašine. Naknadna ispravka parametara menja obračun "
                    "za taj interval. Izvorne redove čuvamo.")
     key += effective.isoformat()
-    # Keep a form tied to the exact history displayed on screen.
+    project, process, initial = _ops_machine_assignment(state, effective, old, key)
+    key += "_" + _ops_id((project, process, initial))
     with st.form(key + "_form"):
-        a, b, c = st.columns(3)
-        name = a.text_input("Mašina", value=old.get("Machine", ""), max_chars=120)
-        project = b.text_input("Projekat", value=old.get("Project", ""), max_chars=120)
-        process = c.text_input("Proces", value=old.get("Process", ""), max_chars=120)
-        a, b, c = st.columns(3)
-        ct = a.number_input("Idealan CT (s/kom)", min_value=0.0, value=max(float(old.get("CT", 0)), 0.0),
-                            step=0.1, format="%.4f")
-        target = b.number_input("Target (kom/smena)", min_value=0.0, value=max(float(old.get("Target", 0)), 0.0),
-                                step=1.0, format="%.2f")
-        minutes = c.number_input("Otvoreno vreme (min/smena)", min_value=0.0,
-                                 value=max(float(old.get("1 shift", 0)), 0.0), step=1.0, format="%.2f")
-        active = st.checkbox("Aktivna mašina", value=_ops_yes(old.get("Active", "YES")))
-        confirmed = st.checkbox(f"Potvrđujem izmene od {effective:%d.%m.%Y}.") if mid else True
+        name = st.text_input("Mašina", value=old.get("Machine", ""), max_chars=120, key=key+"_machine")
+        if not project:
+            project = st.text_input("Naziv projekta", max_chars=120, key=key+"_manual_project")
+        if not process:
+            process = st.text_input("Naziv procesa", max_chars=120, key=key+"_manual_process")
+        ct, target, minutes = _ops_terms_editor(key, initial)
+        active = st.checkbox("Aktivna mašina", value=_ops_yes(old.get("Active", "YES")), key=key+"_active")
+        confirmed = st.checkbox(f"Potvrđujem izmene od {effective:%d.%m.%Y}.", key=key+"_confirmed") if mid else True
         submitted = st.form_submit_button("Sačuvaj verziju" if mid else "Registruj mašinu", type="primary")
     if submitted:
         saved_id = _ops_change(mid, token, effective, (project, process, name), ct, target, minutes, active, confirmed)
@@ -14750,7 +15410,7 @@ if selected_module == "OEE":
         _ops_message(exc)
         _ops_refresh_button("init")
         st.stop()
-    if oee_master.empty:
+    if oee_master.empty and not can_edit_oee:
         st.warning("Registar nema aktivnih mašina. Otvori Administration → Mašine.")
         st.stop()
 
@@ -14811,7 +15471,6 @@ if selected_module == "OEE":
     oee_pages = ["Dashboard", "Daily", "Weekly", "Monthly", "Yearly", "Machine Ranking", "Raw Data"]
     if can_edit_oee:
         oee_pages.insert(0, "OEE Input")
-        oee_pages.insert(1, _OP_PLAN)
     oee_pages.insert(oee_pages.index("Raw Data"), "Maintenance")
     oee_pages.insert(oee_pages.index("Machine Ranking"), "Report Generator")
     oee_pages.insert(oee_pages.index("Report Generator"), _OP_CHECK)
@@ -14823,21 +15482,24 @@ if selected_module == "OEE":
         "OEE Input": "✍️ Unos", "Dashboard": "📊 Dashboard", "Daily": "Dnevno", "Weekly": "Nedeljno",
         "Monthly": "Mesečno", "Yearly": "Godišnje", "Machine Ranking": "🏆 Rang mašina", "Raw Data": "🗂 Podaci",
         "IWON": "🔒 IWON", "Maintenance": "🔧 Zastoji vs održavanje",
-        _OP_PLAN: "📋 Mašine po danu", _OP_CHECK: "✅ Kompletnost",
+        _OP_CHECK: "✅ Kompletnost",
         "Report Generator": "📥 Report Generator",
     }
     oee_page = st.radio("OEE page", oee_pages, horizontal=True, label_visibility="collapsed", key="oee_page_selector",
                         format_func=lambda page: oee_page_labels.get(page, page))
     render_oee_drill_trail(oee_page)
 
-    if oee_page in (_OP_PLAN, _OP_CHECK):
+    if oee_page != "OEE Input":
+        st.session_state.pop("ops_entry_scope", None)
+        _ops_clear_pending()
+    if oee_page == _OP_CHECK:
         try:
-            if oee_page == _OP_PLAN:
-                _ops_daily_page()
-            else:
-                _ops_check_page()
+            _ops_check_page()
         except Exception as exc:
             _ops_message(exc)
+        st.stop()
+    if oee_master.empty and oee_page != "OEE Input":
+        st.info("Dodaj mašine u Administration → Mašine da bi izveštaji bili dostupni.")
         st.stop()
     if oee_page == "Report Generator":
         render_oee_report_generator(oee_master)
@@ -14852,38 +15514,28 @@ if selected_module == "OEE":
         st.stop()
 
     if oee_page == "OEE Input":
-        st.subheader("OEE unos")
-        st.caption("Jedinstveni ključ je: Datum + Project + Process + Machine + Shift. Pojedinačne smene se sabiraju iz sirovih podataka, pa se dnevni Availability, Performance, Q-rate i OEE računaju za ceo dan.")
+        try:
+            selection = _ops_entry()
+        except Exception as exc:
+            _ops_message(exc)
+            _ops_refresh_button("entry_error")
+            st.stop()
+        if selection is None:
+            st.stop()
+        selected_date, selected_project, selected_process, selected_machine, selected_shift, ct, target, shift_min = selection
 
         if st.session_state.pop("oee_clear_after_save", False):
             clear_oee_operational_input_fields()
 
-        if "oee_last_success" in st.session_state:
-            st.success(st.session_state.pop("oee_last_success"))
         if "_oee_save_notification_warning" in st.session_state:
             st.warning(st.session_state.pop("_oee_save_notification_warning"))
 
-        # IMPORTANT:
-        # Project / Process / Machine must be OUTSIDE st.form.
-        # Streamlit forms do not refresh dependent dropdowns until submit,
-        # so cascading dropdowns inside a form show stale options.
-        _ops_focus_input()
-        col_date, col_shift = st.columns(2)
-        with col_date:
-            selected_date = st.date_input("Datum", max_value=_now_local().date(), format="DD.MM.YYYY", key="oee_selected_date",
-                                          **({} if "oee_selected_date" in st.session_state else {"value": _now_local().date()}))
-        with col_shift:
-            selected_shift = st.selectbox("Shift", OEE_SHIFT_OPTIONS, key="oee_shift_selector")
-
-        if not selected_date:
-            st.stop()
-        selected_project, selected_process, selected_machine, ct, target, shift_min = _ops_plan_input(oee_master, selected_date)
         context_key = (selected_date, selected_project, selected_process, selected_machine, selected_shift)
         current_terms = (context_key, ct, target, shift_min)
         form_changed = st.session_state.get("ops_input_terms", current_terms) != current_terms
         st.session_state["ops_input_terms"] = current_terms
         if st.session_state.get("ops_input_key") != context_key or form_changed:
-            for pending_key in ("oee_pending_row", "oee_existing_row", "oee_pending_alloc"):
+            for pending_key in ("oee_pending_row", "oee_existing_row", "oee_existing_snapshot", "oee_pending_alloc"):
                 st.session_state.pop(pending_key, None)
             clear_oee_operational_input_fields()
             st.session_state["ops_input_key"] = context_key
@@ -15004,13 +15656,23 @@ if selected_module == "OEE":
         total_preview = ok_pcs + nok_pcs
         st.caption(f"CW {pd.to_datetime(selected_date).isocalendar().week} · {_SR_WEEKDAYS[pd.to_datetime(selected_date).weekday()]} · "
                    f"ukupno komada {total_preview}")
-        submitted = st.button("💾 Sačuvaj / proveri postojeći zapis", type="primary", use_container_width=True, key="oee_save_btn")
+        save_col, check_col = st.columns([2, 1])
+        submitted = save_col.button("💾 Sačuvaj / proveri postojeći zapis", type="primary",
+                                    use_container_width=True, key="oee_save_btn")
+        inspect_sheet = check_col.button("🔎 Proveri u Google Sheets", key="ops_verify_sheet",
+                                         use_container_width=True,
+                                         help="Pročitaj red za izabrani datum, projekat, proces, mašinu i smenu bez upisa.")
+        proof_key = _ops_proof_key(*context_key)
+        proof_box = st.container()
+        if inspect_sheet:
+            _ops_check_existing(proof_key)
 
         if submitted:
+            _ops_proofs().pop(proof_key, None)
             if form_changed:
                 st.warning("Izbor ili parametri mašine su promenjeni. Proveri polja pa potvrdi unos ponovo.")
                 st.stop()
-            for pending_key in ("oee_pending_row", "oee_existing_row", "oee_pending_alloc"):
+            for pending_key in ("oee_pending_row", "oee_existing_row", "oee_existing_snapshot", "oee_pending_alloc"):
                 st.session_state.pop(pending_key, None)
             if selected_shift == "All shifts" and len(included_shifts) < 2:
                 st.error("Za All shifts izaberi najmanje dve smene. Za jednu smenu koristi 1st, 2nd ili 3rd shift direktno.")
@@ -15035,68 +15697,56 @@ if selected_module == "OEE":
                     included_shifts=included_shifts,
                 )
                 try:
-                    ws = get_oee_input_ws()
-                    existing = find_oee_existing_record(
-                        ws, selected_date, selected_project, selected_process, selected_machine, selected_shift
-                    )
-                    existing_row = existing["exact_row"]
-                    if existing["conflicts"]:
-                        conflict_names = ", ".join(sorted({item["shift"] for item in existing["conflicts"]}))
-                        st.error(
-                            f"Ne može da se kombinuje '{selected_shift}' sa postojećim unosom: {conflict_names}. "
-                            "Za isti datum/project/process/machine koristi ili pojedinačne smene, ili jedan All shifts unos."
-                        )
-                    elif existing_row:
-                        st.session_state["oee_pending_row"] = row_values
-                        st.session_state["oee_existing_row"] = existing_row
-                        st.warning(f"Zapis već postoji za {pd.to_datetime(selected_date).strftime('%d.%m.%Y')} / {selected_project} / {selected_process} / {selected_machine} / {selected_shift}. Klikni UPDATE ako želiš da zameniš postojeći red.")
-                    else:
-                        save_oee_record(row_values, existing_row=None, ws=ws)
-                        _save_pending_oee_allocation()
-                        st.session_state["oee_last_success"] = "✅ Novi OEE zapis je sačuvan. Operativna polja su očišćena."
-                        st.session_state["oee_clear_after_save"] = True
-                        st.rerun()
-                except _OpsError as exc:
+                    save_oee_record(row_values)
+                    _save_pending_oee_allocation()
+                    st.session_state["oee_clear_after_save"] = True
+                    st.rerun()
+                except _OpsExisting as exc:
+                    st.session_state["oee_pending_row"] = row_values
+                    st.session_state["oee_existing_row"] = exc.row_id
+                    st.session_state["oee_existing_snapshot"] = _ops_proofs()[proof_key]["saved"]
+                except Exception as exc:
                     _ops_message(exc)
-                except Exception as e:
-                    st.error("Nije uspeo upis u OEE_input. Proveri permission service account-a, Sheet ID i naziv taba.")
-                    st.write(e)
 
         if "oee_pending_row" in st.session_state and "oee_existing_row" in st.session_state:
+            proposal = st.session_state["oee_pending_row"]
+            st.warning(f"Zapis već postoji u redu {st.session_state['oee_existing_row']}. "
+                       f"UPDATE će upisati OK {proposal[9]}, NOK {proposal[10]}, zastoj {proposal[12]} min "
+                       f"i organizacione gubitke {proposal[13]} min. Proveri postojeće vrednosti pre izmene.")
             col_update, col_cancel = st.columns(2)
             with col_update:
                 if st.button("✅ UPDATE existing record", use_container_width=True, key="oee_update_existing"):
                     try:
                         pending = st.session_state["oee_pending_row"]
-                        # Re-find the row right before writing: rows can move between
-                        # the duplicate warning and the click on UPDATE.
-                        live_ws = get_oee_input_ws()
-                        live = find_oee_existing_record(
-                            live_ws, parse_mixed_datetime(pending[0]), pending[3], pending[4], pending[5], pending[16]
-                        )
-                        target_row = live["exact_row"]
-                        if target_row is None:
-                            raise _OpsError("Zapis više ne postoji. Ponovo proveri podatke pre čuvanja.")
-                        if live["conflicts"]:
-                            raise ValueError("U međuvremenu je unet konfliktni zapis za drugu smenu. Proveri podatke.")
-                        save_oee_record(pending, existing_row=target_row, ws=live_ws)
+                        current_row = build_oee_row(
+                            selected_date, selected_project, selected_process, selected_machine,
+                            ct, target, shift_min, number_of_shifts, ok_pcs, nok_pcs, down_time, org_loss,
+                            submitted_by=get_current_oee_submitter(), shift=selected_shift, included_shifts=included_shifts)
+                        checked = oi.check_allocation(down_time, org_loss, logged_events, alloc_df, load_downtime_causes())
+                        if (current_row != pending or checked["errors"] or
+                                not _ops_equal_causes(checked["allocation"], st.session_state["oee_pending_alloc"]["allocation"])):
+                            raise _OpsError("Polja su izmenjena. Ponovo klikni „Sačuvaj“ da proveriš nove podatke.")
+                        save_oee_record(pending, existing_row=st.session_state["oee_existing_row"])
                         _save_pending_oee_allocation()
                         del st.session_state["oee_pending_row"]
                         del st.session_state["oee_existing_row"]
-                        st.session_state["oee_last_success"] = "✅ Postojeći OEE zapis je ažuriran. Operativna polja su očišćena."
+                        st.session_state.pop("oee_existing_snapshot", None)
                         st.session_state["oee_clear_after_save"] = True
                         st.rerun()
-                    except _OpsError as exc:
+                    except Exception as exc:
+                        for key in ("oee_pending_row", "oee_existing_row", "oee_existing_snapshot", "oee_pending_alloc"):
+                            st.session_state.pop(key, None)
                         _ops_message(exc)
-                    except Exception as e:
-                        st.error("Update nije uspeo.")
-                        st.write(e)
             with col_cancel:
                 if st.button("❌ Cancel update", use_container_width=True, key="oee_cancel_update"):
                     st.session_state.pop("oee_pending_alloc", None)
+                    st.session_state.pop("oee_existing_snapshot", None)
                     del st.session_state["oee_pending_row"]
                     del st.session_state["oee_existing_row"]
                     st.info("Update je otkazan.")
+
+        with proof_box:
+            _ops_show_receipt(proof_key)
 
     if oee_page != "OEE Input":
         try:
