@@ -179,7 +179,7 @@ PASSWORD_HASH_ITERATIONS = 600_000
 LOGIN_MAX_ATTEMPTS = 5
 LOGIN_ATTEMPT_WINDOW_SEC = 15 * 60
 
-APP_VERSION = "v11.3.1"
+APP_VERSION = "v11.4.0"
 TARGET_ACTIVITIES_PER_DAY = 4
 BACKGROUND_IMAGE = "project_department.jpg"
 APP_LOGO_BASE64 = "iVBORw0KGgoAAAANSUhEUgAAAUAAAABMCAMAAAAr+55XAAAAkFBMVEXsXljxl5NSZJ1dq9Oi0ugrZqEnoNM5InIIgruYrMvlGA9njrmJlbrU1+PrQzs2PIFGM3tzxeXvg33ButGGeaf2wb5RO4L+/v4mVpUCmtIZU5UWTI8CeLTw6exUeaoCicTP2ecEaaYwR4npNy+puNL51tVBKnXmIxvV5vGQpsf1t7T3yMa5x9znKyNriLQ7NHu67e2TAAAAMHRSTlP///////////////////////////////////////////////////////////////9Ppz/1AAAPl0lEQVR42u2cC3uiOBeAuaqIaC8zA8WGYoVyUen//3ffOScXEsWK03Z3n89mn53BkATy5lxDdq34YvFcV/vlPomiV05cL77RYl1qULuTp6f7/vf9RADU6rynp4lb/wAcwucBr4kubfdPpwAnT9jqvv4BeKq9HNak11BvMqbqByCWSElbL4K1onVfR8dm8ekG9fgjgJKVEi7Pu3cnsnICnsPD6lpr9gPwHMF7oNdLmgI2uQeoExPzNxeW5xda5Dn7gufkef1pgOheJZtTegri04BfGfmSERMvaxAy/9bKvlmEmeOEYVMMz44VTdg5TgYN2An40VhZEdAoXdjs2acA1mexDaK8VoHrzs/CLMtC39n3b9/5WIclP5pWl6xlSbPmdGp1k6WyQXLcoEmcTCthFxb5ML0w658Dw0SfCWM0Jf56fnGeAQkoyTopegoO1UGlvzcaA740kSVdJ93x84oO8KkGadIZ/UP+LFWgzdAi7LuE3+QF+mRN/YlA2iT4Ao7WE8U9Znu9Acwz+Zp+D5CpSmdvwk6Mkq4zc2KFr02cGhgDLMy7BCfpjgiyxteXSaxEln8iE1FK/PICoYtXq5eu6xrcCtRKtn8DMB0CmA4APOGHDTpDdJKTFuvsQ4DI2CRYd6eD0Erkfw3wHhBReRrMdzEslA2uz4fHA2RhMjAxX5sXCwemnjQfAzRsx/AqiffLrwGokXAFnRc9QqlBgZUgRj3Cvo03DuZ4gHs/HZqXq/uIoQaa8g0CTBJXl780OVPSswQHALo9CclPbRXUZPyguBAAepGUwiOCUOF+LcBFMggwY32vYeEJLgBch0x7yPmyPmcHrQG3AShcg5+Qp/rIcWAuEnGB0wnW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"
@@ -2398,6 +2398,7 @@ def require_login():
 
 
 def logout():
+    st.session_state.pop("_oee_cache_report_download", None)
     _delete_remember_cookie()
     for key in ["authenticated", "user", "selected_module", "remember_me_active", "remember_restore_attempted"]:
         st.session_state.pop(key, None)
@@ -3593,9 +3594,8 @@ def load_oee_input():
     return prepare_oee_input_data(raw)
 
 
-def prepare_oee_input_data(df_raw):
-    if df_raw is None or df_raw.empty:
-        return pd.DataFrame(), []
+def _oee_input_columns(df_raw):
+    """Canonical column names before any numeric fallback or date filtering."""
     df = clean_columns(df_raw)
     rename_map = {}
     for col in df.columns:
@@ -3630,7 +3630,15 @@ def prepare_oee_input_data(df_raw):
     for col in optional_cols:
         if col not in df.columns:
             df[col] = ""
-    df = df[required + optional_cols].copy()
+    return df[required + optional_cols].copy(), []
+
+
+def prepare_oee_input_data(df_raw):
+    if df_raw is None or df_raw.empty:
+        return pd.DataFrame(), []
+    df, missing = _oee_input_columns(df_raw)
+    if missing:
+        return df, missing
     # IMPORTANT:
     # OEE must be calculated by the real production date from column "Datum",
     # not by the order in which rows are entered in Google Sheets.
@@ -12443,6 +12451,989 @@ def show_oee_clean_view(period_base, metric_col, machine_filter, period_label, t
         st.dataframe(format_oee_percent_columns(table[table_cols]), use_container_width=True)
 
 
+# ===================== OEE / Excel Report Generator (v11.4.0) =====================
+# Read-only. The approved report layout is embedded so deployment still needs one
+# main file. No external template paths, temporary report files or cross-user caches.
+from copy import deepcopy as _report_copy
+from xml.etree import ElementTree as _report_xml
+from zipfile import ZipFile as _ReportZip, ZIP_DEFLATED as _REPORT_DEFLATE
+import calendar as _report_calendar
+
+_REPORT_METRICS = {
+    "Machine_OEE_CT_%": "Machine OEE CT",
+    "Machine_OEE_Target_%": "Machine OEE Target",
+    "Plant_OEE_CT_%": "Plant OEE CT",
+    "Plant_OEE_Target_%": "Plant OEE Target",
+    "IWON_OEE_%": "IWON plan",
+}
+_REPORT_IWON = "IWON_OEE_%"
+_REPORT_PERIODS = {"Daily": "Dnevni", "Weekly": "Nedeljni", "Monthly": "Mesečni", "Yearly": "Godišnji"}
+_REPORT_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+_REPORT_KEY = "_oee_cache_report_download"
+
+
+class _OEEReportIssue(ValueError):
+    """A validation message safe for display to the signed-in report user."""
+
+
+def _report_period(kind, reference):
+    """An inclusive period and all of its slots, even those without production."""
+    d = pd.Timestamp(reference).date()
+    if kind == "Daily":
+        start = end = d
+        label, unit = d.strftime("%d.%m.%Y"), "day"
+    elif kind == "Weekly":
+        start = d - timedelta(days=d.weekday())
+        end = start + timedelta(days=6)
+        year, week, _ = start.isocalendar()
+        label, unit = f"{year}-CW{week:02d}", "day"
+    elif kind == "Monthly":
+        start = d.replace(day=1)
+        end = d.replace(day=_report_calendar.monthrange(d.year, d.month)[1])
+        label, unit = d.strftime("%Y-%m"), "week"
+    elif kind == "Yearly":
+        start, end = date(d.year, 1, 1), date(d.year, 12, 31)
+        label, unit = str(d.year), "month"
+    else:
+        raise _OEEReportIssue("Nepoznat period izveštaja.")
+    slots = []
+    cursor = start
+    while cursor <= end:
+        if unit == "day":
+            name = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")[cursor.weekday()]
+            name += cursor.strftime(" %d.%m")
+            last = cursor
+        elif unit == "week":
+            year, week, _ = cursor.isocalendar()
+            name = f"{year}-CW{week:02d}"
+            last = min(end, cursor + timedelta(days=6 - cursor.weekday()))
+        else:
+            name = _REPORT_MONTHS[cursor.month - 1]
+            last = cursor.replace(day=_report_calendar.monthrange(cursor.year, cursor.month)[1])
+        slots.append((name, cursor, last))
+        cursor = last + timedelta(days=1)
+    return dict(kind=kind, start=start, end=end, label=label, unit=unit, slots=slots)
+
+
+def _report_table_error(table, rows, what):
+    indices = list(dict.fromkeys(int(i) + 2 for i in rows))
+    nums = ", ".join(str(i) for i in indices[:10]) + (" …" if len(indices) > 10 else "")
+    raise _OEEReportIssue(f"{table} — {what}. Proveri redove {nums}.")
+
+
+def _report_actuals(raw, project, period, metric, table, process=None, machine=None):
+    """Validate original cells before the dashboard's normal zero-filling step."""
+    if not len(raw.columns):
+        raise _OEEReportIssue(f"Tab {table} nema zaglavlje.")
+    df, missing = _oee_input_columns(raw)
+    if missing:
+        raise _OEEReportIssue(f"U {table} nedostaju kolone " + ", ".join(missing))
+    if not df.columns.is_unique:
+        raise _OEEReportIssue(f"U {table} postoje kolone istog naziva.")
+    for key in ("Project", "Process", "Machine", "Shift"):
+        df[key] = df[key].fillna("").astype(str).str.strip()
+    df = _oee_filter_scope(df, project, process).copy()
+    if machine:
+        df = df[df["Machine"].eq(machine)].copy()
+    if df.empty:
+        return df
+    dates = parse_oee_date_series(df["Datum"])
+    if dates.isna().any():
+        _report_table_error(table, df.index[dates.isna()], "nedostaje datum ili ima neispravan format")
+    df["Datum"] = dates
+    df = df[dates.between(pd.Timestamp(period["start"]), pd.Timestamp(period["end"]))].copy()
+    if df.empty:
+        return df
+    bad_key = df["Process"].eq("") | df["Machine"].eq("")
+    if bad_key.any():
+        _report_table_error(table, df.index[bad_key], "nedostaje proces ili mašina")
+    quantities = ["OK pcs.", "NOK pcs.", "Total Pcs"]
+    required = ["Open time", "Number of shifts", "Down time", "Organisational loss"] + quantities
+    if metric.endswith("_CT_%"):
+        required.append("CT_s")
+    elif metric.endswith("_Target_%"):
+        required.append("Target pcs.")
+    for key in required:
+        nums = pd.to_numeric(df[key], errors="coerce")
+        bad = nums.isna() | ~np.isfinite(nums) | (nums < 0)
+        if key in quantities:
+            bad |= nums.mod(1).ne(0)
+        if key in ("Open time", "Number of shifts", "CT_s"):
+            bad |= nums.eq(0)
+        if bad.any():
+            _report_table_error(table, df.index[bad], f"neispravno ili prazno polje {key}")
+        df[key] = nums
+    mismatch = df["OK pcs."] + df["NOK pcs."] != df["Total Pcs"]
+    if mismatch.any():
+        _report_table_error(table, df.index[mismatch], "OK + NOK se razlikuje od Total Pcs")
+    excess = df["Down time"] + df["Organisational loss"] > df["Open time"] + 1e-7
+    if excess.any():
+        _report_table_error(table, df.index[excess], "zbir gubitaka premašuje otvoreno vreme")
+    # Same production date, project, process and machine can legitimately have three shifts.
+    # Legacy blank Shift is an all-shifts entry, as on the OEE Input page.
+    shift = df["Shift"].str.casefold().replace("", "all shifts")
+    for prefix in ("1st", "2nd", "3rd"):
+        shift = shift.mask(shift.str.startswith(prefix), prefix)
+    keys = ["Datum", "Project", "Process", "Machine"]
+    check = df[keys].assign(_shift=shift)
+    repeated = check.duplicated(keys + ["_shift"], keep=False)
+    combined = check["_shift"].eq("all shifts").groupby([check[k] for k in keys]).transform("any")
+    conflict = repeated | (combined & check.duplicated(keys, keep=False))
+    if conflict.any():
+        _report_table_error(table, df.index[conflict], "duplirane smene ili preklapanje sa All shifts")
+    prepared, missing = prepare_oee_input_data(df)
+    if missing or len(prepared) != len(df):
+        raise _OEEReportIssue(f"Nisu učitani svi izabrani redovi iz {table}.")
+    by_day = {}
+    for i, (_, first, last) in enumerate(period["slots"]):
+        for n in range((last - first).days + 1):
+            by_day[first + timedelta(days=n)] = i
+    prepared["_report_slot"] = prepared["Datum"].dt.date.map(by_day)
+    return prepared
+
+
+def _report_saved_iwon(project, period, process=None, machine=None):
+    """Use stored scenarios only. Never call planning / refresh / upsert paths."""
+    if not can_see_iwon():
+        raise _OEEReportIssue("Nemaš pristup IWON planu.")
+    ws, table = open_first_existing_worksheet(get_client(), OEE_IWON_SHEET_ID, OEE_IWON_RESULT_SHEET_NAMES)
+    data = clean_columns(_worksheet_range_to_dataframe(ws, "A:J"))
+    required = ["Year", "CW", "Project", "Process", "Machine", "OEE"]
+    if not data.columns.is_unique or not set(required).issubset(data.columns):
+        raise _OEEReportIssue(f"Proveri zaglavlje {table}. Očekuju se Year, CW, Project, Process, Machine i OEE.")
+    for key in ("Project", "Process", "Machine"):
+        data[key] = data[key].fillna("").astype(str).str.strip()
+    # Use the same spelling rules as the dedicated IWON screen (e.g. APP-550 / APP550).
+    data = data[data["Project"].map(oi._alnum).eq(oi._alnum(project))].copy()
+    data["Project"] = project
+    if process:
+        data = data[data["Process"].map(oi._alnum).eq(oi._alnum(process))].copy()
+        data["Process"] = process
+    if machine:
+        data = data[data["Machine"].str.casefold().eq(machine.casefold())].copy()
+    for key in ("Year", "CW"):
+        data[key] = pd.to_numeric(data[key], errors="coerce")
+        low, high = (1, 53) if key == "CW" else (1900, 9999)
+        bad = data[key].isna() | data[key].mod(1).ne(0) | ~data[key].between(low, high)
+        if bad.any():
+            _report_table_error(table, data.index[bad], f"neispravan {key}")
+        data[key] = data[key].astype(int)
+    weeks = set()
+    cursor = period["start"]
+    while cursor <= period["end"]:
+        weeks.add(cursor.isocalendar()[:2])
+        cursor += timedelta(days=7 - cursor.weekday())
+    data = data.loc[[(y, w) in weeks for y, w in zip(data["Year"], data["CW"])]].copy()
+    if data.empty:
+        return data
+    for key in ("Availability", "Performance", "Quality", "OEE"):
+        if key not in data:
+            data[key] = np.nan
+        empty = data[key].fillna("").astype(str).str.strip().eq("")
+        data[key] = pd.to_numeric(data[key], errors="coerce")
+        bad = ~data[key].between(0, 100)
+        if key != "OEE":
+            bad &= ~empty
+        if bad.any():
+            _report_table_error(table, data.index[bad], f"neispravan procenat {key}")
+    bad = data["Process"].eq("") | data["Machine"].eq("")
+    if bad.any():
+        _report_table_error(table, data.index[bad], "nedostaje proces ili mašina IWON plana")
+    check = data[["Year", "CW"]].assign(p=data["Process"].map(oi._alnum), m=data["Machine"].str.casefold())
+    dup = check.duplicated(keep=False)
+    if dup.any():
+        _report_table_error(table, data.index[dup], "isti IWON plan je upisan više puta")
+    return data
+
+
+def _report_events(rows, warnings):
+    """Read existing events without the create-tab / add-column side effects of _tab_frame."""
+    if rows.empty or rows["Down time"].sum() + rows["Organisational loss"].sum() <= 0:
+        return pd.DataFrame()
+    try:
+        values = get_worksheet(OEE_SHEET_ID, OEE_EVENTS_SHEET_NAME).get_all_values()
+        needed = {"Datum", "Project", "Process", "Machine", "Shift", "Cause", "Loss_Type", "Minutes", "Status", "Event_ID"}
+        headers = _canonical_header_map(values[0] if values else [], oi.DOWNTIME_EVENT_COLUMNS)
+        if not needed.issubset(headers.values()):
+            raise ValueError("event header")
+        frame = _records_frame_from_values(values, oi.DOWNTIME_EVENT_COLUMNS)
+        frame = frame[frame["Project"].str.strip() == rows["Project"].iloc[0]].copy()
+        events = oi.normalize_events(frame)
+        if events.empty:
+            return events
+        events = events.copy()
+        events["Datum"] = pd.to_datetime(events["Datum"], errors="coerce").dt.normalize()
+        if "Status" in events:
+            events = events.loc[events["Status"].astype(str).str.strip().eq(oi.STATUS_DONE)].copy()
+        # Do not rank an event logged for a shift whose production has not been submitted.
+        allowed = set()
+        for day, proc, mach, shift, included in rows[
+            ["Datum", "Process", "Machine", "Shift", "Included_Shifts"]
+        ].itertuples(index=False, name=None):
+            code = oi.shift_code(shift)
+            codes = {code}
+            if code == "ALL":
+                selected = {oi.shift_code(v.strip()) for v in re.split(r"[,|;]+", included) if v.strip()}
+                codes.update(selected or {"1st", "2nd", "3rd"})
+            allowed.update((day, proc, mach, s) for s in codes)
+        keep = [(d, p, m, oi.shift_code(s)) in allowed for d, p, m, s in
+                events[["Datum", "Process", "Machine", "Shift"]].itertuples(index=False, name=None)]
+        events = events.loc[keep].copy()
+        ids = events["Event_ID"].fillna("").astype(str).str.strip()
+        duplicate = ids.ne("") & ids.duplicated(keep="first")
+        if duplicate.any():
+            warnings.append("Ponovljeni Event_ID je uračunat samo jednom.")
+        return events.loc[~duplicate].copy()
+    except Exception as exc:
+        warnings.append(f"DOWNTIME_EVENTS nije dostupan ({type(exc).__name__}). Izveštaj sadrži ukupne gubitke bez rangiranja uzroka.")
+        return None
+
+
+def _report_losses(rows, events, machines, warnings):
+    """Use only events for this process, date and machine, as on the OEE Pareto."""
+    result = []
+    groups = {m: g for m, g in rows.groupby("Machine", sort=False)} if not rows.empty else {}
+    for name in machines:
+        frame = groups.get(name)
+        if frame is None:
+            result.append((name, None, None, None, "No production records"))
+            continue
+        total = float(frame["Down time"].sum() + frame["Organisational loss"].sum())
+        if total <= 0:
+            result.append((name, None, None, None, "No reported losses"))
+            continue
+        if events is None:
+            result.append((name, None, None, None, "Cause log unavailable"))
+            continue
+        ranked = []
+        if not events.empty:
+            matching = events[(events["Machine"] == name) & events["Datum"].isin(frame["Datum"])]
+            if not matching.empty:
+                try:
+                    pareto = oi.loss_pareto(matching, frame)
+                    if not pareto.empty:
+                        causes = pareto["Cause"].fillna("").astype(str).str.strip()
+                        named = pareto.loc[causes.ne("") & causes.ne(oi.UNCAUSED)].copy()
+                        named["Minutes"] = pd.to_numeric(named["Minutes"], errors="coerce")
+                        named = named[named["Minutes"].gt(0)].copy()
+                        named["_cause"] = named["Cause"].astype(str).str.strip().str.casefold()
+                        ranked = (named.groupby("_cause", sort=False)
+                                  .agg(Cause=("Cause", "first"), Minutes=("Minutes", "sum"))
+                                  .sort_values(["Minutes", "Cause"], ascending=[False, True])
+                                  .to_dict("records"))
+                except Exception as exc:
+                    warnings.append(f"{frame['Process'].iloc[0]} / {name} — uzroci nisu obrađeni ({type(exc).__name__}).")
+                    result.append((name, None, None, None, "Cause analysis unavailable"))
+                    continue
+        if not ranked:
+            result.append((name, None, None, None, f"No causes recorded for {total:,.1f} min"))
+            continue
+        named_total = sum(x["Minutes"] for x in ranked)
+        diff = total - named_total
+        note = f"Assigned {named_total:,.1f} of {total:,.1f} min"
+        if diff > 0.05:
+            note += f" ({diff:,.1f} min unassigned)"
+        elif diff < -0.05:
+            note += " (check event durations)"
+            warnings.append(f"{frame['Process'].iloc[0]} / {name} — minuti uzroka premašuju zbir prijavljenih gubitaka.")
+        for rank, item in enumerate(ranked[:3], 1):
+            result.append((name, rank, str(item["Cause"]), float(item["Minutes"]), note if rank == 1 else ""))
+    return result
+
+
+def _report_actual_rates(record, metric):
+    # Zero with a valid denominator is real. Missing denominators are blank in Excel.
+    if not record:
+        return [None] * 4
+    a, p = get_oee_component_columns(metric)
+    is_plant = metric.startswith("Plant_")
+    base = "Open_Time" if is_plant else "Machine_Available_Time"
+    pbase = "Target_pcs" if metric.endswith("_Target_%") else (
+        "Plant_Run_Time" if is_plant else "Machine_Run_Time")
+    parts = [float(record[k]) / 100 if float(record[w]) > 0 else None
+             for k, w in ((a, base), (p, pbase), ("Quality_%", "Total_Pcs"))]
+    return [float(record[metric]) / 100 if None not in parts else None] + parts
+
+
+def _report_plan_rates(record, weekly=False):
+    if not record:
+        return [None] * 4
+    fields = ("OEE" if weekly else _REPORT_IWON, "Availability", "Performance", "Quality")
+    return [float(record[k]) / 100 if pd.notna(record[k]) else None for k in fields]
+
+
+def _report_iwon_lookup(rows, saved, project, process, period, machine, warnings):
+    """For single CW use its actual stored values, including future weekly plans.
+    For longer periods reuse the app's roll-up with the selected dates' production weights.
+    """
+    scope = (machine or "GLOBAL").casefold()
+    missing = set()
+    if period["kind"] in ("Daily", "Weekly"):
+        by_machine = {r["Machine"].casefold(): r for r in saved.to_dict("records")}
+        by_slot = {int(k): by_machine[scope] for k in rows.get("_report_slot", pd.Series(dtype=int)).unique()
+                   if scope in by_machine}
+        if not rows.empty:
+            for m in set(rows["Machine"].str.casefold()) | {scope}:
+                if m not in by_machine:
+                    missing.add(m)
+        weekly = True
+        coverage = "Weekly plan applies to each day with production records."
+        if not saved.empty and saved[["Availability", "Performance", "Quality"]].isna().any().any():
+            coverage += " Missing plan components are blank."
+            warnings.append(f"{process} — neke A/P/Q vrednosti nedostaju u sačuvanom IWON planu.")
+    elif not rows.empty:
+        overall, missing_rows = aggregate_iwon_period(
+            rows, project, process, include_global=machine is None, iwon_data=saved)
+        timeline, _ = aggregate_iwon_period(
+            rows, project, process, group_cols=["_report_slot"], include_global=machine is None, iwon_data=saved)
+        by_machine = {r["Machine"].casefold(): r for r in overall.to_dict("records")}
+        by_slot = {int(r["_report_slot"]): r for r in timeline.to_dict("records")
+                   if r["Machine"].casefold() == scope}
+        for item in missing_rows.to_dict("records"):
+            missing.add(f"{item['IWON_Machine']} {int(item['Godina'])}-CW{int(item['Week']):02d}")
+        global_row = by_machine.get(scope, {})
+        covered = int(global_row.get("Covered_CWs", 0))
+        expected = int(rows[["Godina", "Week"]].drop_duplicates().shape[0])
+        coverage = f"Weighted IWON plan covers {covered} of {expected} weeks with production records."
+        weekly = False
+    else:
+        by_machine, by_slot, weekly = {}, {}, False
+        coverage = "No production records for weighting the weekly plan."
+    if missing:
+        warnings.append(f"{process} — nedostaju IWON planovi za " + ", ".join(sorted(missing)[:10])
+                        + (" …" if len(missing) > 10 else "") + ". Prikazan je samo raspoloživi deo plana.")
+    return (_report_plan_rates(by_machine.get(scope), weekly),
+            {k: _report_plan_rates(v, weekly) for k, v in by_machine.items()},
+            {k: _report_plan_rates(v, weekly) for k, v in by_slot.items()},
+            coverage, bool(missing))
+
+
+def _report_process(rows, saved, events, project, process, machines, machine, period, metric, ref, warnings):
+    """Align the report with the manager card, machine table and time chart in v11.3.1."""
+    planning = metric == _REPORT_IWON
+    if rows.empty:
+        total, machine_totals, time_totals = {}, {}, {}
+        shifts, machine_shifts, time_shifts = None, {}, {}
+    else:
+        total = aggregate_oee_as_weighted_daily(rows).iloc[0].to_dict()
+
+        def breakdown(key):
+            aggregated = aggregate_oee(rows, [key])
+            return (aggregated.set_index(key).to_dict("index"),
+                    rows.groupby(key)["Number of shifts"].sum().to_dict())
+
+        machine_totals, machine_shifts = breakdown("Machine")
+        time_totals, time_shifts = breakdown("_report_slot")
+        shifts = float(rows["Number of shifts"].sum())
+        for sample in (machine_totals, time_totals):
+            if sum(int(r["Records"]) for r in sample.values()) != len(rows):
+                raise _OEEReportIssue(f"{process} — broj redova se ne slaže sa izvorom.")
+    if planning:
+        top, m_rates, t_rates, note, incomplete = _report_iwon_lookup(
+            rows, saved, project, process, period, machine, warnings)
+        status = "Partial plan" if incomplete else "IWON plan"
+        if top[0] is None:
+            status = "No overall plan" if not rows.empty else "No data"
+    else:
+        top = _report_actual_rates(total, metric)
+        note = "The summary uses weighted daily results. Machine and time rows use the same grouped totals as the dashboard."
+        status = "No records" if rows.empty else ("No rate" if top[0] is None else "Actual")
+        if not rows.empty and top[0] is None:
+            warnings.append(f"{process} — nema osnovice za obračun ukupnog OEE. Nedefinisane stope su prazne.")
+
+    def line(label, rates, shift_count, actual):
+        value = rates[0]
+        gap = (value - ref) * 100 if value is not None else None
+        return [label, *rates, shift_count, ref, gap,
+                actual.get("OK_pcs"), actual.get("NOK_pcs"), actual.get("Down_Time"),
+                actual.get("Organisational_Loss"), int(actual.get("Records", 0))]
+
+    summary = line("", top, shifts, total)[1:]
+    summary.insert(7, total.get("Open_Time"))
+    m_lines, t_lines = [], []
+    for key in machines:
+        raw = machine_totals.get(key, {})
+        rates = m_rates.get(key.casefold(), [None] * 4) if planning else _report_actual_rates(raw, metric)
+        m_lines.append(line(key, rates, machine_shifts.get(key), raw))
+    for k, (label, _, _) in enumerate(period["slots"]):
+        raw = time_totals.get(k, {})
+        rates = t_rates.get(k, [None] * 4) if planning else _report_actual_rates(raw, metric)
+        t_lines.append(line(label, rates, time_shifts.get(k), raw))
+    reported = sum(int(x[-1] > 0) for x in m_lines)
+    if not planning and top[0] is not None and any(x[-1] and x[1] is None for x in m_lines + t_lines):
+        status = "Partial rates"
+        warnings.append(f"{process} — neke stope nije moguće izračunati. Proveri osnovice za A/P/Q.")
+    if reported < len(m_lines):
+        warnings.append(f"{process} — evidenciju ima {reported} od {len(m_lines)} mašina.")
+    if not planning and rows.empty:
+        note = "No production records in the selected period. Rates and quantities are blank."
+    if planning:
+        note += " A/P/Q and OEE are planned. Shifts, pieces, losses and records are actuals."
+    scope = machine or "All machines"
+    return dict(project=project, process=process, scope=scope, metric=metric, status=status, note=note,
+                summary=summary, machines=m_lines, timeline=t_lines, period=period,
+                losses=_report_losses(rows, events, machines, warnings))
+
+
+def _report_scopes(master, records, plans, project, process, machine, period, metric, events, ref, warnings):
+    # Include historical equipment and active master-data equipment with zero entries.
+    catalog = master[master["Project"].eq(project)].copy()
+    if process:
+        catalog = catalog[catalog["Process"].eq(process)]
+    if machine:
+        catalog = catalog[catalog["Machine"].eq(machine)]
+    equipment = {}
+    for source in (catalog, records):
+        for proc, mach in source[["Process", "Machine"]].drop_duplicates().itertuples(index=False, name=None):
+            equipment.setdefault(proc, set()).add(mach)
+    if metric == _REPORT_IWON:
+        # Match IWON's case-insensitive keys, but don't silently conflate actual machines.
+        scope_index = {oi._alnum(p): p for p in equipment}
+        if len(scope_index) != len(equipment):
+            raise _OEEReportIssue("Više procesa odgovara istom IWON nazivu. Proveri nazive procesa u MASTER_DATA.")
+        for proc, mach in plans[["Process", "Machine"]].drop_duplicates().itertuples(index=False, name=None):
+            name = scope_index.setdefault(oi._alnum(proc), proc)
+            names = equipment.setdefault(name, set())
+            if mach.casefold() != "global" and not any(m.casefold() == mach.casefold() for m in names):
+                names.add(mach)
+        plans = plans.copy()
+        plans["Process"] = plans["Process"].map(lambda v: scope_index[oi._alnum(v)])
+        for proc, names in equipment.items():
+            if len({m.casefold() for m in names}) < len(names) or "global" in {m.casefold() for m in names}:
+                raise _OEEReportIssue(f"Proveri jedinstvenost naziva mašina u procesu {proc} za IWON.")
+    output = []
+    for proc in sorted(equipment, key=str.casefold):
+        subset = records[records["Process"] == proc].copy()
+        saved = plans if plans.empty else plans[plans["Process"].str.casefold() == proc.casefold()]
+        log = events
+        if events is not None and not events.empty:
+            log = events[(events["Project"] == project) & (events["Process"] == proc)]
+        machines = sorted(equipment[proc], key=str.casefold)
+        if not machines:
+            # A GLOBAL-only plan can still have a process KPI. No imaginary equipment.
+            machines = ["No machines listed"]
+        output.append(_report_process(subset, saved, log, project, proc, machines, machine, period,
+                                      metric, ref, warnings))
+    return output
+
+
+def _report_authorize(metric):
+    if not can_view_module("OEE") or metric not in _REPORT_METRICS:
+        raise _OEEReportIssue("Nemaš pristup ovom izveštaju.")
+    if metric == _REPORT_IWON and not can_see_iwon():
+        raise _OEEReportIssue("Nemaš pristup IWON planu.")
+
+
+def _report_fetch(project, period, metric, reference, process=None, machine=None):
+    _report_authorize(metric)
+    if not math.isfinite(reference) or not 0 <= reference <= 100:
+        raise _OEEReportIssue("Referenca mora biti između 0 i 100%.")
+    warnings = []
+    if "google_sheets_engine.py" in OUTDATED_SUPPORT_FILES:
+        clear_google_sheets_read_cache()
+        warnings.append("Koristiš stariju verziju google_sheets_engine.py. Keš je obrisan pre čitanja.")
+    with fresh_reads():
+        client = get_client()
+        ws_master, _ = open_first_existing_worksheet(client, OEE_SHEET_ID, OEE_MASTER_SHEET_NAMES)
+        master, missing = normalise_oee_master(_worksheet_range_to_dataframe(ws_master, "A:G"))
+        if missing or master.empty:
+            raise _OEEReportIssue("Proveri aktivne mašine i kolone u MASTER_DATA.")
+        ws, tab = open_first_existing_worksheet(client, OEE_SHEET_ID, OEE_INPUT_SHEET_NAMES)
+        raw = _worksheet_range_to_dataframe(ws, "A:R")
+        rows = _report_actuals(raw, project, period, metric, tab, process, machine)
+        plans = _report_saved_iwon(project, period, process, machine) if metric == _REPORT_IWON else pd.DataFrame()
+        if metric == _REPORT_IWON and plans.empty:
+            raise _OEEReportIssue("Nema sačuvanog IWON plana za ovaj izbor. Proveri Administration → IWON.")
+        if rows.empty and (plans.empty or period["kind"] not in ("Daily", "Weekly")):
+            raise _OEEReportIssue(f"Za izabrani period i filtere nema proizvodnih zapisa u tabu {tab}.")
+        events = _report_events(rows, warnings)
+    timestamp = _now_local()
+    items = _report_scopes(master, rows, plans, project, process, machine, period, metric, events,
+                           reference / 100.0, warnings)
+    if not items:
+        raise _OEEReportIssue("Za izabrani projekat nema procesa za prikaz.")
+    if metric == _REPORT_IWON and not any(
+        item["summary"][0] is not None or any(x[1] is not None for x in item["machines"]) for item in items
+    ):
+        raise _OEEReportIssue("Nema odgovarajućeg sačuvanog IWON plana za izabrane procese i nedelje.")
+    return items, timestamp, list(dict.fromkeys(warnings)), tab
+
+
+
+# Only the sanitized blank layout is embedded. It contains three native chart
+# definitions, drawing anchors, styled rows, styles and the approved theme.
+_REPORT_LAYOUT = (
+    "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"
+    "6o1uvjOcf0F79CjtIvDf1jwd4wynokJCpTbWUO1havZ5Gqpr/+fOeVqkQLliyVnvz0+xeRCFvhA3tx3mrLrlPXMKb4+31mZzS9X5H1BLAw"
+    "QUAAAACADrdJhdAgyci3cFAAA1HQAACQAAAHNoZWV0LnhtbN3Z23KiShQG4FehfIAgIIipmKqMHOVQqZl9uCYRlRoFN5DJzDz95tTSvX7j"
+    "TnK5b2b0sxcNf7o59d1rUX6v9mlaSz+Ph7xaTvZ1fbqV5ep5nx6T6qY4pXnzy7Yoj0ndfC13cnUq02TTFR0PsjqdGvIxyfLJ/V1nj+X9XZ"
+    "08rYpDUUrl7mk5cRzFMNXZw0S+vzslu/RbWv95eiylbVb/UTw2sJwo7W/yuX6THdO8yopcKtPtcvKg3Mam3jbpWvyVpa8V91mq9sWrW2ab"
+    "MMvT5hCmE6k9rKei+N7+7G86+l0Ux2/PyaHprd+WDBtzuqNs9myTbpOXQ/21ePXSbLevmx2c3czaoufiUHX/Sscsb/dbOiY/u/9fs029X0"
+    "7Um3nz5fmlqovj3z0pQ2Ffog4l6liiXi3QhgLtXKBoVwtmQ4E+FuhXC4yhwHhvwXwoMMeC68ewGAoW7z0GZcqSVd7bh8KSVdT3HofCslW4"
+    "cI3rJSzd9gMrufgXl/ux0o0sK6mT+7uyeJXKbrBUp6SdbMpts5Vm460+tMx6a+ELhRUFi4JNwaHgUvAo+BTWFAIKIYWIQsyB3MRwzkIVs5"
+    "C6uWaeM1FpJj2oYyY9aGMmFGwKDgWXgkfBp7CmEFAIKUQUYg6ETLTL40OjWfSgj1nQFhYFm4JDwaXgUfAprCkEFEIKEYVYe2N86Jez0GkW"
+    "PRhjFj3MxyxoiU1LHFri0hKPlvg9qIsxjF606ZgGSEg3E8FmYr5ICMS4HIhBAzFoIAbtwzLojtm0yDFoJLQfj5b40M8a+glAQrqZaGjCDZ"
+    "FBVIjEvHQOWdxMz+f+80X8HJfZbcsc4+ph3OkVBYuCTcGh4FLwKPgU1hQCCiGFiELMgZDT4kJOqnk1pwUdVgOMf7kViAVigzggLogH4oOs"
+    "QQKQECQCiXkRQmtvRDA1/WpqXY14KR9E4y7mQBaSjeQw4i/qA6ncZR0KfSxcIwVIIVKEFAskZqhcnqGLaxni7VAvGp8hkIVkIzlILpKH5C"
+    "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"
+)
+
+_REPORT_SS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+_REPORT_C = "{http://schemas.openxmlformats.org/drawingml/2006/chart}"
+_REPORT_REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+_REPORT_XMLNS = "http://schemas.openxmlformats.org/package/2006/"
+
+
+def _report_bytes(element):
+    return _report_xml.tostring(element, encoding="utf-8", xml_declaration=True)
+
+
+def _report_text(value):
+    # Cell strings from Sheets are always literal text, including leading '=' or '+'.
+    return re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff\ufffe\uffff]", "", str(value))[:32767]
+
+
+def _report_sheet_name(item, used):
+    name = _report_text(item["project"] + "_" + item["process"])
+    name = re.sub(r"[\x00-\x1f:\\/*?\[\]]", "_", name).strip(" '") or "OEE"
+    suffix, counter = "", 1
+    while True:
+        part = name.encode("utf-16-le")[:2 * (31 - len(suffix))].decode("utf-16-le", errors="ignore")
+        candidate = part.rstrip(" '") + suffix
+        if candidate.casefold() not in used and candidate.casefold() != "history":
+            used.add(candidate.casefold())
+            return candidate
+        counter += 1
+        suffix = f"_{counter}"
+
+
+def _report_number(value):
+    number = float(value)
+    if not math.isfinite(number):
+        raise _OEEReportIssue("U obračunu postoji nevažeća vrednost. Proveri količine i trajanja.")
+    return format(number, ".15g")
+
+
+def _report_chart(layout, chart_id, item, name, first):
+    c = _REPORT_C
+    root = _report_xml.fromstring(layout[f"chart{chart_id}.xml"])
+    lines = item["machines" if chart_id == 1 else "timeline"]
+    plan = item["metric"] == _REPORT_IWON
+    main, target = ("IWON plan", "Reference") if plan else ("OEE", "OEE target")
+    unit = "machine" if chart_id == 1 else item["period"]["unit"]
+    comparison = "IWON plan vs reference" if plan else "OEE vs target"
+    components = "Planned availability" if plan else "Availability"
+    title = (f"{comparison} by {unit}" if chart_id < 3
+             else f"{components}, performance and quality by {unit}")
+    root.find(".//{*}title//{*}t").text = title
+    series = [(main, "C"), (target, "H")] if chart_id < 3 else [
+        ("Availability", "D"), ("Performance", "E"), ("Quality", "F")]
+    escaped = name.replace("'", "''")
+    for node, (label, col) in zip(root.iter(c + "ser"), series):
+        node.find("{*}tx/{*}v").text = label
+        for source, kind, letter in (("cat", "str", "B"), ("val", "num", col)):
+            ref = node.find(f"{{*}}{source}/{{*}}{kind}Ref")
+            ref.find(c + "f").text = "'%s'!$%s$%d:$%s$%d" % (escaped, letter, first, letter, first + len(lines) - 1)
+            cache = ref.find(c + kind + "Cache")
+            if kind == "num":
+                _report_xml.SubElement(cache, c + "formatCode").text = "0.0%"
+            _report_xml.SubElement(cache, c + "ptCount", val=str(len(lines)))
+            for i, row in enumerate(lines):
+                value = row[ord(letter) - ord("B")]
+                if value is not None:
+                    point = _report_xml.SubElement(cache, c + "pt", idx=str(i))
+                    _report_xml.SubElement(point, c + "v").text = (
+                        _report_text(value) if kind == "str" else _report_number(value))
+    return _report_bytes(root)
+
+
+def _report_sheet(layout, item, stamp):
+    """Populate the approved row layouts, then move the charts below the period rows."""
+    s, add = _REPORT_SS, _report_xml.SubElement
+    root = _report_xml.fromstring(layout["sheet.xml"])
+    data = root.find(s + "sheetData")
+    rows = {int(r.get("r")): r for r in data}
+    data.clear()
+    merges = root.find(s + "mergeCells")
+    period = item["period"]
+    planning = item["metric"] == _REPORT_IWON
+    rate = "IWON plan" if planning else "Selected OEE"
+    target = "Reference" if planning else "OEE target"
+    me = 15 + len(item["machines"])
+    ts = me + 5
+    te = ts + len(item["timeline"]) - 1
+    extra = max(0, len(item["machines"]) - 6) * 2
+    loss_band = te + 40 + extra
+    end = loss_band + len(item["losses"]) + 3
+    if end > 1_048_576:
+        raise _OEEReportIssue("Previše redova za jedan Excel list. Suzi izbor mašina.")
+
+    def row(src, pos, values, height, groups=(), styles=None, formulas=None):
+        out = _report_copy(rows[src])
+        out.attrib.update(r=str(pos), ht=str(height), customHeight="1")
+        if not isinstance(values, dict):
+            values = dict(zip("BCDEFGHIJKLMN", values))
+        for cell in out:
+            col = cell.get("r")[0]
+            cell.set("r", f"{col}{pos}")
+            if styles and col in styles:
+                cell.set("s", str(styles[col]))
+            value = values.get(col)
+            if formulas and col in formulas:
+                add(cell, s + "f").text = formulas[col]
+            if value is None:
+                continue
+            if isinstance(value, str):
+                cell.set("t", "inlineStr")
+                add(add(cell, s + "is"), s + "t").text = _report_text(value)
+            else:
+                if isinstance(value, datetime):
+                    value = (value.replace(tzinfo=None) - datetime(1899, 12, 30)).total_seconds() / 86400
+                elif isinstance(value, date):
+                    value = (value - date(1899, 12, 30)).days
+                add(cell, s + "v").text = _report_number(value)
+        data.append(out)
+        for first, last in groups:
+            add(merges, s + "mergeCell", ref=f"{first}{pos}:{last}{pos}")
+
+    def band(pos, title):
+        row(8, pos, [title], 21, ("BN",))
+
+    def wrap_height(text, length, minimum):
+        n = sum(max(1, math.ceil(len(x) / length)) for x in str(text).splitlines())
+        return min(400, max(minimum, 14 * n + 4))
+
+    def gap(r, a, b):
+        return f"({a}{r}-{b}{r})*100"
+
+    def decimals(vals, letters, idx):
+        return {k: idx for k, v in zip("BCDEFGHIJKLMN", vals)
+                if k in letters and v is not None and not float(v).is_integer()}
+
+    def details(lines, first, src):
+        for i, line in enumerate(lines):
+            r = first + i
+            formats = decimals(line, "GLM", 43 + i % 2)
+            formulas = {"H": "$G$10"}
+            if line[1] is not None:
+                formulas["I"] = gap(r, "C", "H")
+            row(src + i % 2, r, line, wrap_height(line[0], 19, 19), styles=formats, formulas=formulas)
+
+    row(1, 1, {}, 6)
+    row(2, 2, ["LIANBO    /    " + ("IWON Planning Report" if planning else "OEE Performance Report")], 29, ("BN",))
+    row(3, 3, [f"{period['kind']}   /   {period['label']}      •      {item['project']}   /   "
+               f"{item['process']}      •      {item['scope']}"], 20, ("BN",))
+    row(5, 5, dict(B="Project", C=item["project"], E="Process", F=item["process"],
+                   H="Metric", I=_REPORT_METRICS[item["metric"]], L="Generated", M=stamp),
+        max(wrap_height(item["project"], 25, 22), wrap_height(item["process"], 23, 22)),
+        ("CD", "FG", "IK", "MN"), {"M": 40})
+    row(6, 6, dict(B="Report period", C=period["kind"] + "  " + period["label"], E="From", F=period["start"],
+                   H="To", I=period["end"], L="Data status", M=item["status"]),
+        22, ("CD", "FG", "IK", "MN"), {"F": 39, "I": 39})
+    band(8, "01    Period summary")
+    headers = [rate, "Availability", "Performance", "Quality rate", "Shifts", target, "Gap (pp)",
+               "Open (min)", "OK (pcs)", "NOK (pcs)", "Downtime (min)", "Org. loss (min)", "Records"]
+    row(9, 9, headers, 30)
+    formats = dict(B=12, C=12, D=12, E=12, G=12, H=41)
+    formats.update(decimals(item["summary"], "FILM", 42))
+    row(10, 10, item["summary"], 26, styles=formats,
+        formulas={"H": gap(10, "B", "G")} if item["summary"][0] is not None else {})
+    row(11, 11, [item["note"]], wrap_height(item["note"], 135, 21), ("BN",))
+    band(14, "02    Results by machine")
+    cols = headers[:7] + headers[8:]
+    row(15, 15, ["Machine"] + cols, 30)
+    details(item["machines"], 16, 16)
+    unit = period["unit"]
+    band(me + 3, f"03    Results by {unit}")
+    row(24, ts - 1, [unit.title()] + cols, 30)
+    details(item["timeline"], ts, 25)
+    band(te + 3, f"04    Charts     /     {_REPORT_METRICS[item['metric']]}     /     {period['label']}")
+    band(loss_band, "05    Top 3 recorded loss causes per machine     /     Actual minutes")
+    row(72, loss_band + 1, dict(B="Machine", C="Rank", D="Loss cause", H="Time (min)", I="Coverage of reported losses"),
+        25, ("DG", "IN"))
+    for i, (mach, rank, reason, minutes, detail) in enumerate(item["losses"]):
+        ht = max(wrap_height(x, n, 19) for x, n in ((mach, 19), (reason, 51), (detail, 76)))
+        style = {"H": 43 + i % 2} if minutes is not None and not float(minutes).is_integer() else {}
+        row(73 + i % 2, loss_band + 2 + i, dict(B=mach, C=rank, D=reason, H=minutes, I=detail),
+            ht, ("DG", "IN"), style)
+    row(81, end, ["Gap = selected rate minus the reference in percentage points. "
+                  "Shifts are summed across machines. Blank rates indicate missing data or an undefined calculation."],
+        32, ("BN",))
+    merges.set("count", str(len(merges)))
+    root.find(s + "dimension").set("ref", f"A1:N{end}")
+    for rule, rng in zip(root.findall(s + "conditionalFormatting"), (f"C16:C{me}", f"C{ts}:C{te}")):
+        rule.set("sqref", rng)
+    root.find(s + "pageSetup").attrib.update(paperSize="8", orientation="portrait",
+                                            fitToWidth="1", fitToHeight="1" if end <= 104 else "0")
+    add(root, s + "drawing", {"{" + _REPORT_REL + "}id": "rId1"})
+    drawing = _report_xml.fromstring(layout["drawing.xml"])
+    for i, anchor in enumerate(drawing):
+        for part in ("from", "to"):
+            pos = anchor.find(f"{{*}}{part}/{{*}}row")
+            pos.text = str(int(pos.text) + te - 31 + (extra if i == 2 or part == "to" else 0))
+    return _report_bytes(root), _report_bytes(drawing), ts, end
+
+
+def _report_relationships(entries):
+    root = _report_xml.Element("Relationships", xmlns=_REPORT_XMLNS + "relationships")
+    for i, (kind, part) in enumerate(entries, 1):
+        _report_xml.SubElement(root, "Relationship", Id=f"rId{i}", Type=f"{_REPORT_REL}/{kind}", Target=part)
+    return _report_bytes(root)
+
+
+def _report_workbook(items, stamp):
+    """One in-memory OOXML package. Each worksheet has its own charts and caches."""
+    if not items:
+        raise _OEEReportIssue("Nema podataka za izvoz.")
+    for item in items:
+        _report_authorize(item["metric"])
+    with _ReportZip(BytesIO(base64.b64decode(_REPORT_LAYOUT))) as archive:
+        layout = {key: archive.read(key) for key in archive.namelist()}
+    add = _report_xml.SubElement
+    book = _report_xml.Element("workbook", {"xmlns": _REPORT_SS[1:-1], "xmlns:r": _REPORT_REL})
+    add(add(book, "bookViews"), "workbookView", activeTab="0")
+    sheets, defined = add(book, "sheets"), add(book, "definedNames")
+    add(book, "calcPr", calcId="191029", calcMode="autoNoTable", fullCalcOnLoad="1",
+        iterate="1", iterateCount="100", iterateDelta="0.001")
+    types = _report_xml.Element("Types", xmlns=_REPORT_XMLNS + "content-types")
+    add(types, "Default", Extension="rels", ContentType="application/vnd.openxmlformats-package.relationships+xml")
+    add(types, "Default", Extension="xml", ContentType="application/xml")
+    links, used = [], set()
+    buffer = BytesIO()
+    with _ReportZip(buffer, "w", compression=_REPORT_DEFLATE) as out:
+        def write(part, kind, data):
+            out.writestr("xl/" + part, data)
+            add(types, "Override", PartName="/xl/" + part,
+                ContentType="application/vnd.openxmlformats-officedocument." + kind + "+xml")
+
+        out.writestr("_rels/.rels", _report_relationships([("officeDocument", "xl/workbook.xml")]))
+        write("styles.xml", "spreadsheetml.styles", layout["styles.xml"])
+        write("theme/theme1.xml", "theme", layout["theme.xml"])
+        for i, item in enumerate(items, 1):
+            name = _report_sheet_name(item, used)
+            add(sheets, "sheet", {"name": name, "sheetId": str(i), "r:id": f"rId{i}"})
+            sheet, drawing, time_first, end = _report_sheet(layout, item, stamp)
+            area = add(defined, "definedName", name="_xlnm.Print_Area", localSheetId=str(i - 1))
+            area.text = "'%s'!$A$1:$N$%d" % (name.replace("'", "''"), end)
+            path = f"worksheets/sheet{i}.xml"
+            links.append(("worksheet", path))
+            write(path, "spreadsheetml.worksheet", sheet)
+            write(f"drawings/drawing{i}.xml", "drawing", drawing)
+            out.writestr(f"xl/worksheets/_rels/sheet{i}.xml.rels",
+                         _report_relationships([("drawing", f"../drawings/drawing{i}.xml")]))
+            charts = []
+            for j, first in enumerate((16, time_first, time_first), 1):
+                path = f"charts/chart{(i - 1) * 3 + j}.xml"
+                charts.append(("chart", "../" + path))
+                write(path, "drawingml.chart", _report_chart(layout, j, item, name, first))
+            out.writestr(f"xl/drawings/_rels/drawing{i}.xml.rels", _report_relationships(charts))
+        links.extend([("styles", "styles.xml"), ("theme", "theme/theme1.xml")])
+        write("workbook.xml", "spreadsheetml.sheet.main", _report_bytes(book))
+        out.writestr("xl/_rels/workbook.xml.rels", _report_relationships(links))
+        out.writestr("[Content_Types].xml", _report_bytes(types))
+    return buffer.getvalue()
+
+
+def _report_pick_period(kind, today):
+    if kind == "Daily":
+        selected = st.date_input("Datum proizvodnje", value=today, key="oee_report_day", format="DD.MM.YYYY")
+    else:
+        yearly = kind == "Yearly"
+        left, right = (st, None) if yearly else st.columns(2)
+        current = today.isocalendar()[0] if kind == "Weekly" else today.year
+        year = int(left.number_input("ISO godina" if kind == "Weekly" else "Godina",
+                                     min_value=1900, max_value=2200, value=current, step=1,
+                                     key="oee_report_year_" + kind))
+        if kind == "Weekly":
+            max_cw = date(year, 12, 28).isocalendar()[1]
+            week = right.selectbox("Kalendarska nedelja", list(range(1, max_cw + 1)),
+                                   index=min(today.isocalendar()[1], max_cw) - 1,
+                                   format_func=lambda w: f"CW{w:02d}", key=f"oee_report_cw_{year}")
+            selected = date.fromisocalendar(year, week, 1)
+        elif kind == "Monthly":
+            months = ("Januar", "Februar", "Mart", "April", "Maj", "Jun",
+                      "Jul", "Avgust", "Septembar", "Oktobar", "Novembar", "Decembar")
+            month = right.selectbox("Mesec", list(range(1, 13)), index=today.month - 1,
+                                    format_func=lambda m: months[m - 1], key="oee_report_month")
+            selected = date(year, month, 1)
+        else:
+            selected = date(year, 1, 1)
+    return _report_period(kind, selected) if selected else None
+
+
+def render_oee_report_generator(master):
+    st.subheader("📥 Report Generator")
+    st.caption("Excel izveštaj za izabrani projekat. Svaki proces dobija zaseban list sa tabelama, grafikonima i uzrocima gubitaka.")
+    authorized_plan = can_see_iwon()
+    options = [key for key in _REPORT_METRICS if authorized_plan or key != _REPORT_IWON]
+    if st.session_state.get("oee_report_metric") not in options:
+        st.session_state.pop("oee_report_metric", None)
+    left, middle, right = st.columns(3)
+    projects = sorted(master["Project"].unique().tolist(), key=str.casefold)
+    project = left.selectbox("Projekat", projects, key="oee_report_project")
+    metric = middle.selectbox("Vrsta OEE", options, format_func=_REPORT_METRICS.get, key="oee_report_metric")
+    kind = right.selectbox("Period", list(_REPORT_PERIODS), index=1,
+                           format_func=_REPORT_PERIODS.get, key="oee_report_kind")
+    period = _report_pick_period(kind, _now_local().date())
+    if not period:
+        st.session_state.pop(_REPORT_KEY, None)
+        st.info("Izaberi datum proizvodnje.")
+        return
+    granularity = {"day": "po danima", "week": "po nedeljama unutar meseca", "month": "po mesecima"}
+    detail = granularity[period["unit"]] if kind != "Daily" else "za izabrani dan"
+    st.caption(f"{period['start']:%d.%m.%Y} – {period['end']:%d.%m.%Y}   ·   Pregled {detail}.")
+    if metric == _REPORT_IWON:
+        st.info("IWON je sačuvani nedeljni plan. Dnevni prikaz koristi plan iste nedelje. "
+                "Mesečni i godišnji obračun koristi nedelje ponderisane stvarnim podacima. "
+                "Smene, količine i gubici prikazuju ostvarenje.")
+    with st.expander("Filteri i referentni OEE"):
+        left, right = st.columns(2)
+        project_master = master.loc[master["Project"] == project]
+        processes = sorted(project_master["Process"].unique().tolist(), key=str.casefold)
+        process = left.selectbox("Proces", [""] + processes, format_func=lambda x: x or "Svi procesi",
+                                 key=f"oee_report_proc_{project}") or None
+        machine = None
+        if process:
+            machines = project_master.loc[project_master["Process"] == process, "Machine"]
+            machine = right.selectbox("Mašina", [""] + sorted(machines.unique().tolist(), key=str.casefold),
+                                      format_func=lambda x: x or "Sve mašine",
+                                      key=f"oee_report_mach_{project}_{process}") or None
+        else:
+            right.caption("Za izbor pojedinačne mašine prvo odaberi proces.")
+        reference = float(st.number_input("Referentni OEE (%)", min_value=0.0, max_value=100.0,
+                                          value=float(OEE_REFERENCE), step=0.5, key="oee_report_reference",
+                                          help="Linija poređenja u izveštaju. Target pcs. za obračun učinka ostaje iz izvornog unosa."))
+
+    key = (_session_user().get("username"), project, process, machine, metric,
+           kind, period["start"], period["end"], reference)
+    if st.session_state.get(_REPORT_KEY, {}).get("key") != key:
+        st.session_state.pop(_REPORT_KEY, None)
+    if st.button("Generiši Excel izveštaj", type="primary", key="oee_generate_report"):
+        st.session_state.pop(_REPORT_KEY, None)
+        try:
+            with st.spinner("Učitavam sveže podatke i pripremam Excel…"):
+                items, stamp, warnings, tab = _report_fetch(project, period, metric, reference, process, machine)
+                data = _report_workbook(items, stamp)
+                parts = ["OEE", project, process, machine, _REPORT_METRICS[metric], kind, period["label"]]
+                filename = "_".join(re.sub(r"[^\w.-]+", "_", part)[:32] for part in parts if part) + ".xlsx"
+                preview = []
+                for item in items:
+                    value = item["summary"][0]
+                    preview.append({"Proces": item["process"], "Status": item["status"],
+                                    "IWON plan" if metric == _REPORT_IWON else "OEE":
+                                        "—" if value is None else f"{value:.1%}",
+                                    "Smene": item["summary"][4], "OK": item["summary"][8],
+                                    "NOK": item["summary"][9], "Broj unosa": item["summary"][-1]})
+                st.session_state[_REPORT_KEY] = dict(key=key, data=data, filename=filename, preview=preview,
+                                                     warnings=warnings, stamp=stamp, tab=tab)
+        except _OEEReportIssue as exc:
+            st.warning(str(exc))
+        except Exception as exc:
+            st.error(f"Izveštaj nije generisan ({type(exc).__name__}). Proveri pristup izvornim tabovima i pokušaj ponovo.")
+    ready = st.session_state.get(_REPORT_KEY)
+    if ready and ready["key"] == key:
+        try:
+            _report_authorize(metric)
+        except _OEEReportIssue as exc:
+            st.session_state.pop(_REPORT_KEY, None)
+            st.warning(str(exc))
+            return
+        count = sum(x["Broj unosa"] for x in ready["preview"])
+        st.success(f"Spremno za preuzimanje   ·   Listova {len(ready['preview'])}   ·   "
+                   f"Unosa {count}   ·   {ready['tab']}   ·   {ready['stamp']:%d.%m.%Y. %H:%M:%S}")
+        for warning in ready["warnings"]:
+            st.warning(warning)
+        st.download_button("Preuzmi Excel (.xlsx)", data=ready["data"], file_name=ready["filename"],
+                           mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                           key="oee_report_download")
+        st.dataframe(pd.DataFrame(ready["preview"]), use_container_width=True, hide_index=True)
+        st.caption("Za unose sačuvane nakon prikazanog vremena ponovo generiši izveštaj.")
+
+
+
+
 if selected_module == "Administration":
     render_administration_module()
     st.stop()
@@ -12534,6 +13525,7 @@ if selected_module == "OEE":
     if can_edit_oee:
         oee_pages.insert(0, "OEE Input")
     oee_pages.insert(oee_pages.index("Raw Data"), "Maintenance")
+    oee_pages.insert(oee_pages.index("Machine Ranking"), "Report Generator")
     if can_see_iwon():
         oee_pages.append("IWON")
     if st.session_state.get("oee_page_selector") not in oee_pages:
@@ -12542,10 +13534,15 @@ if selected_module == "OEE":
         "OEE Input": "✍️ Unos", "Dashboard": "📊 Dashboard", "Daily": "Dnevno", "Weekly": "Nedeljno",
         "Monthly": "Mesečno", "Yearly": "Godišnje", "Machine Ranking": "🏆 Rang mašina", "Raw Data": "🗂 Podaci",
         "IWON": "🔒 IWON", "Maintenance": "🔧 Zastoji vs održavanje",
+        "Report Generator": "📥 Report Generator",
     }
     oee_page = st.radio("OEE page", oee_pages, horizontal=True, label_visibility="collapsed", key="oee_page_selector",
                         format_func=lambda page: oee_page_labels.get(page, page))
     render_oee_drill_trail(oee_page)
+
+    if oee_page == "Report Generator":
+        render_oee_report_generator(oee_master)
+        st.stop()
 
     if oee_page == "IWON":
         render_iwon_view()
