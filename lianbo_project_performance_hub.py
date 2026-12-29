@@ -179,7 +179,7 @@ PASSWORD_HASH_ITERATIONS = 600_000
 LOGIN_MAX_ATTEMPTS = 5
 LOGIN_ATTEMPT_WINDOW_SEC = 15 * 60
 
-APP_VERSION = "v13.0.0"
+APP_VERSION = "v13.1.0"
 TARGET_ACTIVITIES_PER_DAY = 4
 BACKGROUND_IMAGE = "project_department.jpg"
 APP_LOGO_BASE64 = "iVBORw0KGgoAAAANSUhEUgAAAUAAAABMCAMAAAAr+55XAAAAkFBMVEXsXljxl5NSZJ1dq9Oi0ugrZqEnoNM5InIIgruYrMvlGA9njrmJlbrU1+PrQzs2PIFGM3tzxeXvg33ButGGeaf2wb5RO4L+/v4mVpUCmtIZU5UWTI8CeLTw6exUeaoCicTP2ecEaaYwR4npNy+puNL51tVBKnXmIxvV5vGQpsf1t7T3yMa5x9znKyNriLQ7NHu67e2TAAAAMHRSTlP///////////////////////////////////////////////////////////////9Ppz/1AAAPl0lEQVR42u2cC3uiOBeAuaqIaC8zA8WGYoVyUen//3ffOScXEsWK03Z3n89mn53BkATy5lxDdq34YvFcV/vlPomiV05cL77RYl1qULuTp6f7/vf9RADU6rynp4lb/wAcwucBr4kubfdPpwAnT9jqvv4BeKq9HNak11BvMqbqByCWSElbL4K1onVfR8dm8ekG9fgjgJKVEi7Pu3cnsnICnsPD6lpr9gPwHMF7oNdLmgI2uQeoExPzNxeW5xda5Dn7gufkef1pgOheJZtTegri04BfGfmSERMvaxAy/9bKvlmEmeOEYVMMz44VTdg5TgYN2An40VhZEdAoXdjs2acA1mexDaK8VoHrzs/CLMtC39n3b9/5WIclP5pWl6xlSbPmdGp1k6WyQXLcoEmcTCthFxb5ML0w658Dw0SfCWM0Jf56fnGeAQkoyTopegoO1UGlvzcaA740kSVdJ93x84oO8KkGadIZ/UP+LFWgzdAi7LuE3+QF+mRN/YlA2iT4Ao7WE8U9Znu9Acwz+Zp+D5CpSmdvwk6Mkq4zc2KFr02cGhgDLMy7BCfpjgiyxteXSaxEln8iE1FK/PICoYtXq5eu6xrcCtRKtn8DMB0CmA4APOGHDTpDdJKTFuvsQ4DI2CRYd6eD0Erkfw3wHhBReRrMdzEslA2uz4fHA2RhMjAxX5sXCwemnjQfAzRsx/AqiffLrwGokXAFnRc9QqlBgZUgRj3Cvo03DuZ4gHs/HZqXq/uIoQaa8g0CTBJXl780OVPSswQHALo9CclPbRXUZPyguBAAepGUwiOCUOF+LcBFMggwY32vYeEJLgBch0x7yPmyPmcHrQG3AShcg5+Qp/rIcWAuEnGB0wnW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"
@@ -3623,12 +3623,14 @@ def _oee_input_columns(df_raw):
         elif key == "target pcs.": rename_map[col] = "Target pcs."
         elif key in ["submitted_by", "submitted by", "created_by", "created by", "unos napravio", "uneseno od"]: rename_map[col] = "Submitted_By"
         elif key in ["included_shifts", "included shifts", "ukljucene smene", "uključene smene"]: rename_map[col] = "Included_Shifts"
+        elif key == "rw": rename_map[col] = "RW"
+        elif key == "scrap": rename_map[col] = "Scrap"
     df = df.rename(columns=rename_map)
     required = ["Datum", "CW", "Dan", "Project", "Process", "Machine", "CT_s", "Open time", "Number of shifts", "OK pcs.", "NOK pcs.", "Total Pcs", "Down time", "Organisational loss", "Target pcs."]
     missing = [c for c in required if c not in df.columns]
     if missing:
         return pd.DataFrame(), missing
-    optional_cols = ["Submitted_By", "Shift", "Included_Shifts"]
+    optional_cols = ["Submitted_By", "Shift", "Included_Shifts","RW","Scrap"]
     for col in optional_cols:
         if col not in df.columns:
             df[col] = ""
@@ -3648,6 +3650,7 @@ def prepare_oee_input_data(df_raw):
 
     for c in ["CW", "CT_s", "Open time", "Number of shifts", "OK pcs.", "NOK pcs.", "Total Pcs", "Down time", "Organisational loss", "Target pcs."]:
         df[c] = pd.to_numeric(df[c], errors="coerce").fillna(0)
+    df = _rw_frame(df)
     for c in ["Project", "Process", "Machine", "Submitted_By", "Shift", "Included_Shifts"]:
         if c in df.columns:
             df[c] = df[c].astype(str).str.strip()
@@ -3743,18 +3746,24 @@ def aggregate_oee(df, group_cols):
     work = df
     if "Good_Time_min" not in work or "Ideal_Time_min" not in work:
         work = calculate_oee_metrics(work)
+    if "Legacy_NOK" not in work:
+        work = _rw_frame(work.copy())
     agg = work.groupby(group_cols, dropna=False, sort=True).agg(
         Open_Time=("Open time", "sum"),
         Down_Time=("Down time", "sum"),
         Organisational_Loss=("Organisational loss", "sum"),
         OK_pcs=("OK pcs.", "sum"),
         NOK_pcs=("NOK pcs.", "sum"),
+        RW=("RW","sum"),
+        Scrap=("Scrap","sum"),
+        Legacy_NOK=("Legacy_NOK","sum"),
         Total_Pcs=("Total Pcs", "sum"),
         Target_pcs=("Target pcs.", "sum"),
         Ideal_Time_min=("Ideal_Time_min", "sum"),
         Good_Time_min=("Good_Time_min", "sum"),
         Records=("Machine", "count"),
     ).reset_index()
+    agg["Physical_pcs"] = (agg["OK_pcs"]+agg["Scrap"]).where(agg["Legacy_NOK"].eq(0))
     return _oee_time_model(agg, True)
 
 
@@ -3777,7 +3786,7 @@ def aggregate_oee_as_weighted_daily(df):
 OEE_INPUT_COLUMNS = [
     "Datum", "CW", "Dan", "Project", "Process", "Machine", "CT_s",
     "Open time", "Number of shifts", "OK pcs.", "NOK pcs.", "Total Pcs",
-    "Down time", "Organisational loss", "Target pcs.", "Submitted_By", "Shift", "Included_Shifts"
+    "Down time", "Organisational loss", "Target pcs.", "Submitted_By", "Shift", "Included_Shifts", "RW", "Scrap"
 ]
 
 OEE_SHIFT_OPTIONS = [
@@ -3788,42 +3797,33 @@ OEE_SHIFT_OPTIONS = [
 
 
 def ensure_oee_input_columns(ws):
-    """Add audit/shift columns to OEE_input without moving legacy columns or data.
-
-    v9.4.2 adds Included_Shifts at the end of the row. Existing A:Q data is never
-    moved; the new field is appended as column R and is populated only by new or
-    updated entries.
-    """
-    headers = [str(h).replace("\ufeff", "").replace("​", "").strip() for h in ws.row_values(1)]
-    if not headers:
-        ws.update("A1:R1", [OEE_INPUT_COLUMNS])
-        return OEE_INPUT_COLUMNS
-
-    changed = False
-
-    if not headers or all(h == "" for h in headers):
-        headers = OEE_INPUT_COLUMNS.copy()
-        changed = True
-    else:
-        # Keep existing headers and append missing optional columns. Shift remains
-        # column Q; Included_Shifts is appended as R, so legacy production rows stay intact.
-        normalized = [re.sub(r"[^a-z0-9]+", "", h.lower()) for h in headers]
-        if "submittedby" not in normalized:
-            headers.append("Submitted_By")
-            normalized.append("submittedby")
-            changed = True
-        if "shift" not in normalized:
-            headers.append("Shift")
-            normalized.append("shift")
-            changed = True
-        if "includedshifts" not in normalized:
-            headers.append("Included_Shifts")
-            changed = True
-
-    if changed:
-        end_col = _column_number_to_letter(len(headers))
-        ws.update(f"A1:{end_col}1", [headers])
-    return headers
+    """Only extend the right edge. Preserve the original headers and every historical row."""
+    headers = [_clean_header_cell(h) for h in ws.row_values(1)[:20]]
+    while headers and not headers[-1]:
+        headers.pop()
+    _rw_header(headers)
+    first = len(headers)
+    if first==20:
+        return headers
+    if 0<first<15:
+        raise _OpsError("Zaglavlje OEE_input nije kompletno. Proveri kolone A–O.")
+    width = int(getattr(ws,"col_count",20))
+    if width>first:
+        # Do not claim a blank-titled column containing formulas or data.
+        used = ws.get(f"{chr(65+first)}2:{chr(64+min(20,width))}",value_render_option="FORMULA")
+        if any(str(v).strip() for row in used for v in row if v is not None):
+            raise _OpsError("Ispod praznog zaglavlja u OEE_input već postoje podaci. Proveri kolone pre upisa.")
+    requests = []
+    if width<20:
+        requests.append({"appendDimension":{"sheetId":int(ws.id),"dimension":"COLUMNS","length":20-width}})
+    add = _ole_update(ws.id,0,[OEE_INPUT_COLUMNS[first:]])
+    add["updateCells"]["start"]["columnIndex"] = first
+    requests.append(add)
+    try:
+        get_spreadsheet(OEE_SHEET_ID).batch_update({"requests":requests})
+    finally:
+        clear_google_sheets_read_cache()
+    return headers+OEE_INPUT_COLUMNS[first:]
 
 
 def get_oee_input_ws():
@@ -3861,10 +3861,12 @@ def _oee_included_shifts_text(shift, included_shifts=None):
     return " | ".join(values)
 
 
-def build_oee_row(selected_date, project, process, machine, ct, target, shift_min, number_of_shifts, ok_pcs, nok_pcs, down_time, org_loss, submitted_by="", shift="All shifts", included_shifts=None):
+def build_oee_row(selected_date, project, process, machine, ct, target, shift_min, number_of_shifts, ok_pcs, scrap_pcs, down_time, org_loss, submitted_by="", shift="All shifts", included_shifts=None, *, rw=0):
     dt = pd.to_datetime(selected_date)
     open_time = float(number_of_shifts) * float(shift_min)
     target_total = float(target) * float(number_of_shifts)
+    ok_pcs,scrap_pcs,rw = map(_rw_int,(ok_pcs,scrap_pcs,rw))
+    nok_pcs = rw+scrap_pcs
     total_pcs = int(ok_pcs) + int(nok_pcs)
     return [
         dt.strftime("%d.%m.%Y"),
@@ -3885,6 +3887,7 @@ def build_oee_row(selected_date, project, process, machine, ct, target, shift_mi
         str(submitted_by or get_current_oee_submitter()),
         str(shift or "All shifts"),
         _oee_included_shifts_text(shift, included_shifts),
+        rw, scrap_pcs,
     ]
 
 
@@ -4604,12 +4607,17 @@ def format_oee_percent_columns(df):
     for c in numeric_cols:
         if c not in percent_cols:
             df[c] = df[c].round(2)
-    return df
+    if all(k in df for k in ("Legacy_NOK","RW","Scrap")):
+        unknown = df["Legacy_NOK"].gt(0) & (df["RW"].fillna(0)+df["Scrap"].fillna(0)).eq(0)
+        if unknown.any():
+            df.loc[unknown,["RW","Scrap"]] = np.nan
+    return df.rename(columns={"Total Pcs":"Prolazi","Total_Pcs":"Prolazi","NOK pcs.":"NOK prolazi",
+                              "NOK_pcs":"NOK prolazi","Physical_pcs":"Fizički komadi","Legacy_NOK":"Stari NOK bez podele"})
 
 
 def clear_oee_operational_input_fields():
     """Clear only operational OEE input fields after successful save/update."""
-    for key in ("oee_ok", "oee_nok", "oee_down", "oee_org"):
+    for key in ("oee_ok", "oee_nok", "oee_rw", "oee_scrap", "oee_down", "oee_org"):
         st.session_state[key] = None
     _clear_oee_cause_rows()
 
@@ -4721,7 +4729,7 @@ def get_oee_display_columns(df):
     cols = [
         "Datum", "Godina", "Week", "Mesec", "Project", "Process", "Machine", "Shift", "Included_Shifts", "Submitted_By",
         "Open_Time", "Down_Time", "Organisational_Loss",
-        "OK_pcs", "NOK_pcs", "Total_Pcs", "Target_pcs",
+        "OK_pcs", "RW", "Scrap", "Physical_pcs", "Legacy_NOK", "Total_Pcs", "Target_pcs",
         "Machine_OEE_CT_%", "Plant_OEE_CT_%",
         "Machine_OEE_Target_%", "Plant_OEE_Target_%",
         "Machine_Availability_%", "Plant_Availability_%",
@@ -9373,7 +9381,7 @@ def show_oee_daily_bar_view(period_base, metric_col, machine_filter, period_labe
         st.markdown("### Poređenje mašina")
         render_oee_machine_compare(period_base, metric_col, period_label, key_prefix)
         machine_oee = aggregate_oee(period_base, ["Project", "Process", "Machine"])
-        compare_cols = ["Machine", metric_col, availability_col, performance_col, _oee_quality_field(metric_col), "OK_pcs", "NOK_pcs",
+        compare_cols = ["Machine", metric_col, availability_col, performance_col, _oee_quality_field(metric_col), "OK_pcs", "RW", "Scrap", "Physical_pcs", "Legacy_NOK", "Total_Pcs",
                         "Open_Time", "Down_Time", "Organisational_Loss"]
         compare_cols = [c for c in compare_cols if c in machine_oee.columns]
         if not machine_oee.empty:
@@ -10124,10 +10132,10 @@ def oee_detail_card_data(rows, drill_metric, metric_col):
         else:
             formula = f"Dostupnost = (otvoreno − zastoj) / otvoreno = {_sr_num(run_time)} / {_sr_num(open_time)} min = {_sr_pct(value)}"
     elif drill_metric == "p":
-        diff = total - target
+        diff = ok - target
         tiles = [
-            tile("Ukupno komada", _sr_num(total), _share(total, target) if target > 0 else 100.0,
-                 get_oee_chart_status_color(value), "OK + NOK"),
+            tile("OK komada", _sr_num(ok), _share(ok, target) if target > 0 else 100.0,
+                 get_oee_chart_status_color(value), f"{_sr_num(total)} prolaza"),
             tile("Target komada", _sr_num(target) if target > 0 else "—", 100.0 if target > 0 else 0.0,
                  _OEE_COLOR_NEUTRAL, "plan iz OEE unosa (Target pcs.)"),
             tile("Razlika", (f"+{_sr_num(diff)}" if diff > 0 else _sr_num(diff)) + " kom" if target > 0 else "—",
@@ -10135,10 +10143,10 @@ def oee_detail_card_data(rows, drill_metric, metric_col):
                  ("target ostvaren" if diff >= 0 else "ispod targeta") if target > 0 else "target nije unet"),
         ]
         if target > 0:
-            scale = max(total, target)
+            scale = max(ok, target)
             segments = [
-                {"label": f"Ukupno {_sr_num(total)} kom", "value": min(total, scale), "color": get_oee_chart_status_color(value)},
-                {"label": f"Do targeta {_sr_num(max(target - total, 0))} kom", "value": max(target - total, 0.0),
+                {"label": f"OK {_sr_num(ok)} kom", "value": min(ok, scale), "color": get_oee_chart_status_color(value)},
+                {"label": f"Do targeta {_sr_num(max(target - ok, 0))} kom", "value": max(target - ok, 0.0),
                  "color": "rgba(148,163,184,0.35)"},
             ]
         if performance_col == "Performance_Target_%":
@@ -10146,16 +10154,25 @@ def oee_detail_card_data(rows, drill_metric, metric_col):
         else:
             possible = total * run_time / ideal if ideal > 0 else 0.0
             formula = (f"Performanse (CT) = idealno vreme / radno vreme = {_sr_num(round(ideal, 1))} / {_sr_num(run_time)} min "
-                       f"= {_sr_pct(value)} · po CT-u moguće ≈ {_sr_num(round(possible))} kom")
+                       f"= {_sr_pct(value)} · po CT-u moguće ≈ {_sr_num(round(possible))} prolaza")
     elif drill_metric == "q":
+        rw = float(r.get("RW",0))
+        scrap = float(r.get("Scrap",0))
+        old = float(r.get("Legacy_NOK",0))
+        detail = f"RW {_sr_num(rw)} · Scrap {_sr_num(scrap)}" if not old or rw+scrap else ""
+        if old:
+            detail += (" · " if detail else "")+f"Stari NOK bez podele {_sr_num(old)}"
         tiles = [
             tile("OK komada", _sr_num(ok), _share(ok, total), ui.COLORS["ok"], f"{_sr_pct(_share(ok, total))} od ukupno"),
-            tile("NOK komada", _sr_num(nok), _share(nok, total), ui.COLORS["alarm"], f"{_sr_pct(_share(nok, total))} od ukupno"),
-            tile("Ukupno", _sr_num(total), 100.0 if total > 0 else 0.0, _OEE_COLOR_NEUTRAL, "OK + NOK"),
+            tile("NOK prolazi", _sr_num(nok), _share(nok, total), ui.COLORS["alarm"], detail),
+            tile("Ukupno prolaza", _sr_num(total), 100.0 if total > 0 else 0.0, _OEE_COLOR_NEUTRAL,
+                 f"Fizički komadi · {_sr_num(ok+scrap)}" if not old else "Uključuje stare NOK bez podele"),
         ]
         segments = [
             {"label": f"OK {_sr_num(ok)}", "value": ok, "color": ui.COLORS["ok"]},
-            {"label": f"NOK {_sr_num(nok)}", "value": nok, "color": ui.COLORS["alarm"]},
+            {"label": f"RW {_sr_num(rw)}", "value": rw, "color": ui.COLORS["warn"]},
+            {"label": f"Scrap {_sr_num(scrap)}", "value": scrap, "color": ui.COLORS["alarm"]},
+            *([{"label": f"Stari NOK {_sr_num(old)}", "value": old, "color": _OEE_COLOR_NEUTRAL}] if old else []),
         ]
         if str(metric_col).endswith("_CT_%"):
             good = float(r.get("Good_Time_min", 0))
@@ -10167,8 +10184,8 @@ def oee_detail_card_data(rows, drill_metric, metric_col):
             tile("Dostupnost", _sr_pct(a_val), a_val, get_oee_chart_status_color(a_val),
                  f"radno {_sr_num(run_time)} od {_sr_num(available)} min"),
             tile("Performanse", _sr_pct(p_val), p_val, get_oee_chart_status_color(p_val),
-                 f"{_sr_num(total)} kom" + (f" · target {_sr_num(target)}" if target > 0 else "")),
-            tile("Kvalitet", _sr_pct(q_val), q_val, get_oee_chart_status_color(q_val), f"{_sr_num(ok)} OK · {_sr_num(nok)} NOK"),
+                 f"{_sr_num(total)} prolaza" + (f" · target {_sr_num(target)}" if target > 0 else "")),
+            tile("Kvalitet", _sr_pct(q_val), q_val, get_oee_chart_status_color(q_val), f"{_sr_num(ok)} OK · {_sr_num(nok)} NOK prolaza"),
         ]
         formula = (f"OEE = Dostupnost × Performanse × Kvalitet = {_sr_pct(a_val)} × {_sr_pct(p_val)} × {_sr_pct(q_val)} "
                    f"= {_sr_pct(value)}")
@@ -10201,9 +10218,9 @@ def oee_impact_list(rows, drill_metric, metric_col, limit=3):
         for _, m in by_machine[by_machine["NOK_pcs"] > 0].sort_values("NOK_pcs", ascending=False).head(limit).iterrows():
             items.append((str(m["Machine"]), f"{_sr_num(m['NOK_pcs'])} NOK ({_sr_pct(_share(m['NOK_pcs'], m['Total_Pcs']), 1)})",
                           ui.COLORS["alarm"]))
-        return "Najviše NOK komada", items
+        return "Najviše NOK prolaza", items
     if drill_metric == "p" and float(by_machine["Target_pcs"].sum()) > 0:
-        by_machine["_short"] = by_machine["Target_pcs"] - by_machine["Total_Pcs"]
+        by_machine["_short"] = by_machine["Target_pcs"] - by_machine["OK_pcs"]
         for _, m in by_machine[by_machine["_short"] > 0].sort_values("_short", ascending=False).head(limit).iterrows():
             items.append((str(m["Machine"]), f"{_sr_num(m['_short'])} kom ispod targeta", ui.COLORS["warn"]))
         return "Najveći manjak komada", items
@@ -10396,7 +10413,7 @@ def render_oee_machine_compare(period_base, metric_col, period_label, key_prefix
         st.warning("Nema podataka za poređenje mašina.")
         return
     metric_label = OEE_METRIC_LABELS.get(metric_col, metric_col)
-    extra = {str(r["Machine"]): f"{_sr_num(r['Total_Pcs'])} kom · {_sr_num(round(float(r['Machine_Run_Time']) / 60, 1))} h rada"
+    extra = {str(r["Machine"]): f"{_sr_num(r['Total_Pcs'])} prolaza · {_sr_num(round(float(r['Machine_Run_Time']) / 60, 1))} h rada"
              for _, r in machine_oee.iterrows()}
     picked = plot_oee_ranking(machine_oee, "Machine", metric_col, f"{metric_label} · rang mašina · {period_label}",
                               f"{key_prefix}_machine_rank", selectable=True, extra=extra,
@@ -10436,11 +10453,11 @@ SETTING_MGMT_EMAIL_ON = "UPRAVA_EMAIL_AKTIVNO"
 OEE_REFERENCE = 85.0
 OEE_GLOSSARY = {
     "OEE": "Ukupna efikasnost opreme: koliko je od vremena kad je linija trebalo da radi stvarno napravljeno dobrih "
-           "komada punom brzinom. 100 % = bez zastoja, punom brzinom, bez škarta. OEE = Dostupnost × Performanse × Kvalitet.",
+           "komada punom brzinom. 100 % = bez zastoja, punom brzinom, bez RW i škarta. OEE = Dostupnost × Performanse × Kvalitet.",
     "Dostupnost": "Deo raspoloživog vremena u kom mašina zaista radi. Smanjuju je kvarovi, podešavanja i čekanje.",
-    "Performanse": "Koliko je komada napravljeno u odnosu na ono što je moguće za to radno vreme po zadatom ciklusu (CT). "
-                   "Smanjuju je spor rad i kratka zaustavljanja.",
-    "Kvalitet": "Kod CT obračuna deli se idealno vreme za OK komade idealnim vremenom za sve komade. Kod targeta se koristi odnos OK i ukupnog broja komada.",
+    "Performanse": "Kod CT obračuna svaki dodatni pun prolaz (RW) vredi jedan ciklus. Target se prati po OK komadima.",
+    "Kvalitet": "Idealno vreme OK komada podeljeno idealnim vremenom svih prolaza. Kod targeta se koristi OK / prolazi.",
+    "RW i Scrap": "RW broji dodatne pune prolaze. Scrap broji konačno odbačene komade. Fizički komadi = OK + Scrap.",
     "Organizacioni gubici": "Vreme kad mašina može da radi, ali ne radi zbog organizacije: čeka materijal, nema operatera, sastanak.",
     "CT": "Vreme ciklusa: koliko sekundi treba za jedan komad kad sve radi kako treba.",
     "Referenca 85 %": "Svetski uobičajen nivo dobrog OEE-a za diskretnu proizvodnju; služi samo za poređenje.",
@@ -10956,7 +10973,7 @@ def render_oee_shift_compare(period_base, metric_col):
     items = [{
         "label": names.get(oi.shift_code(r["_S"]), r["_S"]), "pct": float(r[metric_col]),
         "color": get_oee_chart_status_color(r[metric_col]),
-        "value_html": f"<b>{_sr_pct(r[metric_col], 1)}</b> · {_sr_num(r['Total_Pcs'])} kom",
+        "value_html": f"<b>{_sr_pct(r[metric_col], 1)}</b> · {_sr_num(r['Total_Pcs'])} prolaza",
     } for _, r in by_shift.sort_values("_o").iterrows()]
     st.markdown(ui.bar_rows_html(items, f"{OEE_METRIC_LABELS.get(metric_col, 'OEE')} po smenama"), unsafe_allow_html=True)
 
@@ -12357,7 +12374,7 @@ def show_oee_clean_view(period_base, metric_col, machine_filter, period_label, t
             "Machine_Performance_CT_%", "Plant_Performance_CT_%",
             "Performance_Target_%", _oee_quality_field(metric_col),
             "Open_Time", "Down_Time", "Organisational_Loss",
-            "OK_pcs", "NOK_pcs", "Total_Pcs", "Target_pcs", "Records",
+            "OK_pcs", "RW", "Scrap", "Physical_pcs", "Legacy_NOK", "Total_Pcs", "Target_pcs", "Records",
         ]
         table_cols = [c for c in table_cols if c in table.columns]
         st.dataframe(format_oee_percent_columns(table[table_cols]), use_container_width=True)
@@ -12819,9 +12836,19 @@ def _report_process(rows, saved, events, project, process, machines, machine, pe
             return info if not note or note == "No production records" else info + " · " + note
         losses = [(m, r, cause, mins, missing_note(m, note) if r in (1, None) else note)
                   for m, r, cause, mins, note in losses]
+    def output(label,qty):
+        if not qty:
+            return [label]+[None]*6
+        old = int(qty["Legacy_NOK"])
+        show = not old or qty["RW"]+qty["Scrap"]>0
+        return [label,int(qty["OK_pcs"]),int(qty["RW"]) if show else None,int(qty["Scrap"]) if show else None,old,
+                None if old else int(qty["Physical_pcs"]),int(qty["Total_Pcs"])]
+    split = output("Period totals",total)
+    breakdown = [output(m,machine_totals.get(m)) for m in machines]
+    slot_split = [output(label,time_totals.get(i)) for i,(label,_,_) in enumerate(period["slots"])]
     return dict(project=project, process=process, scope=scope, metric=metric, status=status, note=note,
                 summary=summary, machines=m_lines, timeline=t_lines, period=period,
-                losses=losses)
+                losses=losses, split=split, split_m=breakdown, split_t=slot_split)
 
 
 def _report_scopes(master, records, plans, project, process, machine, period, metric, events, ref, warnings):
@@ -13097,7 +13124,8 @@ def _report_sheet(layout, item, stamp):
     te = ts + len(item["timeline"]) - 1
     extra = max(0, len(item["machines"]) - 6) * 2
     loss_band = te + 40 + extra
-    end = loss_band + len(item["losses"]) + 3
+    split_start = loss_band + len(item["losses"]) + 3
+    end = split_start + len(item["split_m"]) + len(item["split_t"]) + 5
     if end > 1_048_576:
         raise _OEEReportIssue("Previše redova za jedan Excel list. Suzi izbor mašina.")
 
@@ -13165,13 +13193,21 @@ def _report_sheet(layout, item, stamp):
         22, ("CD", "FG", "IK", "MN"), {"F": 39, "I": 39})
     band(8, "01    Period summary")
     headers = [rate, "Availability", "Performance", "Quality rate", "Shifts", target, "Gap (pp)",
-               "Open (min)", "OK (pcs)", "NOK (pcs)", "Downtime (min)", "Org. loss (min)", "Records"]
+               "Open (min)", "OK (pcs)", "NOK cycles", "Downtime (min)", "Org. loss (min)", "Records"]
     row(9, 9, headers, 30)
     formats = dict(B=12, C=12, D=12, E=12, G=12, H=41)
     formats.update(decimals(item["summary"], "FILM", 42))
     row(10, 10, item["summary"], 26, styles=formats,
         formulas={"H": gap(10, "B", "G")} if item["summary"][0] is not None else {})
     row(11, 11, [item["note"]], wrap_height(item["note"], 135, 21), ("BN",))
+    def quantities(pos,values=None,first="Output",index=0):
+        cells = values if values is not None else [first,"Final OK","RW cycles","Scrap","Old NOK","Parts","Passes"]
+        style = 18 + index%2
+        row(9 if values is None else 16+index%2,pos,dict(zip("BEGIKMN",cells)),
+            wrap_height(cells[0],42,23),("BD","EF","GH","IJ","KL"),
+            {} if values is None else {k:style for k in "EFGHIJKLMN"})
+    quantities(12)
+    quantities(13,item["split"])
     band(14, "02    Results by machine")
     cols = headers[:7] + headers[8:]
     row(15, 15, ["Machine"] + cols, 30)
@@ -13189,6 +13225,16 @@ def _report_sheet(layout, item, stamp):
         style = {"H": 43 + i % 2} if minutes is not None and not float(minutes).is_integer() else {}
         row(73 + i % 2, loss_band + 2 + i, dict(B=mach, C=rank, D=reason, H=minutes, I=detail),
             ht, ("DG", "IN"), style)
+    band(split_start,"06    Output and full line passes     /     RW = additional passes     •     Scrap = final rejects")
+    pos = split_start + 1
+    for group,records in (("Machine",item["split_m"]),(unit.title(),item["split_t"])):
+        quantities(pos,first=group)
+        pos += 1
+        for i,values in enumerate(records):
+            quantities(pos,values,index=i)
+            pos += 1
+    row(81,pos,["Passes = final OK + RW + scrap + old NOK. Old NOK is unclassified. "
+                "Parts = final OK + scrap, left blank if any old NOK is unclassified."],28,("BN",))
     row(81, end, ["Gap = selected rate minus the reference in percentage points. "
                   "Shifts are summed across machines. Blank rates indicate missing data or an undefined calculation."],
         32, ("BN",))
@@ -13358,7 +13404,9 @@ def render_oee_report_generator(master):
                                     "IWON plan" if metric == _REPORT_IWON else "OEE":
                                         "—" if value is None else f"{value:.1%}",
                                     "Smene": item["summary"][4], "OK": item["summary"][8],
-                                    "NOK": item["summary"][9], "Broj unosa": item["summary"][-1]})
+                                    "RW":item["split"][2], "Scrap":item["split"][3],
+                                    "Stari NOK bez podele":item["split"][4],"Fizički komadi":item["split"][5],
+                                    "Prolazi":item["split"][6], "Broj unosa": item["summary"][-1]})
                 st.session_state[_REPORT_KEY] = dict(key=key, data=data, filename=filename, preview=preview,
                                                      warnings=warnings, stamp=stamp, tab=tab)
         except (_OEEReportIssue, _OpsError) as exc:
@@ -13422,6 +13470,131 @@ _OP_RUN = {}
 
 class _OpsError(ValueError):
     """Safe, actionable message for the operator."""
+
+
+# v13.1: A:R retain v13 math. K = rejected cycles, L = all cycles.
+# S = additional complete passes, T = final rejects. Old K is never guessed to be scrap.
+def _rw_header(headers):
+    aliases = {"projekat":"project","proces":"process","masina":"machine","maina":"machine",
+               "ct":"cts","smena":"shift","createdby":"submittedby","unosnapravio":"submittedby",
+               "unesenood":"submittedby","ukljuenesmene":"includedshifts","ukljucenesmene":"includedshifts"}
+    for i,header in enumerate(headers[:20]):
+        col = _norm_sheet_col(header)
+        if aliases.get(col,col)!=_norm_sheet_col(OEE_INPUT_COLUMNS[i]):
+            raise _OpsError(f"Proveri OEE_input, kolona {chr(65+i)} treba da bude {OEE_INPUT_COLUMNS[i]}. "
+                            "Postojeći sadržaj nije prepisan.")
+
+
+def _rw_range(ws):
+    return "A:T" if getattr(ws,"col_count",20)>=20 else "A:R"
+
+
+def _rw_int(value):
+    if isinstance(value,bool) or not isinstance(value,(int,float,np.integer,np.floating)) or not math.isfinite(value) or value<0 or int(value)!=value:
+        raise _OpsError("OK, RW i Scrap moraju biti nenegativni celi brojevi.")
+    return int(value)
+
+
+def _rw_pair(row, required=False):
+    if len(row)<20 or (not str(row[18]).strip() and not str(row[19]).strip()):
+        if required:
+            raise _OpsError("Nedostaju RW i Scrap. Osveži unos smene.")
+        return None
+    try:
+        rw,scrap = (_rw_int(float(str(x).replace(",","."))) for x in row[18:20])
+        nok = float(str(row[10]).replace(",","."))
+    except (TypeError,ValueError,OverflowError) as exc:
+        raise _OpsError("Proveri RW i Scrap. Obe vrednosti moraju biti celi brojevi od nule naviše.") from exc
+    if rw+scrap!=nok:
+        raise _OpsError("Zbir RW i Scrap se razlikuje od broja NOK prolaza.")
+    return rw,scrap
+
+
+def _rw_numbers(row):
+    if not row:
+        return "—"
+    pair = _rw_pair(row)
+    if pair is None:
+        return f"OK {row[9]} · stari NOK {row[10]} bez podele · prolaza {row[11]}"
+    return f"OK {row[9]} · RW {pair[0]} · Scrap {pair[1]} · komada {int(float(row[9]))+pair[1]} · prolaza {row[11]}"
+
+
+def _rw_frame(df):
+    """Propagate the split without reclassifying any historical NOK or changing KPI denominators."""
+    clean = {}
+    missing = {}
+    for col in ("RW","Scrap"):
+        s = df[col] if col in df else pd.Series("",index=df.index,dtype=object)
+        missing[col] = s.isna() | s.astype(str).str.strip().eq("")
+        clean[col] = pd.to_numeric(s,errors="coerce")
+    legacy = missing["RW"] & missing["Scrap"]
+    rw,scrap = clean["RW"],clean["Scrap"]
+    nok = pd.to_numeric(df["NOK pcs."],errors="coerce")
+    invalid = ~legacy & (rw.isna() | scrap.isna() | (rw<0) | (scrap<0) |
+              rw.mod(1).ne(0) | scrap.mod(1).ne(0) | (rw+scrap).ne(nok))
+    if invalid.any():
+        bad = ", ".join(str(int(i)+2) for i in df.index[invalid][:4] if isinstance(i,(int,np.integer)))
+        raise _OpsError(f"Proveri RW i Scrap u OEE_input (red {bad}). Njihov zbir mora biti jednak NOK.")
+    # Preserve blanks for positive legacy NOK counts. A zero NOK unambiguously means zero RW and scrap.
+    legacy_unknown = legacy & nok.gt(0)
+    df["RW"] = rw.mask(legacy & ~legacy_unknown,0)
+    df["Scrap"] = scrap.mask(legacy & ~legacy_unknown,0)
+    df["Legacy_NOK"] = nok.where(legacy_unknown,0)
+    df["Physical_pcs"] = df["OK pcs."]+df["Scrap"]
+    return df
+
+
+def _rw_ole_parts(parts,total,runtime,people,pair,check_active):
+    """Keep three-field v13 allocations readable. New operator splits carry RW and scrap too."""
+    if not all(isinstance(r,(tuple,list)) and len(r) in (3,5) for r in parts):
+        raise _OpsError("Proveri raspodelu prolaza po operaterima.")
+    base = _ole_shares([x[:3] for x in parts],total,runtime,people,check_active)
+    if pair is None:
+        if any(len(x)>3 for x in parts):
+            raise _OpsError("U OEE redu nedostaju sačuvani podaci za RW i Scrap.")
+        return base
+    rw,scrap = pair
+    for dst,src in zip(base,parts):
+        if len(src)==5:
+            a,b = _rw_int(src[3]),_rw_int(src[4])
+        elif len(parts)==1:
+            a,b = rw,scrap
+        elif not (rw or scrap):
+            a,b = 0,0
+        else:
+            raise _OpsError("Raspodela RW i Scrap po operaterima nije uneta.")
+        if a+b>dst[1]:
+            raise _OpsError("RW i Scrap ne mogu biti veći od broja prolaza operatera.")
+        dst.extend([a,b])
+    if sum(x[3] for x in base)!=rw or sum(x[4] for x in base)!=scrap:
+        raise _OpsError("Zbir RW i Scrap po operaterima mora odgovarati unosu mašine.")
+    return base
+
+
+def _rw_ole_payload(shift,parts):
+    # Keep 'parts' backward compatible. All fields are written in the same production batch.
+    return _ops_json_value({"shift":shift,"parts":[r[:3] for r in parts],
+                            "rw_scrap":{r[0]:r[3:5] for r in parts if len(r)==5}})
+
+
+def _rw_ole_totals(rows):
+    if any(line.get("RW") is None or line.get("Scrap") is None for line in rows):
+        return {"OK":None,"RW":None,"Scrap":None,"Fizički komadi":None}
+    rw = sum(line["RW"] for line in rows)
+    scrap = sum(line["Scrap"] for line in rows)
+    qty = sum(line["Pieces"] for line in rows)
+    return {"OK":qty-rw-scrap,"RW":rw,"Scrap":scrap,"Fizički komadi":qty-rw}
+
+
+def _rw_ole_enrich(item,state):
+    key = tuple(item[k] for k in ("Production_Date","Project","Process","Machine","Shift"))
+    parts,rev,_ = state.ole_links.get(key,([],None,None))
+    if rev==item["Revision"]:
+        for part in parts:
+            if len(part)==5 and part[0]==item["Operator_ID"] and part[1]==item["Pieces"]:
+                item["RW"],item["Scrap"] = part[3:]
+                return
+    item["RW"] = item["Scrap"] = None
 
 
 @st.cache_resource(show_spinner=False)
@@ -13737,7 +13910,7 @@ def _ops_commit(changes, prefix=()):
 def _ops_raw():
     with fresh_reads():
         ws, tab = open_first_existing_worksheet(get_client(), OEE_SHEET_ID, OEE_INPUT_SHEET_NAMES)
-        raw = _worksheet_range_to_dataframe(ws, "A:R")
+        raw = _worksheet_range_to_dataframe(ws, _rw_range(ws))
     if raw.empty and not len(raw.columns):
         return pd.DataFrame(columns=OEE_INPUT_COLUMNS), tab
     return raw, tab
@@ -13994,14 +14167,14 @@ def _ops_receipt(key, ws, result, message, row_id=None, saved=None, expected=Non
 
 
 def _ops_differences(saved, values):
-    if not saved or len(values) != 18 or len(saved) != 18:
+    if not saved or len(values)!=20 or len(saved)!=20:
         return ["nedostaje red ili deo zapisa"]
     different = []
     for i, (stored, requested) in enumerate(zip(saved, values)):
         try:
             if i == 0:
                 same = _ops_day(stored) == _ops_day(requested)
-            elif i == 1 or 6 <= i <= 14:
+            elif i == 1 or 6 <= i <= 14 or i in (18,19):
                 actual = float(str(stored).strip().replace(",", "."))
                 # _safe_row serializes floats with six decimal places.
                 wanted = round(float(requested), 6)
@@ -14036,12 +14209,12 @@ def _ops_show_receipt(key):
     st.caption(f"{day:%d.%m.%Y} · {project} / {process} · {machine} · {shift}")
     saved = receipt["saved"]
     if saved:
-        st.caption(f"U bazi   ·   OK {saved[9]}   ·   NOK {saved[10]}   ·   Zastoj {saved[12]} min   ·   "
+        st.caption(f"U bazi   ·   {_rw_numbers(saved)}   ·   Zastoj {saved[12]} min   ·   "
                    f"Org. gubici {saved[13]} min   ·   Uneo {saved[15] or '—'}")
         gid = receipt["gid"]
         if (row_id and gid is not None and can_view_module("Administration")
                 and re.fullmatch(r"[A-Za-z0-9_-]+", str(OEE_SHEET_ID)) and str(gid).isdigit()):
-            url = f"https://docs.google.com/spreadsheets/d/{OEE_SHEET_ID}/edit#gid={int(gid)}&range=A{row_id}:R{row_id}"
+            url = f"https://docs.google.com/spreadsheets/d/{OEE_SHEET_ID}/edit#gid={int(gid)}&range=A{row_id}:T{row_id}"
             st.markdown(f"[Otvori red {row_id} u Google Sheets ↗]({url})")
     if receipt["note"]:
         st.warning(receipt["note"])
@@ -15385,12 +15558,12 @@ def _ole_shares(parts, total, runtime, people, check_active=True):
         if len(parts)==1:
             qty,minutes = total,runtime
         if qty is None or minutes is None or int(qty)!=qty or qty<0 or minutes<0 or not math.isfinite(minutes):
-            raise _OpsError("Proveri raspodelu komada i minuta.")
+            raise _OpsError("Proveri raspodelu prolaza i minuta.")
         if minutes==0 and (qty>0 or len(parts)>1):
             raise _OpsError("Bez efektivnog vremena ne može biti proizvodnje ili rotacije.")
         shares.append([uid,int(qty),float(minutes)])
     if sum(x[1] for x in shares)!=total or abs(sum(x[2] for x in shares)-runtime)>0.00001:
-        raise _OpsError(f"Raspodela treba da iznosi {total} komada i {runtime:g} min efektivnog rada.")
+        raise _OpsError(f"Raspodela treba da iznosi {total} prolaza i {runtime:g} min efektivnog rada.")
     return shares
 
 
@@ -15434,35 +15607,31 @@ def _ole_links(log):
             continue
         payload = _ops_json.loads(event["After"])
         key = (_ops_day(event["Effective_Date"]),event["Project"],event["Process"],event["Machine"],payload["shift"])
-        links[key] = (payload["parts"],event["Revision"],event["User"])
+        split = payload.get("rw_scrap",{})
+        parts = [list(part)+split.get(part[0],[]) for part in payload["parts"]]
+        links[key] = (parts,event["Revision"],event["User"])
     return links
 
 
 def _ole_index(values):
     if not values or len(values[0])<17:
         raise _OpsError("Nisu učitane kolone u OEE_input.")
-    aliases = {"projekat":"project","proces":"process","masina":"machine","maina":"machine",
-               "ct":"cts","smena":"shift","createdby":"submittedby","unosnapravio":"submittedby",
-               "unesenood":"submittedby","ukljuenesmene":"includedshifts","ukljucenesmene":"includedshifts"}
-    for i,header in enumerate(values[0][:18]):
-        col = _norm_sheet_col(header)
-        if aliases.get(col,col)!=_norm_sheet_col(OEE_INPUT_COLUMNS[i]):
-            raise _OpsError(f"Proveri OEE_input, kolona {chr(65+i)} treba da bude {OEE_INPUT_COLUMNS[i]}.")
+    _rw_header(values[0])
     rows = _ops_groups(list)
     dates = parse_oee_date_series(pd.Series([line[0] if line else "" for line in values[1:]],dtype=object))
     for pos,(d,line) in enumerate(zip(dates,values[1:]),2):
         if len(line)<6 or pd.isna(d):
             continue
-        padded = list(line[:18])+[""]*max(0,18-len(line))
+        padded = list(line[:20])+[""]*max(0,20-len(line))
         key = (pd.Timestamp(d).date(),*map(_ops_string,padded[3:6]),_ops_string(padded[16]) or "All shifts")
         rows[key].append((pos,padded))
     return rows
 
 
-def _ole_raw_index(ws=None):
+def _ole_raw_index(ws=None, *, writing=False):
     if ws is None:
         ws,_ = open_first_existing_worksheet(get_client(),OEE_SHEET_ID,OEE_INPUT_SHEET_NAMES)
-    values = _ole_get(get_spreadsheet(OEE_SHEET_ID),[(ws.title,"A:R")])[0]
+    values = _ole_get(get_spreadsheet(OEE_SHEET_ID),[(ws.title,"A:T" if writing else _rw_range(ws))])[0]
     return _ole_index(values)
 
 
@@ -15471,7 +15640,9 @@ def _ole_source_snapshot(ws):
     _ops_tabs()
     names = list(_OP_TABLES)
     ranges = [(n,"A:"+chr(64+len(_OP_TABLES[n]))) for n in names]
-    blocks = _ole_get(get_spreadsheet(OEE_SHEET_ID),ranges+[(ws.title,"A:R")])
+    blocks = _ole_get(get_spreadsheet(OEE_SHEET_ID),ranges+[(ws.title,"A:T")])
+    if not blocks[-1] or len(blocks[-1][0])<20:
+        raise _OpsError("Google Sheets nije potvrdio kolone RW i Scrap. Osveži podatke i proveri zaglavlje.")
     state = _OpsState({n:_ops_validate(n,rows) for n,rows in zip(names,blocks)})
     return state,_ole_index(blocks[-1])
 
@@ -15497,12 +15668,12 @@ def _ole_build(state,index,people):
             if (shift not in OEE_SHIFT_OPTIONS or count!=1 or min(ct,opened)<=0 or min(ok,nok,run,org,down)<0
                     or total!=ok+nok or not all(math.isfinite(x) for x in (ct,opened,total,down,org))):
                 raise _OpsError("Proveri podatke smene.")
-            shares = _ole_shares(parts,total,run,people,False)
+            shares = _rw_ole_parts(parts,total,run,people,_rw_pair(row),False)
         except (ValueError,TypeError,KeyError,OverflowError) as exc:
             issues.append([d.isoformat(),p,q,m,shift,str(exc) if isinstance(exc,_OpsError) else "Proveri podatke."])
             continue
         year,cw,_ = d.isocalendar()
-        for uid,pcs,minutes in shares:
+        for uid,pcs,minutes,*_counts in shares:
             ideal = pcs*ct/60
             line = [_ops_id((*key,uid)),d.isoformat(),year,cw,p,q,m,shift,uid,people[uid]["name"],
                     pcs,ct,minutes,ideal,ideal/minutes if minutes>0 else "",who,rev]
@@ -15607,18 +15778,21 @@ def _ole_check_inputs(rows, old, state, people, enabled):
         seen.add(key)
         if _ole_on(state.ole_policy,(p,q),d)!=enabled:
             raise _OpsError("OLE postavka je promenjena. Osveži podatke pre čuvanja.")
+        if len(line)!=20:
+            raise _OpsError("Nedostaju kolone RW i Scrap. Ponovo otvori unos.")
+        for at in (9,10,11,18,19):
+            _rw_int(line[at])
+        pair = _rw_pair(line,True)
         _ops_guard_input(line,state)
         if min(line[9:14])<0 or line[9]+line[10]!=line[11] or line[12]+line[13]>line[7]:
             raise _OpsError(f"{m} · Proveri količine i vreme rada.")
         if enabled:
             try:
-                item["parts"] = _ole_shares(parts,line[11],round(line[7]-line[12]-line[13],6),people)
+                item["parts"] = _rw_ole_parts(parts,line[11],round(line[7]-line[12]-line[13],6),people,pair,True)
             except _OpsError as e:
                 raise _OpsError(f"{m} · {e}") from e
         elif parts:
             raise _OpsError("OLE je isključen za izabrani datum i proces.")
-        if len(line)!=18:
-            raise _OpsError("Red smene mora imati svih 18 kolona.")
         if old.get((*key[:4],"All shifts")):
             raise _OpsError(f"{m} već ima istorijski zbirni unos. Ne možeš da dodaš smenu za isti dan.")
         if len(old.get(key,[]))>1:
@@ -15656,7 +15830,7 @@ def _ole_save_batch(rows,enabled,confirmation=None):
             raise _OpsError("Unos ili sačuvani red se promenio. Ponovi proveru pre izmene.")
         if dup and not confirmation:
             return {"confirm":stamp,"duplicates":[(it["line"][5],it["previous"][0],
-                      it["previous"][1][9],it["previous"][1][10],it["line"][9],it["line"][10]) for it in dup]}
+                      _rw_numbers(it["previous"][1]),_rw_numbers(it["line"])) for it in dup]}
         requests,addition,audit = [],[],[]
         for it in rows:
             line = it["line"]
@@ -15668,7 +15842,7 @@ def _ole_save_batch(rows,enabled,confirmation=None):
             if enabled or k in state.ole_links:
                 audit.append([_ops_clock(),_ops_who(),"OLE_ASSIGN",k[0].isoformat(),
                     state.catalog(k[0])[k[1:4]]["Machine_ID"],*k[1:4],"",
-                    _ops_json_value({"shift":k[4],"parts":it["parts"]}),rev])
+                    _rw_ole_payload(k[4],it["parts"]),rev])
         if addition:
             requests.append(_ops_append(ws.id,addition))
         if audit:
@@ -15682,7 +15856,7 @@ def _ole_save_batch(rows,enabled,confirmation=None):
                 after,verify = _ole_source_snapshot(ws)
                 _OP_RUN["state"] = after
             else:
-                after,verify = state,_ole_raw_index(ws)
+                after,verify = state,_ole_raw_index(ws,writing=True)
             for it in rows:
                 key = _ops_value_key(it["line"])
                 matches = verify.get(key[2:],[])
@@ -15739,11 +15913,13 @@ def _ole_save_batch(rows,enabled,confirmation=None):
 def _ole_reports():
     data = _ole_read(_OLE_ROWS,_OLE_WEEK)
     records = []
+    state = _ops_state()
     for idx,row in enumerate(data[_OLE_ROWS],2):
         if not row[0] or not row[-1]:
             raise _OpsError(f"Proveri OLE_INPUT, red {idx}.")
         item = dict(zip(_OLE_SCHEMA[_OLE_ROWS],row))
         item["Production_Date"] = _ops_day(item["Production_Date"])
+        _rw_ole_enrich(item,state)
         records.append(item)
     return records,data[_OLE_WEEK]
 
@@ -15794,7 +15970,7 @@ def _ole_ranking(rows):
     for uid,block in _ole_group(rows,lambda r:r["Operator_ID"]).items():
         n,shifts,qty,mins,ideal,ole,avg = _ole_summary(block)
         result.append({"ID":uid,"Operater":block[-1]["Operator_Name"],"OLE":ole,"Prosek pon–pet":avg,
-                       "Dana":n,"Smena":shifts,"Komada":qty,"Efektivno min":round(mins,2),"Idealno min":round(ideal,2)})
+                       "Dana":n,"Smena":shifts,"Prolazi":qty,**_rw_ole_totals(block),"Efektivno min":round(mins,2),"Idealno min":round(ideal,2)})
     return sorted(result,key=lambda r:r["OLE"] if r["OLE"]!="" else -1,reverse=True)
 
 
@@ -15806,6 +15982,7 @@ def _ole_matrix(rows):
         for i,label in enumerate(["Pon","Uto","Sre","Čet","Pet","Sub","Ned"]):
             rec[label] = _ole_summary(days.get(i,[]))[5]
         rec["Prosek pon–pet"],rec["OLE"] = _ole_summary(block)[6],_ole_summary(block)[5]
+        rec.update({"Prolazi":sum(line["Pieces"] for line in block),**_rw_ole_totals(block)})
         result.append(rec)
     return result
 
@@ -15813,7 +15990,7 @@ def _ole_matrix(rows):
 def _ole_detail(rows):
     return [{"Datum":_ops_day(r["Production_Date"]).strftime("%d.%m.%Y"),"ID":r["Operator_ID"],
              "Operater":r["Operator_Name"],"Projekat":r["Project"],"Proces":r["Process"],"Mašina":r["Machine"],
-             "Smena":r["Shift"],"Komada":r["Pieces"],"CT (s)":r["CT_s"],"Efektivno min":r["Effective_min"],
+             "Smena":r["Shift"],"Prolazi":r["Pieces"],**_rw_ole_totals([r]),"CT (s)":r["CT_s"],"Efektivno min":r["Effective_min"],
              "Idealno min":round(r["Ideal_min"],3),"OLE":r["OLE"]} for r in rows]
 
 
@@ -15844,7 +16021,7 @@ def _ole_xlsx(rows,start,finish):
             cols = list(records[0])
             sh.merge_range(0,0,0,len(cols)-1,f"LIANBO   /   OLE      {start:%d.%m.%Y} – {finish:%d.%m.%Y}",head)
             sh.set_row(0,30)
-            sh.merge_range(1,0,1,len(cols)-1,"OLE po efektivnom vremenu rada. Prosek pon–pet obuhvata samo dane sa efektivnim minutima.")
+            sh.merge_range(1,0,1,len(cols)-1,"Prolazi = OK + RW + Scrap. Fizički komadi = OK + Scrap. Prazna podela označava period sa ranijim unosima bez podele.")
             sh.write_row(2,0,cols,head)
             sh.set_row(2,23)
             sh.autofilter(2,0,len(records)+2,len(cols)-1)
@@ -15900,7 +16077,7 @@ def _ole_pending(state,rows,weekly):
         d,p,q,m,shift = key
         if not shares or not _ole_on(state.ole_policy,(p,q),d) or state.machine_status(d,(p,q,m))=="NO":
             continue
-        for uid,_,_minutes in shares:
+        for uid,_,_minutes,*_counts in shares:
             expected[_ops_id((*key,uid))] = rev
     if len(rows)!=len(expected) or any(expected.pop(r["Record_ID"],None)!=r["Revision"] for r in rows):
         return True
@@ -15956,16 +16133,21 @@ def _ole_page():
                      format_func=lambda n:n or "Svi procesi")
     chosen = sorted([r for r in chosen if (not q or r["Process"]==q) and start<=r["Production_Date"]<=end],
                     key=lambda r:(r["Production_Date"],r["Shift"],r["Machine"]))
-    st.caption(f"{start:%d.%m.%Y} – {end:%d.%m.%Y} · OLE koristi sve puštene komade i CT svake mašine. "
+    st.caption(f"{start:%d.%m.%Y} – {end:%d.%m.%Y} · OLE koristi sve pune prolaze (OK + RW + Scrap) i CT svake mašine. "
                "Od otvorenog vremena oduzimaju se svi zastoji i organizacioni gubici.")
     if not chosen:
         st.info("Za izabrani period i filtere nema OLE zapisa.")
         return
     days,shifts,pcs,mins,ideal,ole,avg = _ole_summary(chosen)
     metrics = st.columns(4)
-    for col,title,value in zip(metrics,["OLE po vremenu","Komada","Efektivni sati","Idealni sati"],
+    for col,title,value in zip(metrics,["OLE po vremenu","Prolazi","Efektivni sati","Idealni sati"],
                                [_ole_pct(ole),f"{pcs:g}",_sr_num(mins/60),_sr_num(ideal/60)]):
         col.metric(title,value)
+    counts = _rw_ole_totals(chosen)
+    if counts["RW"] is None:
+        st.caption("Period sadrži unose bez podele. Broj prolaza i OLE su dostupni. Podela je prikazana po smenama gde postoji.")
+    else:
+        st.caption(" · ".join(f"{k} {_sr_num(v)}" for k,v in counts.items()))
     long_shifts = _ole_long_shifts(chosen)
     if long_shifts:
         first = long_shifts[0]
@@ -16005,7 +16187,7 @@ def _ole_page():
     if len(mixed)>1 or uid:
         st.markdown("#### Po projektima i procesima")
         _ole_table([{"Projekat":scope[0],"Proces":scope[1],"Efektivno min":round(vals[3],2),
-                    "Komada":vals[2],"OLE":vals[5]} for scope,block in mixed.items() for vals in [_ole_summary(block)]])
+                    "Prolazi":vals[2],**_rw_ole_totals(block),"OLE":vals[5]} for scope,block in mixed.items() for vals in [_ole_summary(block)]])
 
 
 
@@ -16046,7 +16228,7 @@ def _ole_template(state,day,p,q,shift,names,people):
         if not _ole_on(state.ole_policy,(pr,proc),d) or state.machine_status(d,(pr,proc,m))=="NO":
             continue
         if m not in template or template[m][0]<d:
-            template[m] = (d,[uid for uid,_,_ in split if people.get(uid,{}).get("active")])
+            template[m] = (d,[uid for uid,_,_,*_counts in split if people.get(uid,{}).get("active")])
     return template
 
 
@@ -16106,22 +16288,23 @@ def _ole_inspect(day,p,q,names,shift,enabled):
             _ops_receipt(proof,ws,result,status,num,stored,target,note)
 
 
-def _ole_rotation(prefix,operators,people,total,effective):
+def _ole_rotation(prefix,operators,people,total,effective,rw=0,scrap=0):
     if len(operators)<=1:
-        return [[u,total,effective] for u in operators]
+        return [[u,total,effective,rw,scrap] for u in operators]
     parts = []
-    st.caption(f"Rotacija · Za raspodelu {total} komada i {effective:g} min. Poslednji dobija ostatak.")
+    st.caption(f"Rotacija · {total} prolaza, od toga RW {rw} i Scrap {scrap} · {effective:g} min. Poslednji dobija ostatak.")
     for u in operators[:-1]:
-        a,b,c = st.columns([2,1,1])
-        a.write(u+" · "+people[u]["name"])
-        n = b.number_input("Komada",min_value=0,value=0,step=1,key=prefix+"_qty_"+u)
-        mins = c.number_input("Efektivno min",min_value=0.0,value=0.0,step=1.0,key=prefix+"_minutes_"+u)
-        parts.append([u,n,mins])
-    qty = total-sum(item[1] for item in parts)
-    remaining = round(effective-sum(item[2] for item in parts),6)
+        cols = st.columns([2,1,1]+([1] if rw else [])+([1] if scrap else []))
+        cols[0].write(u+" · "+people[u]["name"])
+        n = cols[1].number_input("Svi prolazi",min_value=0,value=0,step=1,key=prefix+"_qty_"+u)
+        mins = cols[2].number_input("Efektivno min",min_value=0.0,value=0.0,step=1.0,key=prefix+"_minutes_"+u)
+        a = cols[3].number_input("Od toga RW",min_value=0,value=0,step=1,key=prefix+"_rw_"+u) if rw else 0
+        b = cols[-1].number_input("Od toga Scrap",min_value=0,value=0,step=1,key=prefix+"_scrap_"+u) if scrap else 0
+        parts.append([u,n,mins,a,b])
+    qty,remaining,r,s = [round(val-sum(item[k] for item in parts),6) for k,val in enumerate((total,effective,rw,scrap),1)]
     last = operators[-1]
-    st.caption(f"{last} · {people[last]['name']} · {qty} komada · {remaining:g} min")
-    return parts+[[last,qty,remaining]]
+    st.caption(f"{last} · {people[last]['name']} · {qty} prolaza · OK {qty-r-s} · RW {r} · Scrap {s} · {remaining:g} min")
+    return parts+[[last,qty,remaining,r,s]]
 
 
 def _ole_grid(state,day,p,q,names,machines,shift):
@@ -16163,6 +16346,8 @@ def _ole_grid(state,day,p,q,names,machines,shift):
             st.info("Preuzeti operateri · "+", ".join(copied) if copied else "Nema prethodnog rasporeda za dopunu.")
     else:
         st.caption("OLE je isključen za ovaj proces i datum. Čuva se samo OEE.")
+    st.caption("OK i Scrap su konačni ishodi. U RW upiši svaki dodatni pun prolaz kroz liniju. "
+               "Ako komad prođe iz drugog pokušaja, unesi OK 1, RW 1, Scrap 0.")
     st.caption("Prazne mašine se preskaču. Za smenu bez proizvodnje unesi 0 u OK. Vreme je u minutima.")
     try:
         events = load_all_downtime_events()
@@ -16183,17 +16368,20 @@ def _ole_grid(state,day,p,q,names,machines,shift):
             if enabled and not roster_unavailable:
                 operators = who.multiselect("Operater",ids,format_func=lambda i:i+" · "+people[i]["name"],
                                            key=pref+"_who",placeholder="ID ili ime")
-            cols = st.columns([1,1,1,1,1,1] if enabled else [1,1,1,1,1])
+            cols = st.columns([1,1,1,1,1.15,1.2]+([1.2] if enabled else []))
             vals = [cols[i].number_input(label,min_value=0,step=1,value=None,key=pref+"_"+k,placeholder="—")
-                    for i,(k,label) in enumerate((("ok","OK"),("nok","NOK"),("down","Zastoj"),("org","Org. gubici")))]
+                    for i,(k,label) in enumerate((("ok","OK"),("rw","RW"),("scrap","Scrap"),("down","Zastoj"),("org","Org. gubici")))]
             touched = any(x is not None for x in vals)
-            ok,nok,down,org = [int(x or 0) for x in vals]
+            ok,rw,scrap,down,org = [int(x or 0) for x in vals]
+            passes = ok+rw+scrap
             run = round(opened-down-org,6)
             oee = ok*ct/60/(opened-org) if opened>org else None
-            ole = (ok+nok)*ct/60/run if run>0 else None
-            cols[4].metric("OEE mašine",_ole_pct(oee) if touched and run>=0 else "—")
+            ole = passes*ct/60/run if run>0 else None
+            cols[5].metric("OEE mašine",_ole_pct(oee) if touched and run>=0 else "—")
             if enabled:
-                cols[5].metric("OLE smene",_ole_pct(ole) if touched else "—")
+                cols[6].metric("OLE smene",_ole_pct(ole) if touched else "—")
+            if touched:
+                st.caption(f"Fizički komadi {ok+scrap} · Ukupno prolaza {passes} · RW {rw} · Scrap {scrap}")
             if logged is not None and not logged.empty:
                 st.caption(f"Prijave tehničara · {float(logged['Minutes'].sum()):g} min. Uključi ih u ukupne minute.")
                 with st.expander(f"Prijave · {m}"):
@@ -16202,16 +16390,16 @@ def _ole_grid(state,day,p,q,names,machines,shift):
             if touched:
                 if enabled and not operators and not roster_unavailable:
                     st.warning(f"{m} · Izaberi operatera.")
-                if run<0 or (enabled and not run and ok+nok):
+                if run<0 or (enabled and not run and passes):
                     st.warning("Proveri ukupno trajanje gubitaka i količine.")
                 elif enabled and run==0:
                     st.caption("Bez efektivnih minuta. OLE se izostavlja iz proseka.")
                 elif enabled and ole is not None and ole>1:
                     st.caption("OLE je iznad 100%. Proveri CT, količine i gubitke.")
-                parts = _ole_rotation(pref,operators,people,ok+nok,run)
+                parts = _ole_rotation(pref,operators,people,passes,run,rw,scrap)
                 alloc = render_oee_cause_rows(down,org,logged,pref)
-                line = build_oee_row(day,p,q,m,ct,target,opened,1,ok,nok,down,org,
-                            submitted_by=get_current_oee_submitter(),shift=shift,included_shifts=[_oee_included_shifts_text(shift)])
+                line = build_oee_row(day,p,q,m,ct,target,opened,1,ok,scrap,down,org,
+                            rw=rw,submitted_by=get_current_oee_submitter(),shift=shift,included_shifts=[_oee_included_shifts_text(shift)])
                 drafts.append(dict(line=line,parts=parts,logged=logged,causes=alloc))
     install_select_on_focus()
     save,check = st.columns([2,1])
@@ -16227,7 +16415,7 @@ def _ole_grid(state,day,p,q,names,machines,shift):
     yes = False
     if pending:
         st.warning("Sledeće smene već postoje. Proveri vrednosti pre zamene. Ostali popunjeni redovi će se dodati.")
-        st.dataframe(pd.DataFrame(pending["duplicates"],columns=["Mašina","Red","Stari OK","Stari NOK","Novi OK","Novi NOK"]),
+        st.dataframe(pd.DataFrame(pending["duplicates"],columns=["Mašina","Red","Postojeći unos","Novi unos"]),
                      hide_index=True,use_container_width=True)
         a,b = st.columns(2)
         yes = a.button("Potvrdi izmene i sačuvaj",key="ops_confirm_batch",disabled=blocked)
@@ -16737,7 +16925,7 @@ if selected_module == "OEE":
                         "Machine_OEE_Target_%", "Plant_OEE_Target_%",
                         "Machine_Availability_%", "Machine_Performance_CT_%", "Quality_%",
                         "Open_Time", "Down_Time", "Organisational_Loss",
-                        "OK_pcs", "NOK_pcs", "Total_Pcs", "Records",
+                        "OK_pcs", "RW", "Scrap", "Physical_pcs", "Legacy_NOK", "Total_Pcs", "Records",
                     ]
                     table_cols = [c for c in table_cols if c in ranking_oee.columns]
                     st.dataframe(format_oee_percent_columns(ranking_oee[table_cols]), use_container_width=True)
@@ -16766,6 +16954,7 @@ if selected_module == "OEE":
                     st.dataframe(format_oee_percent_columns(raw_machine_rows), use_container_width=True)
 
             if oee_page == "Raw Data":
+                st.caption("Prolazi = OK + RW + Scrap. Stari NOK bez podele se ne pripisuje škartu. Broj fizičkih komada je tada nepoznat.")
                 st.subheader("Svi OEE unosi")
                 raw_show = oee_base.copy()
                 raw_show["Datum"] = raw_show["Datum"].dt.strftime("%d.%m.%Y")
